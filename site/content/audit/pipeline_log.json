@@ -1,2812 +1,5 @@
 [
   {
-    "runAt": "2026-11-29T08:46:33+00:00",
-    "keyword": "l'essentiel",
-    "geo": "BE",
-    "decision": "rejected",
-    "reason": "low-volume: 100 < 500"
-  },
-  {
-    "runAt": "2026-11-29T08:46:33+00:00",
-    "keyword": "voedingsindustrie",
-    "geo": "BE",
-    "decision": "rejected",
-    "reason": "low-volume: 200 < 500"
-  },
-  {
-    "runAt": "2026-11-29T08:46:33+00:00",
-    "keyword": "kerstmarkt",
-    "geo": "BE",
-    "decision": "rejected",
-    "reason": "low-volume: 200 < 500"
-  },
-  {
-    "runAt": "2026-11-29T08:46:33+00:00",
-    "keyword": "mikkel damsgaard",
-    "geo": "DK",
-    "decision": "rejected",
-    "reason": "low-volume: 100 < 500"
-  },
-  {
-    "runAt": "2026-11-29T08:46:33+00:00",
-    "keyword": "datacenter",
-    "geo": "DK",
-    "decision": "rejected",
-    "reason": "dedup: same keyword published within 7 days"
-  },
-  {
-    "runAt": "2026-11-29T08:46:33+00:00",
-    "keyword": "advent",
-    "geo": "DK",
-    "decision": "rejected",
-    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
-  },
-  {
-    "runAt": "2026-11-29T08:46:33+00:00",
-    "keyword": "xabi alonso",
-    "geo": "DK",
-    "decision": "rejected",
-    "reason": "low-volume: 200 < 500"
-  },
-  {
-    "runAt": "2026-11-29T08:46:33+00:00",
-    "keyword": "mike love",
-    "geo": "DK",
-    "decision": "rejected",
-    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
-  },
-  {
-    "runAt": "2026-11-29T08:46:33+00:00",
-    "keyword": "elpriser",
-    "geo": "DK",
-    "decision": "rejected",
-    "reason": "low-volume: 200 < 500"
-  },
-  {
-    "runAt": "2026-11-29T08:46:33+00:00",
-    "keyword": "datalæk",
-    "geo": "DK",
-    "decision": "rejected",
-    "reason": "low-volume: 200 < 500"
-  },
-  {
-    "runAt": "2026-11-29T08:46:33+00:00",
-    "keyword": "bruno fernandes",
-    "geo": "DK",
-    "decision": "rejected",
-    "reason": "low-volume: 100 < 500"
-  },
-  {
-    "runAt": "2026-11-29T08:46:33+00:00",
-    "keyword": "nigeria",
-    "geo": "NO",
-    "decision": "rejected",
-    "reason": "low-volume: 100 < 500"
-  },
-  {
-    "runAt": "2026-11-29T08:46:33+00:00",
-    "keyword": "mike love",
-    "geo": "NO",
-    "decision": "rejected",
-    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
-  },
-  {
-    "runAt": "2026-11-29T08:46:33+00:00",
-    "keyword": "oljeraffineri",
-    "geo": "NO",
-    "decision": "rejected",
-    "reason": "low-volume: 200 < 500"
-  },
-  {
-    "runAt": "2026-11-29T08:46:33+00:00",
-    "keyword": "kina",
-    "geo": "NO",
-    "decision": "rejected",
-    "reason": "low-volume: 200 < 500"
-  },
-  {
-    "runAt": "2026-11-29T08:46:33+00:00",
-    "keyword": "milliardær",
-    "geo": "NO",
-    "decision": "rejected",
-    "reason": "low-volume: 200 < 500"
-  },
-  {
-    "runAt": "2026-11-29T08:46:33+00:00",
-    "keyword": "fædrelandsvennen",
-    "geo": "NO",
-    "decision": "rejected",
-    "reason": "low-volume: 100 < 500"
-  },
-  {
-    "runAt": "2026-11-29T08:46:33+00:00",
-    "keyword": "pogoda",
-    "geo": "NO",
-    "decision": "rejected",
-    "reason": "low-volume: 200 < 500"
-  },
-  {
-    "runAt": "2026-11-29T08:46:33+00:00",
-    "keyword": "marc márquez",
-    "geo": "FI",
-    "decision": "rejected",
-    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
-  },
-  {
-    "runAt": "2026-11-29T08:46:33+00:00",
-    "keyword": "maja dahlqvist",
-    "geo": "FI",
-    "decision": "rejected",
-    "reason": "low-volume: 200 < 500"
-  },
-  {
-    "runAt": "2026-11-29T08:46:33+00:00",
-    "keyword": "koripallo",
-    "geo": "FI",
-    "decision": "rejected",
-    "reason": "low-volume: 200 < 500"
-  },
-  {
-    "runAt": "2026-11-29T08:46:33+00:00",
-    "keyword": "ronnie o’sullivan",
-    "geo": "FI",
-    "decision": "rejected",
-    "reason": "low-volume: 200 < 500"
-  },
-  {
-    "runAt": "2026-11-29T08:46:33+00:00",
-    "keyword": "joel pohjanpalo",
-    "geo": "FI",
-    "decision": "rejected",
-    "reason": "low-volume: 200 < 500"
-  },
-  {
-    "runAt": "2026-11-29T08:46:33+00:00",
-    "keyword": "garnacho",
-    "geo": "FI",
-    "decision": "rejected",
-    "reason": "blacklist C1-YMYL-finance: matched 'loan'"
-  },
-  {
-    "runAt": "2026-11-29T08:46:33+00:00",
-    "keyword": "mike love",
-    "geo": "CZ",
-    "decision": "rejected",
-    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
-  },
-  {
-    "runAt": "2026-11-29T08:46:33+00:00",
-    "keyword": "mauro lustrinelli",
-    "geo": "CZ",
-    "decision": "rejected",
-    "reason": "low-volume: 200 < 500"
-  },
-  {
-    "runAt": "2026-11-29T08:46:33+00:00",
-    "keyword": "netflix",
-    "geo": "CZ",
-    "decision": "rejected",
-    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
-  },
-  {
-    "runAt": "2026-11-29T08:46:33+00:00",
-    "keyword": "sk slavia praha",
-    "geo": "CZ",
-    "decision": "rejected",
-    "reason": "low-volume: 200 < 500"
-  },
-  {
-    "runAt": "2026-11-29T08:46:33+00:00",
-    "keyword": "fotbal",
-    "geo": "CZ",
-    "decision": "rejected",
-    "reason": "low-volume: 200 < 500"
-  },
-  {
-    "runAt": "2026-11-29T08:46:33+00:00",
-    "keyword": "tomio okamura",
-    "geo": "CZ",
-    "decision": "rejected",
-    "reason": "low-volume: 100 < 500"
-  },
-  {
-    "runAt": "2026-11-29T08:46:33+00:00",
-    "keyword": "planetă",
-    "geo": "RO",
-    "decision": "rejected",
-    "reason": "low-volume: 200 < 500"
-  },
-  {
-    "runAt": "2026-11-29T08:46:33+00:00",
-    "keyword": "drumuri inchise",
-    "geo": "RO",
-    "decision": "rejected",
-    "reason": "low-volume: 200 < 500"
-  },
-  {
-    "runAt": "2026-11-29T08:46:33+00:00",
-    "keyword": "cale ferată",
-    "geo": "RO",
-    "decision": "rejected",
-    "reason": "low-volume: 200 < 500"
-  },
-  {
-    "runAt": "2026-11-29T08:46:33+00:00",
-    "keyword": "aterizare",
-    "geo": "RO",
-    "decision": "rejected",
-    "reason": "low-volume: 100 < 500"
-  },
-  {
-    "runAt": "2026-11-29T08:46:33+00:00",
-    "keyword": "orbán viktor",
-    "geo": "RO",
-    "decision": "rejected",
-    "reason": "low-volume: 100 < 500"
-  },
-  {
-    "runAt": "2026-11-29T08:46:33+00:00",
-    "keyword": "ceren ayruk",
-    "geo": "TR",
-    "decision": "rejected",
-    "reason": "low-volume: 200 < 500"
-  },
-  {
-    "runAt": "2026-11-29T08:46:33+00:00",
-    "keyword": "mahsun kırmızıgül",
-    "geo": "TR",
-    "decision": "rejected",
-    "reason": "low-volume: 100 < 500"
-  },
-  {
-    "runAt": "2026-11-29T08:46:33+00:00",
-    "keyword": "elektrik arıza",
-    "geo": "TR",
-    "decision": "rejected",
-    "reason": "low-volume: 100 < 500"
-  },
-  {
-    "runAt": "2026-11-29T08:46:33+00:00",
-    "keyword": "siverek hava durumu",
-    "geo": "TR",
-    "decision": "rejected",
-    "reason": "low-volume: 200 < 500"
-  },
-  {
-    "runAt": "2026-11-29T08:46:33+00:00",
-    "keyword": "the beach boys",
-    "geo": "TR",
-    "decision": "rejected",
-    "reason": "blacklist C3-tragedy: matched 'dies'"
-  },
-  {
-    "runAt": "2026-11-29T08:46:33+00:00",
-    "keyword": "biga",
-    "geo": "TR",
-    "decision": "rejected",
-    "reason": "low-volume: 100 < 500"
-  },
-  {
-    "runAt": "2026-11-29T08:46:33+00:00",
-    "keyword": "grand theft auto",
-    "geo": "TR",
-    "decision": "rejected",
-    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
-  },
-  {
-    "runAt": "2026-11-29T08:46:33+00:00",
-    "keyword": "descargar stickers whatsapp",
-    "geo": "CL",
-    "decision": "rejected",
-    "reason": "low-volume: 200 < 500"
-  },
-  {
-    "runAt": "2026-11-29T08:46:33+00:00",
-    "keyword": "teao",
-    "geo": "CL",
-    "decision": "rejected",
-    "reason": "low-volume: 100 < 500"
-  },
-  {
-    "runAt": "2026-11-29T08:46:33+00:00",
-    "keyword": "japan cup 2026",
-    "geo": "CL",
-    "decision": "rejected",
-    "reason": "low-volume: 200 < 500"
-  },
-  {
-    "runAt": "2026-11-29T08:46:33+00:00",
-    "keyword": "cuerpo de bomberos de ñuñoa",
-    "geo": "CL",
-    "decision": "rejected",
-    "reason": "low-volume: 200 < 500"
-  },
-  {
-    "runAt": "2026-11-29T08:46:33+00:00",
-    "keyword": "semana dorada fortnite",
-    "geo": "CL",
-    "decision": "rejected",
-    "reason": "low-volume: 100 < 500"
-  },
-  {
-    "runAt": "2026-11-29T08:46:33+00:00",
-    "keyword": "américa - monterrey",
-    "geo": "CL",
-    "decision": "rejected",
-    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
-  },
-  {
-    "runAt": "2026-11-29T08:46:33+00:00",
-    "keyword": "claudio michaux",
-    "geo": "CL",
-    "decision": "rejected",
-    "reason": "low-volume: 200 < 500"
-  },
-  {
-    "runAt": "2026-11-29T08:46:33+00:00",
-    "keyword": "carlos ardila lülle",
-    "geo": "CO",
-    "decision": "rejected",
-    "reason": "low-volume: 200 < 500"
-  },
-  {
-    "runAt": "2026-11-29T08:46:33+00:00",
-    "keyword": "andrea petro",
-    "geo": "CO",
-    "decision": "rejected",
-    "reason": "low-volume: 200 < 500"
-  },
-  {
-    "runAt": "2026-11-29T08:46:33+00:00",
-    "keyword": "patrick stewart",
-    "geo": "CO",
-    "decision": "rejected",
-    "reason": "low-volume: 200 < 500"
-  },
-  {
-    "runAt": "2026-11-29T08:46:33+00:00",
-    "keyword": "lafc - st. louis city sc",
-    "geo": "CO",
-    "decision": "rejected",
-    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
-  },
-  {
-    "runAt": "2026-11-29T08:46:33+00:00",
-    "keyword": "medellin",
-    "geo": "CO",
-    "decision": "rejected",
-    "reason": "low-volume: 200 < 500"
-  },
-  {
-    "runAt": "2026-11-29T08:46:33+00:00",
-    "keyword": "hugo rodallega",
-    "geo": "CO",
-    "decision": "rejected",
-    "reason": "low-volume: 100 < 500"
-  },
-  {
-    "runAt": "2026-11-29T08:46:33+00:00",
-    "keyword": "everton vs liverpool",
-    "geo": "PE",
-    "decision": "rejected",
-    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
-  },
-  {
-    "runAt": "2026-11-29T08:46:33+00:00",
-    "keyword": "bucks - thunder",
-    "geo": "PE",
-    "decision": "rejected",
-    "reason": "low-volume: 100 < 500"
-  },
-  {
-    "runAt": "2026-11-29T08:46:33+00:00",
-    "keyword": "américa - monterrey",
-    "geo": "PE",
-    "decision": "rejected",
-    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
-  },
-  {
-    "runAt": "2026-11-29T08:46:33+00:00",
-    "keyword": "panamericana sur",
-    "geo": "PE",
-    "decision": "rejected",
-    "reason": "low-volume: 200 < 500"
-  },
-  {
-    "runAt": "2026-11-29T08:46:33+00:00",
-    "keyword": "lafc - st. louis city sc",
-    "geo": "PE",
-    "decision": "rejected",
-    "reason": "low-volume: 200 < 500"
-  },
-  {
-    "runAt": "2026-11-29T08:46:33+00:00",
-    "keyword": "club deportivo moquegua",
-    "geo": "PE",
-    "decision": "rejected",
-    "reason": "low-volume: 100 < 500"
-  },
-  {
-    "runAt": "2026-11-29T08:46:33+00:00",
-    "keyword": "doanh nhân",
-    "geo": "VN",
-    "decision": "rejected",
-    "reason": "low-volume: 100 < 500"
-  },
-  {
-    "runAt": "2026-11-29T08:46:33+00:00",
-    "keyword": "armenia",
-    "geo": "VN",
-    "decision": "rejected",
-    "reason": "low-volume: 100 < 500"
-  },
-  {
-    "runAt": "2026-11-29T08:46:33+00:00",
-    "keyword": "bảo hiểm xã hội",
-    "geo": "VN",
-    "decision": "rejected",
-    "reason": "low-volume: 200 < 500"
-  },
-  {
-    "runAt": "2026-11-29T08:46:33+00:00",
-    "keyword": "zelvia đấu với tokyo verdy",
-    "geo": "VN",
-    "decision": "rejected",
-    "reason": "low-volume: 100 < 500"
-  },
-  {
-    "runAt": "2026-11-29T08:46:33+00:00",
-    "keyword": "j league",
-    "geo": "VN",
-    "decision": "rejected",
-    "reason": "low-volume: 200 < 500"
-  },
-  {
-    "runAt": "2026-11-29T08:46:33+00:00",
-    "keyword": "thích quảng đức",
-    "geo": "VN",
-    "decision": "rejected",
-    "reason": "low-volume: 100 < 500"
-  },
-  {
-    "runAt": "2026-11-29T08:46:33+00:00",
-    "keyword": "công an tỉnh khánh hòa",
-    "geo": "VN",
-    "decision": "rejected",
-    "reason": "low-volume: 200 < 500"
-  },
-  {
-    "runAt": "2026-11-29T08:46:33+00:00",
-    "keyword": "dnipropetrovsk",
-    "geo": "VN",
-    "decision": "rejected",
-    "reason": "low-volume: 100 < 500"
-  },
-  {
-    "runAt": "2026-11-29T08:46:33+00:00",
-    "keyword": "julián álvarez",
-    "geo": "HU",
-    "decision": "rejected",
-    "reason": "low-volume: 100 < 500"
-  },
-  {
-    "runAt": "2026-11-29T08:46:33+00:00",
-    "keyword": "virgil van dijk",
-    "geo": "HU",
-    "decision": "rejected",
-    "reason": "low-volume: 100 < 500"
-  },
-  {
-    "runAt": "2026-11-29T08:46:33+00:00",
-    "keyword": "lukas jørgensen",
-    "geo": "HU",
-    "decision": "rejected",
-    "reason": "low-volume: 200 < 500"
-  },
-  {
-    "runAt": "2026-11-29T08:46:33+00:00",
-    "keyword": "grand theft auto",
-    "geo": "IT",
-    "decision": "rejected",
-    "reason": "skipped-capacity: non-infra rank 3 > max 2"
-  },
-  {
-    "runAt": "2026-11-29T08:46:33+00:00",
-    "keyword": "apple iphone duo",
-    "geo": "SG",
-    "decision": "rejected",
-    "reason": "skipped-capacity: non-infra rank 4 > max 2"
-  },
-  {
-    "runAt": "2026-11-29T08:46:33+00:00",
-    "keyword": "england vs australia",
-    "geo": "IN",
-    "decision": "rejected",
-    "reason": "skipped-capacity: non-infra rank 5 > max 2"
-  },
-  {
-    "runAt": "2026-11-29T08:46:33+00:00",
-    "keyword": "england cricket team vs australia national cricket team match scorecard",
-    "geo": "IN",
-    "decision": "rejected",
-    "reason": "skipped-capacity: non-infra rank 6 > max 2"
-  },
-  {
-    "runAt": "2026-11-29T08:46:33+00:00",
-    "keyword": "aus vs eng",
-    "geo": "IN",
-    "decision": "rejected",
-    "reason": "skipped-capacity: non-infra rank 7 > max 2"
-  },
-  {
-    "runAt": "2026-11-29T08:46:33+00:00",
-    "keyword": "oilers",
-    "geo": "CA",
-    "decision": "rejected",
-    "reason": "skipped-capacity: non-infra rank 8 > max 2"
-  },
-  {
-    "runAt": "2026-11-29T08:46:33+00:00",
-    "keyword": "iran vs philippines",
-    "geo": "PH",
-    "decision": "rejected",
-    "reason": "skipped-capacity: non-infra rank 9 > max 2"
-  },
-  {
-    "runAt": "2026-11-29T08:46:33+00:00",
-    "keyword": "américa - monterrey",
-    "geo": "CO",
-    "decision": "rejected",
-    "reason": "skipped-capacity: non-infra rank 10 > max 2"
-  },
-  {
-    "runAt": "2026-11-29T08:46:33+00:00",
-    "keyword": "la noche dorada 2 peleas",
-    "geo": "PE",
-    "decision": "rejected",
-    "reason": "skipped-capacity: non-infra rank 11 > max 2"
-  },
-  {
-    "runAt": "2026-11-29T08:46:33+00:00",
-    "keyword": "survivor series 2026 results",
-    "geo": "ZA",
-    "decision": "rejected",
-    "reason": "skipped-capacity: non-infra rank 12 > max 2"
-  },
-  {
-    "runAt": "2026-11-29T08:46:33+00:00",
-    "keyword": "crystal palace vs hull city",
-    "geo": "KE",
-    "decision": "rejected",
-    "reason": "skipped-capacity: non-infra rank 13 > max 2"
-  },
-  {
-    "runAt": "2026-11-29T08:46:33+00:00",
-    "keyword": "action",
-    "geo": "PT",
-    "decision": "rejected",
-    "reason": "skipped-capacity: non-infra rank 14 > max 2"
-  },
-  {
-    "runAt": "2026-11-29T08:46:33+00:00",
-    "keyword": "posiciones de independiente santa fe contra atlético nacional",
-    "geo": "CL",
-    "decision": "rejected",
-    "reason": "skipped-capacity: non-infra rank 15 > max 2"
-  },
-  {
-    "runAt": "2026-11-29T08:46:33+00:00",
-    "keyword": "liverpool vs everton",
-    "geo": "GB",
-    "decision": "rejected",
-    "reason": "skipped-capacity: non-infra rank 16 > max 2"
-  },
-  {
-    "runAt": "2026-11-29T08:46:33+00:00",
-    "keyword": "queensland police surfers paradise charges",
-    "geo": "AU",
-    "decision": "rejected",
-    "reason": "skipped-capacity: non-infra rank 17 > max 2"
-  },
-  {
-    "runAt": "2026-11-29T08:46:33+00:00",
-    "keyword": "eng बनाम aus",
-    "geo": "IN",
-    "decision": "rejected",
-    "reason": "skipped-capacity: non-infra rank 18 > max 2"
-  },
-  {
-    "runAt": "2026-11-29T08:46:33+00:00",
-    "keyword": "everton vs liverpool",
-    "geo": "MX",
-    "decision": "rejected",
-    "reason": "skipped-capacity: non-infra rank 19 > max 2"
-  },
-  {
-    "runAt": "2026-11-29T08:46:33+00:00",
-    "keyword": "kapan bsu 2026 cair?",
-    "geo": "ID",
-    "decision": "rejected",
-    "reason": "skipped-capacity: non-infra rank 20 > max 2"
-  },
-  {
-    "runAt": "2026-11-29T08:46:33+00:00",
-    "keyword": "christian dubé",
-    "geo": "CH",
-    "decision": "rejected",
-    "reason": "skipped-capacity: non-infra rank 21 > max 2"
-  },
-  {
-    "runAt": "2026-11-29T08:46:33+00:00",
-    "keyword": "everton fc",
-    "geo": "HU",
-    "decision": "rejected",
-    "reason": "skipped-capacity: non-infra rank 22 > max 2"
-  },
-  {
-    "runAt": "2026-11-29T08:46:33+00:00",
-    "keyword": "jude bellingham",
-    "geo": "HU",
-    "decision": "rejected",
-    "reason": "skipped-capacity: non-infra rank 23 > max 2"
-  },
-  {
-    "runAt": "2026-11-29T08:46:33+00:00",
-    "keyword": "oostmalle",
-    "geo": "BE",
-    "decision": "rejected",
-    "reason": "skipped-capacity: non-infra rank 24 > max 2"
-  },
-  {
-    "runAt": "2026-11-29T08:46:33+00:00",
-    "keyword": "impôt",
-    "geo": "FR",
-    "decision": "rejected",
-    "reason": "skipped-capacity: non-infra rank 25 > max 2"
-  },
-  {
-    "runAt": "2026-11-29T08:46:33+00:00",
-    "keyword": "incidente ponte di legno",
-    "geo": "IT",
-    "decision": "rejected",
-    "reason": "skipped-capacity: non-infra rank 26 > max 2"
-  },
-  {
-    "runAt": "2026-11-29T08:46:33+00:00",
-    "keyword": "maaş",
-    "geo": "TR",
-    "decision": "rejected",
-    "reason": "skipped-capacity: non-infra rank 27 > max 2"
-  },
-  {
-    "runAt": "2026-11-29T08:46:33+00:00",
-    "keyword": "resultado lotería de boyacá hoy",
-    "geo": "CO",
-    "decision": "rejected",
-    "reason": "skipped-capacity: non-infra rank 28 > max 2"
-  },
-  {
-    "runAt": "2026-11-29T08:46:33+00:00",
-    "keyword": "weather winter storm warning",
-    "geo": "US",
-    "decision": "rejected",
-    "reason": "skipped-capacity: non-infra rank 29 > max 2"
-  },
-  {
-    "runAt": "2026-11-29T08:46:33+00:00",
-    "keyword": "orario finale coppa davis",
-    "geo": "IT",
-    "decision": "rejected",
-    "reason": "skipped-capacity: non-infra rank 30 > max 2"
-  },
-  {
-    "runAt": "2026-11-29T08:46:33+00:00",
-    "keyword": "pensión de viudedad",
-    "geo": "ES",
-    "decision": "rejected",
-    "reason": "skipped-capacity: non-infra rank 31 > max 2"
-  },
-  {
-    "runAt": "2026-11-29T08:46:33+00:00",
-    "keyword": "weather warning",
-    "geo": "NZ",
-    "decision": "rejected",
-    "reason": "skipped-capacity: non-infra rank 32 > max 2"
-  },
-  {
-    "runAt": "2026-11-29T08:46:33+00:00",
-    "keyword": "florian silbereisen adventsfest",
-    "geo": "AT",
-    "decision": "rejected",
-    "reason": "skipped-capacity: non-infra rank 33 > max 2"
-  },
-  {
-    "runAt": "2026-11-29T08:46:33+00:00",
-    "keyword": "stardance …když hvězdy tančí",
-    "geo": "CZ",
-    "decision": "rejected",
-    "reason": "skipped-capacity: non-infra rank 34 > max 2"
-  },
-  {
-    "runAt": "2026-11-29T08:46:33+00:00",
-    "keyword": "いわきfc 対 北海道コンサドーレ札幌 順位",
-    "geo": "JP",
-    "decision": "rejected",
-    "reason": "skipped-capacity: non-infra rank 35 > max 2"
-  },
-  {
-    "runAt": "2026-11-29T08:46:33+00:00",
-    "keyword": "electro depot",
-    "geo": "FR",
-    "decision": "rejected",
-    "reason": "skipped-capacity: non-infra rank 36 > max 2"
-  },
-  {
-    "runAt": "2026-11-29T08:46:33+00:00",
-    "keyword": "video",
-    "geo": "ID",
-    "decision": "rejected",
-    "reason": "skipped-capacity: non-infra rank 37 > max 2"
-  },
-  {
-    "runAt": "2026-11-29T08:46:33+00:00",
-    "keyword": "pengumuman seleksi cpns 2026",
-    "geo": "ID",
-    "decision": "rejected",
-    "reason": "skipped-capacity: non-infra rank 38 > max 2"
-  },
-  {
-    "runAt": "2026-11-29T08:46:33+00:00",
-    "keyword": "jadwal moto3 hari ini",
-    "geo": "ID",
-    "decision": "rejected",
-    "reason": "skipped-capacity: non-infra rank 39 > max 2"
-  },
-  {
-    "runAt": "2026-11-29T08:46:33+00:00",
-    "keyword": "luís represas",
-    "geo": "PT",
-    "decision": "rejected",
-    "reason": "skipped-capacity: non-infra rank 40 > max 2"
-  },
-  {
-    "runAt": "2026-11-29T08:46:33+00:00",
-    "keyword": "fc schalke 04",
-    "geo": "AT",
-    "decision": "rejected",
-    "reason": "skipped-capacity: non-infra rank 41 > max 2"
-  },
-  {
-    "runAt": "2026-11-29T08:46:33+00:00",
-    "keyword": "fluggesellschaft",
-    "geo": "AT",
-    "decision": "rejected",
-    "reason": "skipped-capacity: non-infra rank 42 > max 2"
-  },
-  {
-    "runAt": "2026-11-29T08:46:33+00:00",
-    "keyword": "tv2 østjylland",
-    "geo": "DK",
-    "decision": "rejected",
-    "reason": "skipped-capacity: non-infra rank 43 > max 2"
-  },
-  {
-    "runAt": "2026-11-29T08:46:33+00:00",
-    "keyword": "göztepe",
-    "geo": "TR",
-    "decision": "rejected",
-    "reason": "skipped-capacity: non-infra rank 44 > max 2"
-  },
-  {
-    "runAt": "2026-11-29T08:46:33+00:00",
-    "keyword": "club universitario de deportes",
-    "geo": "PE",
-    "decision": "rejected",
-    "reason": "skipped-capacity: non-infra rank 45 > max 2"
-  },
-  {
-    "runAt": "2026-11-29T08:46:33+00:00",
-    "keyword": "alexandra daddario",
-    "geo": "US",
-    "decision": "rejected",
-    "reason": "skipped-capacity: non-infra rank 46 > max 2"
-  },
-  {
-    "runAt": "2026-11-29T08:46:33+00:00",
-    "keyword": "fortnite ending",
-    "geo": "US",
-    "decision": "rejected",
-    "reason": "skipped-capacity: non-infra rank 47 > max 2"
-  },
-  {
-    "runAt": "2026-11-29T08:46:33+00:00",
-    "keyword": "steuerreform",
-    "geo": "DE",
-    "decision": "rejected",
-    "reason": "skipped-capacity: non-infra rank 48 > max 2"
-  },
-  {
-    "runAt": "2026-11-29T08:46:33+00:00",
-    "keyword": "alexander blessin",
-    "geo": "DE",
-    "decision": "rejected",
-    "reason": "skipped-capacity: non-infra rank 49 > max 2"
-  },
-  {
-    "runAt": "2026-11-29T08:46:33+00:00",
-    "keyword": "f1 gp du qatar",
-    "geo": "FR",
-    "decision": "rejected",
-    "reason": "skipped-capacity: non-infra rank 50 > max 2"
-  },
-  {
-    "runAt": "2026-11-29T08:46:33+00:00",
-    "keyword": "cristian chivu",
-    "geo": "IT",
-    "decision": "rejected",
-    "reason": "skipped-capacity: non-infra rank 51 > max 2"
-  },
-  {
-    "runAt": "2026-11-29T08:46:33+00:00",
-    "keyword": "de telegraaf",
-    "geo": "NL",
-    "decision": "rejected",
-    "reason": "skipped-capacity: non-infra rank 52 > max 2"
-  },
-  {
-    "runAt": "2026-11-29T08:46:33+00:00",
-    "keyword": "lotto wyniki ostatnie losowanie wygrane lotto lotto plus",
-    "geo": "PL",
-    "decision": "rejected",
-    "reason": "skipped-capacity: non-infra rank 53 > max 2"
-  },
-  {
-    "runAt": "2026-11-29T08:46:33+00:00",
-    "keyword": "the voice of poland michał szpak",
-    "geo": "PL",
-    "decision": "rejected",
-    "reason": "skipped-capacity: non-infra rank 54 > max 2"
-  },
-  {
-    "runAt": "2026-11-29T08:46:33+00:00",
-    "keyword": "luk lublin",
-    "geo": "PL",
-    "decision": "rejected",
-    "reason": "skipped-capacity: non-infra rank 55 > max 2"
-  },
-  {
-    "runAt": "2026-11-29T08:46:33+00:00",
-    "keyword": "plantium s.a.",
-    "geo": "AR",
-    "decision": "rejected",
-    "reason": "skipped-capacity: non-infra rank 56 > max 2"
-  },
-  {
-    "runAt": "2026-11-29T08:46:33+00:00",
-    "keyword": "los ángeles",
-    "geo": "AR",
-    "decision": "rejected",
-    "reason": "skipped-capacity: non-infra rank 57 > max 2"
-  },
-  {
-    "runAt": "2026-11-29T08:46:33+00:00",
-    "keyword": "klia",
-    "geo": "SG",
-    "decision": "rejected",
-    "reason": "skipped-capacity: non-infra rank 58 > max 2"
-  },
-  {
-    "runAt": "2026-11-29T08:46:33+00:00",
-    "keyword": "el niño",
-    "geo": "SG",
-    "decision": "rejected",
-    "reason": "skipped-capacity: non-infra rank 59 > max 2"
-  },
-  {
-    "runAt": "2026-11-29T08:46:33+00:00",
-    "keyword": "rugby union world rankings",
-    "geo": "ZA",
-    "decision": "rejected",
-    "reason": "skipped-capacity: non-infra rank 60 > max 2"
-  },
-  {
-    "runAt": "2026-11-29T08:46:33+00:00",
-    "keyword": "qatar grand prix",
-    "geo": "ZA",
-    "decision": "rejected",
-    "reason": "skipped-capacity: non-infra rank 61 > max 2"
-  },
-  {
-    "runAt": "2026-11-29T08:46:33+00:00",
-    "keyword": "durban city caf confederation cup",
-    "geo": "ZA",
-    "decision": "rejected",
-    "reason": "skipped-capacity: non-infra rank 62 > max 2"
-  },
-  {
-    "runAt": "2026-11-29T08:46:33+00:00",
-    "keyword": "death notice",
-    "geo": "IE",
-    "decision": "rejected",
-    "reason": "skipped-capacity: non-infra rank 63 > max 2"
-  },
-  {
-    "runAt": "2026-11-29T08:46:33+00:00",
-    "keyword": "ireland",
-    "geo": "IE",
-    "decision": "rejected",
-    "reason": "skipped-capacity: non-infra rank 64 > max 2"
-  },
-  {
-    "runAt": "2026-11-29T08:46:33+00:00",
-    "keyword": "wetland",
-    "geo": "NZ",
-    "decision": "rejected",
-    "reason": "skipped-capacity: non-infra rank 65 > max 2"
-  },
-  {
-    "runAt": "2026-11-29T08:46:33+00:00",
-    "keyword": "philippine airlines flight pr2923 emergency",
-    "geo": "PH",
-    "decision": "rejected",
-    "reason": "skipped-capacity: non-infra rank 66 > max 2"
-  },
-  {
-    "runAt": "2026-11-29T08:46:33+00:00",
-    "keyword": "rempuh",
-    "geo": "MY",
-    "decision": "rejected",
-    "reason": "skipped-capacity: non-infra rank 67 > max 2"
-  },
-  {
-    "runAt": "2026-11-29T08:46:33+00:00",
-    "keyword": "james mwangi",
-    "geo": "KE",
-    "decision": "rejected",
-    "reason": "skipped-capacity: non-infra rank 68 > max 2"
-  },
-  {
-    "runAt": "2026-11-29T08:46:33+00:00",
-    "keyword": "schule",
-    "geo": "AT",
-    "decision": "rejected",
-    "reason": "skipped-capacity: non-infra rank 69 > max 2"
-  },
-  {
-    "runAt": "2026-11-29T08:46:33+00:00",
-    "keyword": "finanslov 2027",
-    "geo": "DK",
-    "decision": "rejected",
-    "reason": "skipped-capacity: non-infra rank 70 > max 2"
-  },
-  {
-    "runAt": "2026-11-29T08:46:33+00:00",
-    "keyword": "erik valnes",
-    "geo": "NO",
-    "decision": "rejected",
-    "reason": "skipped-capacity: non-infra rank 71 > max 2"
-  },
-  {
-    "runAt": "2026-11-29T08:46:33+00:00",
-    "keyword": "aleksi valavuori",
-    "geo": "FI",
-    "decision": "rejected",
-    "reason": "skipped-capacity: non-infra rank 72 > max 2"
-  },
-  {
-    "runAt": "2026-11-29T08:46:33+00:00",
-    "keyword": "gigi becali",
-    "geo": "RO",
-    "decision": "rejected",
-    "reason": "skipped-capacity: non-infra rank 73 > max 2"
-  },
-  {
-    "runAt": "2026-11-29T08:46:33+00:00",
-    "keyword": "dan petrescu",
-    "geo": "RO",
-    "decision": "rejected",
-    "reason": "skipped-capacity: non-infra rank 74 > max 2"
-  },
-  {
-    "runAt": "2026-11-29T08:46:33+00:00",
-    "keyword": "los angeles",
-    "geo": "RO",
-    "decision": "rejected",
-    "reason": "skipped-capacity: non-infra rank 75 > max 2"
-  },
-  {
-    "runAt": "2026-11-29T08:46:33+00:00",
-    "keyword": "rurick marcelo zumbale primo",
-    "geo": "CL",
-    "decision": "rejected",
-    "reason": "skipped-capacity: non-infra rank 76 > max 2"
-  },
-  {
-    "runAt": "2026-11-29T08:46:33+00:00",
-    "keyword": "la noche dorada peleas",
-    "geo": "CL",
-    "decision": "rejected",
-    "reason": "skipped-capacity: non-infra rank 77 > max 2"
-  },
-  {
-    "runAt": "2026-11-29T08:46:33+00:00",
-    "keyword": "seguridad",
-    "geo": "CO",
-    "decision": "rejected",
-    "reason": "skipped-capacity: non-infra rank 78 > max 2"
-  },
-  {
-    "runAt": "2026-11-29T08:46:33+00:00",
-    "keyword": "nhà máy",
-    "geo": "VN",
-    "decision": "rejected",
-    "reason": "skipped-capacity: non-infra rank 79 > max 2"
-  },
-  {
-    "runAt": "2026-11-29T08:46:33+00:00",
-    "keyword": "vonat",
-    "geo": "HU",
-    "decision": "rejected",
-    "reason": "skipped-capacity: non-infra rank 80 > max 2"
-  },
-  {
-    "runAt": "2026-11-29T08:46:33+00:00",
-    "keyword": "jim hiller postgame pittsburgh loss",
-    "geo": "CA",
-    "decision": "rejected",
-    "reason": "skipped-capacity: non-infra rank 81 > max 2"
-  },
-  {
-    "runAt": "2026-11-29T08:46:33+00:00",
-    "keyword": "sandra hüller",
-    "geo": "DE",
-    "decision": "rejected",
-    "reason": "skipped-capacity: non-infra rank 82 > max 2"
-  },
-  {
-    "runAt": "2026-11-29T08:46:33+00:00",
-    "keyword": "adventsgrüße 1 advent whatsapp",
-    "geo": "DE",
-    "decision": "rejected",
-    "reason": "skipped-capacity: non-infra rank 83 > max 2"
-  },
-  {
-    "runAt": "2026-11-29T08:46:33+00:00",
-    "keyword": "ayyoub bouaddi",
-    "geo": "FR",
-    "decision": "rejected",
-    "reason": "skipped-capacity: non-infra rank 84 > max 2"
-  },
-  {
-    "runAt": "2026-11-29T08:46:33+00:00",
-    "keyword": "jos verstappen",
-    "geo": "NL",
-    "decision": "rejected",
-    "reason": "skipped-capacity: non-infra rank 85 > max 2"
-  },
-  {
-    "runAt": "2026-11-29T08:46:33+00:00",
-    "keyword": "ziekte",
-    "geo": "NL",
-    "decision": "rejected",
-    "reason": "skipped-capacity: non-infra rank 86 > max 2"
-  },
-  {
-    "runAt": "2026-11-29T08:46:33+00:00",
-    "keyword": "mohammed ben sulayem",
-    "geo": "NL",
-    "decision": "rejected",
-    "reason": "skipped-capacity: non-infra rank 87 > max 2"
-  },
-  {
-    "runAt": "2026-11-29T08:46:33+00:00",
-    "keyword": "västerås hammarby",
-    "geo": "SE",
-    "decision": "rejected",
-    "reason": "skipped-capacity: non-infra rank 88 > max 2"
-  },
-  {
-    "runAt": "2026-11-29T08:46:33+00:00",
-    "keyword": "cezary kulesza",
-    "geo": "PL",
-    "decision": "rejected",
-    "reason": "skipped-capacity: non-infra rank 89 > max 2"
-  },
-  {
-    "runAt": "2026-11-29T08:46:33+00:00",
-    "keyword": "renata beger",
-    "geo": "PL",
-    "decision": "rejected",
-    "reason": "skipped-capacity: non-infra rank 90 > max 2"
-  },
-  {
-    "runAt": "2026-11-29T08:46:33+00:00",
-    "keyword": "multa",
-    "geo": "MX",
-    "decision": "rejected",
-    "reason": "skipped-capacity: non-infra rank 91 > max 2"
-  },
-  {
-    "runAt": "2026-11-29T08:46:33+00:00",
-    "keyword": "ferrocarril",
-    "geo": "AR",
-    "decision": "rejected",
-    "reason": "skipped-capacity: non-infra rank 92 > max 2"
-  },
-  {
-    "runAt": "2026-11-29T08:46:33+00:00",
-    "keyword": "jalan tol jagorawi",
-    "geo": "ID",
-    "decision": "rejected",
-    "reason": "skipped-capacity: non-infra rank 93 > max 2"
-  },
-  {
-    "runAt": "2026-11-29T08:46:33+00:00",
-    "keyword": "boeing 787 dreamliner",
-    "geo": "SG",
-    "decision": "rejected",
-    "reason": "skipped-capacity: non-infra rank 94 > max 2"
-  },
-  {
-    "runAt": "2026-11-29T08:46:33+00:00",
-    "keyword": "shannon tan",
-    "geo": "SG",
-    "decision": "rejected",
-    "reason": "skipped-capacity: non-infra rank 95 > max 2"
-  },
-  {
-    "runAt": "2026-11-29T08:46:33+00:00",
-    "keyword": "patrick kielty",
-    "geo": "IE",
-    "decision": "rejected",
-    "reason": "skipped-capacity: non-infra rank 96 > max 2"
-  },
-  {
-    "runAt": "2026-11-29T08:46:33+00:00",
-    "keyword": "ellis genge",
-    "geo": "NZ",
-    "decision": "rejected",
-    "reason": "skipped-capacity: non-infra rank 97 > max 2"
-  },
-  {
-    "runAt": "2026-11-29T08:46:33+00:00",
-    "keyword": "erwin tulfo",
-    "geo": "PH",
-    "decision": "rejected",
-    "reason": "skipped-capacity: non-infra rank 98 > max 2"
-  },
-  {
-    "runAt": "2026-11-29T08:46:33+00:00",
-    "keyword": "fire",
-    "geo": "PH",
-    "decision": "rejected",
-    "reason": "skipped-capacity: non-infra rank 99 > max 2"
-  },
-  {
-    "runAt": "2026-11-29T08:46:33+00:00",
-    "keyword": "dpwh mindanao avenue extension project",
-    "geo": "PH",
-    "decision": "rejected",
-    "reason": "skipped-capacity: non-infra rank 100 > max 2"
-  },
-  {
-    "runAt": "2026-11-29T08:46:33+00:00",
-    "keyword": "viktor gyökeres",
-    "geo": "NG",
-    "decision": "rejected",
-    "reason": "skipped-capacity: non-infra rank 101 > max 2"
-  },
-  {
-    "runAt": "2026-11-29T08:46:33+00:00",
-    "keyword": "ciberataque",
-    "geo": "PT",
-    "decision": "rejected",
-    "reason": "skipped-capacity: non-infra rank 102 > max 2"
-  },
-  {
-    "runAt": "2026-11-29T08:46:33+00:00",
-    "keyword": "jogador de futebol",
-    "geo": "PT",
-    "decision": "rejected",
-    "reason": "skipped-capacity: non-infra rank 103 > max 2"
-  },
-  {
-    "runAt": "2026-11-29T08:46:33+00:00",
-    "keyword": "melissa naschenweng",
-    "geo": "AT",
-    "decision": "rejected",
-    "reason": "skipped-capacity: non-infra rank 104 > max 2"
-  },
-  {
-    "runAt": "2026-11-29T08:46:33+00:00",
-    "keyword": "pinsdorf",
-    "geo": "AT",
-    "decision": "rejected",
-    "reason": "skipped-capacity: non-infra rank 105 > max 2"
-  },
-  {
-    "runAt": "2026-11-29T08:46:33+00:00",
-    "keyword": "heidi weng",
-    "geo": "NO",
-    "decision": "rejected",
-    "reason": "skipped-capacity: non-infra rank 106 > max 2"
-  },
-  {
-    "runAt": "2026-11-29T08:46:33+00:00",
-    "keyword": "snøfokk",
-    "geo": "NO",
-    "decision": "rejected",
-    "reason": "skipped-capacity: non-infra rank 107 > max 2"
-  },
-  {
-    "runAt": "2026-11-29T08:46:33+00:00",
-    "keyword": "telkku",
-    "geo": "FI",
-    "decision": "rejected",
-    "reason": "skipped-capacity: non-infra rank 108 > max 2"
-  },
-  {
-    "runAt": "2026-11-29T08:46:33+00:00",
-    "keyword": "elina valtonen",
-    "geo": "FI",
-    "decision": "rejected",
-    "reason": "skipped-capacity: non-infra rank 109 > max 2"
-  },
-  {
-    "runAt": "2026-11-29T08:46:33+00:00",
-    "keyword": "mikko rantanen",
-    "geo": "FI",
-    "decision": "rejected",
-    "reason": "skipped-capacity: non-infra rank 110 > max 2"
-  },
-  {
-    "runAt": "2026-11-29T08:46:33+00:00",
-    "keyword": "profesor",
-    "geo": "CZ",
-    "decision": "rejected",
-    "reason": "skipped-capacity: non-infra rank 111 > max 2"
-  },
-  {
-    "runAt": "2026-11-29T08:46:33+00:00",
-    "keyword": "29. listopad",
-    "geo": "CZ",
-    "decision": "rejected",
-    "reason": "skipped-capacity: non-infra rank 112 > max 2"
-  },
-  {
-    "runAt": "2026-11-29T08:46:33+00:00",
-    "keyword": "advent",
-    "geo": "CZ",
-    "decision": "rejected",
-    "reason": "skipped-capacity: non-infra rank 113 > max 2"
-  },
-  {
-    "runAt": "2026-11-29T08:46:33+00:00",
-    "keyword": "temperatură",
-    "geo": "RO",
-    "decision": "rejected",
-    "reason": "skipped-capacity: non-infra rank 114 > max 2"
-  },
-  {
-    "runAt": "2026-11-29T08:46:33+00:00",
-    "keyword": "starlink",
-    "geo": "RO",
-    "decision": "rejected",
-    "reason": "skipped-capacity: non-infra rank 115 > max 2"
-  },
-  {
-    "runAt": "2026-11-29T08:46:33+00:00",
-    "keyword": "mersin hava durumu",
-    "geo": "TR",
-    "decision": "rejected",
-    "reason": "skipped-capacity: non-infra rank 116 > max 2"
-  },
-  {
-    "runAt": "2026-11-29T08:46:33+00:00",
-    "keyword": "caribeña noche último sorteo",
-    "geo": "CO",
-    "decision": "rejected",
-    "reason": "skipped-capacity: non-infra rank 117 > max 2"
-  },
-  {
-    "runAt": "2026-11-29T08:46:33+00:00",
-    "keyword": "rockets - 76ers",
-    "geo": "PE",
-    "decision": "rejected",
-    "reason": "skipped-capacity: non-infra rank 118 > max 2"
-  },
-  {
-    "runAt": "2026-11-29T08:46:33+00:00",
-    "keyword": "primera división",
-    "geo": "PE",
-    "decision": "rejected",
-    "reason": "skipped-capacity: non-infra rank 119 > max 2"
-  },
-  {
-    "runAt": "2026-11-29T08:46:33+00:00",
-    "keyword": "x faktor 2026",
-    "geo": "HU",
-    "decision": "rejected",
-    "reason": "skipped-capacity: non-infra rank 120 > max 2"
-  },
-  {
-    "runAt": "2026-11-29T08:46:33+00:00",
-    "keyword": "bernard arnault",
-    "geo": "HU",
-    "decision": "rejected",
-    "reason": "skipped-capacity: non-infra rank 121 > max 2"
-  },
-  {
-    "runAt": "2026-11-29T08:46:33+00:00",
-    "keyword": "netflix",
-    "geo": "HU",
-    "decision": "rejected",
-    "reason": "skipped-capacity: non-infra rank 122 > max 2"
-  },
-  {
-    "runAt": "2026-11-29T08:46:35+00:00",
-    "keyword": "jensen huang us congress testimony",
-    "geo": "MY",
-    "decision": "published",
-    "reason": "score 1.0 (rules)",
-    "slug": "2026-11-29-jensen-huang-us-congress-testimony"
-  },
-  {
-    "runAt": "2026-11-29T08:46:36+00:00",
-    "keyword": "artificial intelligence solving math problems",
-    "geo": "AU",
-    "decision": "published",
-    "reason": "score 1.0 (rules)",
-    "slug": "2026-11-29-artificial-intelligence-solving-math-problems"
-  },
-  {
-    "runAt": "2026-11-29T08:46:38+00:00",
-    "keyword": "data center",
-    "geo": "AU",
-    "decision": "published",
-    "reason": "score 1.0 (rules)",
-    "slug": "2026-11-29-data-center"
-  },
-  {
-    "runAt": "2026-11-29T08:46:40+00:00",
-    "keyword": "andrej karpathy",
-    "geo": "CH",
-    "decision": "rejected",
-    "reason": "review gate: ungrounded number in text: 45,000; ungrounded number in text: 45,000"
-  },
-  {
-    "runAt": "2026-11-29T08:46:44+00:00",
-    "keyword": "rockstar games gta vi pc",
-    "geo": "DE",
-    "decision": "published",
-    "reason": "score 1.0 (rules)",
-    "slug": "2026-11-29-rockstar-games-gta-vi-pc"
-  },
-  {
-    "runAt": "2026-11-29T08:46:45+00:00",
-    "keyword": "inquinamento",
-    "geo": "IT",
-    "decision": "published",
-    "reason": "score 1.0 (rules)",
-    "slug": "2026-11-29-inquinamento"
-  },
-  {
-    "runAt": "2026-11-29T08:46:47+00:00",
-    "keyword": "playstation",
-    "geo": "HU",
-    "decision": "published",
-    "reason": "score 1.0 (rules)",
-    "slug": "2026-11-29-playstation"
-  },
-  {
-    "runAt": "2026-11-29T08:46:49+00:00",
-    "keyword": "iphone",
-    "geo": "VN",
-    "decision": "published",
-    "reason": "score 1.0 (rules)",
-    "slug": "2026-11-29-iphone"
-  },
-  {
-    "runAt": "2026-11-29T17:50:57+00:00",
-    "keyword": "nintendo switch cyber monday deals",
-    "geo": "US",
-    "decision": "rejected",
-    "reason": "low-volume: 200 < 500"
-  },
-  {
-    "runAt": "2026-11-29T17:50:57+00:00",
-    "keyword": "denzel boston",
-    "geo": "US",
-    "decision": "rejected",
-    "reason": "low-volume: 200 < 500"
-  },
-  {
-    "runAt": "2026-11-29T17:50:57+00:00",
-    "keyword": "kai havertz",
-    "geo": "US",
-    "decision": "rejected",
-    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
-  },
-  {
-    "runAt": "2026-11-29T17:50:57+00:00",
-    "keyword": "la liga stats",
-    "geo": "US",
-    "decision": "rejected",
-    "reason": "low-volume: 200 < 500"
-  },
-  {
-    "runAt": "2026-11-29T17:50:57+00:00",
-    "keyword": "jakobi meyers",
-    "geo": "US",
-    "decision": "rejected",
-    "reason": "low-volume: 200 < 500"
-  },
-  {
-    "runAt": "2026-11-29T17:50:57+00:00",
-    "keyword": "vikings vs falcons",
-    "geo": "GB",
-    "decision": "rejected",
-    "reason": "low-volume: 200 < 500"
-  },
-  {
-    "runAt": "2026-11-29T17:50:57+00:00",
-    "keyword": "f1 vote",
-    "geo": "GB",
-    "decision": "rejected",
-    "reason": "low-volume: 200 < 500"
-  },
-  {
-    "runAt": "2026-11-29T17:50:57+00:00",
-    "keyword": "man city manager",
-    "geo": "GB",
-    "decision": "rejected",
-    "reason": "low-volume: 200 < 500"
-  },
-  {
-    "runAt": "2026-11-29T17:50:57+00:00",
-    "keyword": "deportivo de la coruna vs fc barcelona standings",
-    "geo": "GB",
-    "decision": "rejected",
-    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
-  },
-  {
-    "runAt": "2026-11-29T17:50:57+00:00",
-    "keyword": "karl dickson",
-    "geo": "GB",
-    "decision": "rejected",
-    "reason": "low-volume: 200 < 500"
-  },
-  {
-    "runAt": "2026-11-29T17:50:57+00:00",
-    "keyword": "dolphins vs jets",
-    "geo": "GB",
-    "decision": "rejected",
-    "reason": "low-volume: 200 < 500"
-  },
-  {
-    "runAt": "2026-11-29T17:50:57+00:00",
-    "keyword": "scottish cup draw",
-    "geo": "GB",
-    "decision": "rejected",
-    "reason": "low-volume: 200 < 500"
-  },
-  {
-    "runAt": "2026-11-29T17:50:57+00:00",
-    "keyword": "deportivo de la coruna vs fc barcelona standings",
-    "geo": "CA",
-    "decision": "rejected",
-    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
-  },
-  {
-    "runAt": "2026-11-29T17:50:57+00:00",
-    "keyword": "celta vs villarreal",
-    "geo": "CA",
-    "decision": "rejected",
-    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
-  },
-  {
-    "runAt": "2026-11-29T17:50:57+00:00",
-    "keyword": "la liga",
-    "geo": "CA",
-    "decision": "rejected",
-    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
-  },
-  {
-    "runAt": "2026-11-29T17:50:57+00:00",
-    "keyword": "giants vs colts",
-    "geo": "CA",
-    "decision": "rejected",
-    "reason": "low-volume: 200 < 500"
-  },
-  {
-    "runAt": "2026-11-29T17:50:57+00:00",
-    "keyword": "kimi antonelli",
-    "geo": "CA",
-    "decision": "rejected",
-    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
-  },
-  {
-    "runAt": "2026-11-29T17:50:57+00:00",
-    "keyword": "pastor",
-    "geo": "CA",
-    "decision": "rejected",
-    "reason": "low-volume: 100 < 500"
-  },
-  {
-    "runAt": "2026-11-29T17:50:57+00:00",
-    "keyword": "laliga",
-    "geo": "AU",
-    "decision": "rejected",
-    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
-  },
-  {
-    "runAt": "2026-11-29T17:50:57+00:00",
-    "keyword": "hearts vs celtic",
-    "geo": "AU",
-    "decision": "rejected",
-    "reason": "blacklist C4-gossip: matched 'arrested'"
-  },
-  {
-    "runAt": "2026-11-29T17:50:57+00:00",
-    "keyword": "stock market today",
-    "geo": "AU",
-    "decision": "rejected",
-    "reason": "low-volume: 200 < 500"
-  },
-  {
-    "runAt": "2026-11-29T17:50:57+00:00",
-    "keyword": "kayo",
-    "geo": "AU",
-    "decision": "rejected",
-    "reason": "low-volume: 100 < 500"
-  },
-  {
-    "runAt": "2026-11-29T17:50:57+00:00",
-    "keyword": "fulham vs bournemouth",
-    "geo": "AU",
-    "decision": "rejected",
-    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
-  },
-  {
-    "runAt": "2026-11-29T17:50:57+00:00",
-    "keyword": "sassuolo vs napoli",
-    "geo": "AU",
-    "decision": "rejected",
-    "reason": "low-volume: 100 < 500"
-  },
-  {
-    "runAt": "2026-11-29T17:50:57+00:00",
-    "keyword": "bruno guimarães",
-    "geo": "IN",
-    "decision": "rejected",
-    "reason": "low-volume: 200 < 500"
-  },
-  {
-    "runAt": "2026-11-29T17:50:57+00:00",
-    "keyword": "abdukodir khusanov",
-    "geo": "IN",
-    "decision": "rejected",
-    "reason": "low-volume: 200 < 500"
-  },
-  {
-    "runAt": "2026-11-29T17:50:57+00:00",
-    "keyword": "sc freiburg vs rb leipzig standings",
-    "geo": "IN",
-    "decision": "rejected",
-    "reason": "low-volume: 200 < 500"
-  },
-  {
-    "runAt": "2026-11-29T17:50:57+00:00",
-    "keyword": "david raya",
-    "geo": "IN",
-    "decision": "rejected",
-    "reason": "low-volume: 200 < 500"
-  },
-  {
-    "runAt": "2026-11-29T17:50:57+00:00",
-    "keyword": "frenkie de jong",
-    "geo": "IN",
-    "decision": "rejected",
-    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
-  },
-  {
-    "runAt": "2026-11-29T17:50:57+00:00",
-    "keyword": "mikel merino",
-    "geo": "IN",
-    "decision": "rejected",
-    "reason": "low-volume: 200 < 500"
-  },
-  {
-    "runAt": "2026-11-29T17:50:57+00:00",
-    "keyword": "h-1b visa",
-    "geo": "IN",
-    "decision": "rejected",
-    "reason": "low-volume: 200 < 500"
-  },
-  {
-    "runAt": "2026-11-29T17:50:57+00:00",
-    "keyword": "wetterwarnung",
-    "geo": "DE",
-    "decision": "rejected",
-    "reason": "low-volume: 200 < 500"
-  },
-  {
-    "runAt": "2026-11-29T17:50:57+00:00",
-    "keyword": "spain election",
-    "geo": "DE",
-    "decision": "rejected",
-    "reason": "low-volume: 100 < 500"
-  },
-  {
-    "runAt": "2026-11-29T17:50:57+00:00",
-    "keyword": "lamine yamal",
-    "geo": "DE",
-    "decision": "rejected",
-    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
-  },
-  {
-    "runAt": "2026-11-29T17:50:57+00:00",
-    "keyword": "fca",
-    "geo": "DE",
-    "decision": "rejected",
-    "reason": "low-volume: 200 < 500"
-  },
-  {
-    "runAt": "2026-11-29T17:50:57+00:00",
-    "keyword": "landratswahl schwalm-eder-kreis 2026",
-    "geo": "DE",
-    "decision": "rejected",
-    "reason": "C5-sources: no named news source in feed"
-  },
-  {
-    "runAt": "2026-11-29T17:50:57+00:00",
-    "keyword": "vikings – falcons",
-    "geo": "DE",
-    "decision": "rejected",
-    "reason": "low-volume: 200 < 500"
-  },
-  {
-    "runAt": "2026-11-29T17:50:57+00:00",
-    "keyword": "rüstungsindustrie",
-    "geo": "DE",
-    "decision": "rejected",
-    "reason": "low-volume: 200 < 500"
-  },
-  {
-    "runAt": "2026-11-29T17:50:57+00:00",
-    "keyword": "kreuztal",
-    "geo": "DE",
-    "decision": "rejected",
-    "reason": "low-volume: 200 < 500"
-  },
-  {
-    "runAt": "2026-11-29T17:50:57+00:00",
-    "keyword": "kimi antonelli",
-    "geo": "BR",
-    "decision": "rejected",
-    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
-  },
-  {
-    "runAt": "2026-11-29T17:50:57+00:00",
-    "keyword": "enzo fernández",
-    "geo": "BR",
-    "decision": "rejected",
-    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
-  },
-  {
-    "runAt": "2026-11-29T17:50:57+00:00",
-    "keyword": "aris salonika olympiakos 29/11/2026",
-    "geo": "BR",
-    "decision": "rejected",
-    "reason": "low-volume: 200 < 500"
-  },
-  {
-    "runAt": "2026-11-29T17:50:57+00:00",
-    "keyword": "yassir zabiri",
-    "geo": "BR",
-    "decision": "rejected",
-    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
-  },
-  {
-    "runAt": "2026-11-29T17:50:57+00:00",
-    "keyword": "christos tzolis",
-    "geo": "BR",
-    "decision": "rejected",
-    "reason": "low-volume: 100 < 500"
-  },
-  {
-    "runAt": "2026-11-29T17:50:57+00:00",
-    "keyword": "festival",
-    "geo": "BR",
-    "decision": "rejected",
-    "reason": "low-volume: 200 < 500"
-  },
-  {
-    "runAt": "2026-11-29T17:50:57+00:00",
-    "keyword": "onu",
-    "geo": "BR",
-    "decision": "rejected",
-    "reason": "low-volume: 100 < 500"
-  },
-  {
-    "runAt": "2026-11-29T17:50:57+00:00",
-    "keyword": "la liga",
-    "geo": "JP",
-    "decision": "rejected",
-    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
-  },
-  {
-    "runAt": "2026-11-29T17:50:57+00:00",
-    "keyword": "pakistan a vs sri lanka a",
-    "geo": "JP",
-    "decision": "rejected",
-    "reason": "low-volume: 100 < 500"
-  },
-  {
-    "runAt": "2026-11-29T17:50:57+00:00",
-    "keyword": "乃木坂46",
-    "geo": "JP",
-    "decision": "rejected",
-    "reason": "low-volume: 200 < 500"
-  },
-  {
-    "runAt": "2026-11-29T17:50:57+00:00",
-    "keyword": "ラミン・ヤマル",
-    "geo": "JP",
-    "decision": "rejected",
-    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
-  },
-  {
-    "runAt": "2026-11-29T17:50:57+00:00",
-    "keyword": "床田寛樹",
-    "geo": "JP",
-    "decision": "rejected",
-    "reason": "dedup: same keyword published within 7 days"
-  },
-  {
-    "runAt": "2026-11-29T17:50:57+00:00",
-    "keyword": "今井春花",
-    "geo": "JP",
-    "decision": "rejected",
-    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
-  },
-  {
-    "runAt": "2026-11-29T17:50:57+00:00",
-    "keyword": "健康保険",
-    "geo": "JP",
-    "decision": "rejected",
-    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
-  },
-  {
-    "runAt": "2026-11-29T17:50:57+00:00",
-    "keyword": "サーフィン",
-    "geo": "JP",
-    "decision": "rejected",
-    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
-  },
-  {
-    "runAt": "2026-11-29T17:50:57+00:00",
-    "keyword": "福留光帆",
-    "geo": "JP",
-    "decision": "rejected",
-    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
-  },
-  {
-    "runAt": "2026-11-29T17:50:57+00:00",
-    "keyword": "damian penaud",
-    "geo": "FR",
-    "decision": "rejected",
-    "reason": "low-volume: 200 < 500"
-  },
-  {
-    "runAt": "2026-11-29T17:50:57+00:00",
-    "keyword": "stade raoul-barrière",
-    "geo": "FR",
-    "decision": "rejected",
-    "reason": "low-volume: 100 < 500"
-  },
-  {
-    "runAt": "2026-11-29T17:50:57+00:00",
-    "keyword": "nous vivrons",
-    "geo": "FR",
-    "decision": "rejected",
-    "reason": "low-volume: 200 < 500"
-  },
-  {
-    "runAt": "2026-11-29T17:50:57+00:00",
-    "keyword": "wizards de washington",
-    "geo": "FR",
-    "decision": "rejected",
-    "reason": "low-volume: 200 < 500"
-  },
-  {
-    "runAt": "2026-11-29T17:50:57+00:00",
-    "keyword": "deportivo de la coruna vs fc barcelona standings",
-    "geo": "IT",
-    "decision": "rejected",
-    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
-  },
-  {
-    "runAt": "2026-11-29T17:50:57+00:00",
-    "keyword": "fluggesellschaft",
-    "geo": "IT",
-    "decision": "rejected",
-    "reason": "low-volume: 100 < 500"
-  },
-  {
-    "runAt": "2026-11-29T17:50:57+00:00",
-    "keyword": "novena dell'immacolata 2026",
-    "geo": "IT",
-    "decision": "rejected",
-    "reason": "low-volume: 100 < 500"
-  },
-  {
-    "runAt": "2026-11-29T17:50:57+00:00",
-    "keyword": "lamine yamal",
-    "geo": "IT",
-    "decision": "rejected",
-    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
-  },
-  {
-    "runAt": "2026-11-29T17:50:57+00:00",
-    "keyword": "torino - libertas livorno",
-    "geo": "IT",
-    "decision": "rejected",
-    "reason": "low-volume: 200 < 500"
-  },
-  {
-    "runAt": "2026-11-29T17:50:57+00:00",
-    "keyword": "paola caruso figlio",
-    "geo": "IT",
-    "decision": "rejected",
-    "reason": "low-volume: 200 < 500"
-  },
-  {
-    "runAt": "2026-11-29T17:50:57+00:00",
-    "keyword": "roma fc",
-    "geo": "IT",
-    "decision": "rejected",
-    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
-  },
-  {
-    "runAt": "2026-11-29T17:50:57+00:00",
-    "keyword": "city",
-    "geo": "ES",
-    "decision": "rejected",
-    "reason": "low-volume: 200 < 500"
-  },
-  {
-    "runAt": "2026-11-29T17:50:57+00:00",
-    "keyword": "monaco",
-    "geo": "ES",
-    "decision": "rejected",
-    "reason": "low-volume: 200 < 500"
-  },
-  {
-    "runAt": "2026-11-29T17:50:57+00:00",
-    "keyword": "deportivo de la coruna vs fc barcelona standings",
-    "geo": "ES",
-    "decision": "rejected",
-    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
-  },
-  {
-    "runAt": "2026-11-29T17:50:57+00:00",
-    "keyword": "classement deportivo – fc barcelone",
-    "geo": "ES",
-    "decision": "rejected",
-    "reason": "low-volume: 200 < 500"
-  },
-  {
-    "runAt": "2026-11-29T17:50:57+00:00",
-    "keyword": "3cat",
-    "geo": "ES",
-    "decision": "rejected",
-    "reason": "C5-sources: no named news source in feed"
-  },
-  {
-    "runAt": "2026-11-29T17:50:57+00:00",
-    "keyword": "cyber monday 2026",
-    "geo": "ES",
-    "decision": "rejected",
-    "reason": "low-volume: 200 < 500"
-  },
-  {
-    "runAt": "2026-11-29T17:50:57+00:00",
-    "keyword": "lara álvarez",
-    "geo": "ES",
-    "decision": "rejected",
-    "reason": "low-volume: 100 < 500"
-  },
-  {
-    "runAt": "2026-11-29T17:50:57+00:00",
-    "keyword": "el pais españa",
-    "geo": "ES",
-    "decision": "rejected",
-    "reason": "low-volume: 200 < 500"
-  },
-  {
-    "runAt": "2026-11-29T17:50:57+00:00",
-    "keyword": "celta - villarreal",
-    "geo": "NL",
-    "decision": "rejected",
-    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
-  },
-  {
-    "runAt": "2026-11-29T17:50:57+00:00",
-    "keyword": "standard - club brugge",
-    "geo": "NL",
-    "decision": "rejected",
-    "reason": "low-volume: 200 < 500"
-  },
-  {
-    "runAt": "2026-11-29T17:50:57+00:00",
-    "keyword": "sydney van hooijdonk",
-    "geo": "NL",
-    "decision": "rejected",
-    "reason": "low-volume: 200 < 500"
-  },
-  {
-    "runAt": "2026-11-29T17:50:57+00:00",
-    "keyword": "legia warszawa – wieczysta",
-    "geo": "NL",
-    "decision": "rejected",
-    "reason": "low-volume: 100 < 500"
-  },
-  {
-    "runAt": "2026-11-29T17:50:57+00:00",
-    "keyword": "roma - monza",
-    "geo": "NL",
-    "decision": "rejected",
-    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
-  },
-  {
-    "runAt": "2026-11-29T17:50:57+00:00",
-    "keyword": "fenerbahçe vs erzurumspor",
-    "geo": "NL",
-    "decision": "rejected",
-    "reason": "low-volume: 200 < 500"
-  },
-  {
-    "runAt": "2026-11-29T17:50:57+00:00",
-    "keyword": "joona luoto",
-    "geo": "SE",
-    "decision": "rejected",
-    "reason": "low-volume: 200 < 500"
-  },
-  {
-    "runAt": "2026-11-29T17:50:57+00:00",
-    "keyword": "musikhjälpen",
-    "geo": "SE",
-    "decision": "rejected",
-    "reason": "low-volume: 200 < 500"
-  },
-  {
-    "runAt": "2026-11-29T17:50:57+00:00",
-    "keyword": "socialdemokraterna",
-    "geo": "SE",
-    "decision": "rejected",
-    "reason": "low-volume: 200 < 500"
-  },
-  {
-    "runAt": "2026-11-29T17:50:57+00:00",
-    "keyword": "musikhjälpen 2026",
-    "geo": "SE",
-    "decision": "rejected",
-    "reason": "C5-sources: no named news source in feed"
-  },
-  {
-    "runAt": "2026-11-29T17:50:57+00:00",
-    "keyword": "poängställning i brighton & hove albion fc mot newcastle",
-    "geo": "SE",
-    "decision": "rejected",
-    "reason": "low-volume: 200 < 500"
-  },
-  {
-    "runAt": "2026-11-29T17:50:57+00:00",
-    "keyword": "tobias sana",
-    "geo": "SE",
-    "decision": "rejected",
-    "reason": "low-volume: 100 < 500"
-  },
-  {
-    "runAt": "2026-11-29T17:50:57+00:00",
-    "keyword": "bensinpriset",
-    "geo": "SE",
-    "decision": "rejected",
-    "reason": "low-volume: 100 < 500"
-  },
-  {
-    "runAt": "2026-11-29T17:50:57+00:00",
-    "keyword": "frank adjei",
-    "geo": "SE",
-    "decision": "rejected",
-    "reason": "low-volume: 200 < 500"
-  },
-  {
-    "runAt": "2026-11-29T17:50:57+00:00",
-    "keyword": "borussia – bayer leverkusen",
-    "geo": "PL",
-    "decision": "rejected",
-    "reason": "low-volume: 200 < 500"
-  },
-  {
-    "runAt": "2026-11-29T17:50:57+00:00",
-    "keyword": "paulina chylewska",
-    "geo": "PL",
-    "decision": "rejected",
-    "reason": "low-volume: 200 < 500"
-  },
-  {
-    "runAt": "2026-11-29T17:50:57+00:00",
-    "keyword": "rankingi sc freiburg – rb lipsk",
-    "geo": "PL",
-    "decision": "rejected",
-    "reason": "low-volume: 200 < 500"
-  },
-  {
-    "runAt": "2026-11-29T17:50:57+00:00",
-    "keyword": "lamine yamal",
-    "geo": "PL",
-    "decision": "rejected",
-    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
-  },
-  {
-    "runAt": "2026-11-29T17:50:57+00:00",
-    "keyword": "marta manowska",
-    "geo": "PL",
-    "decision": "rejected",
-    "reason": "low-volume: 200 < 500"
-  },
-  {
-    "runAt": "2026-11-29T17:50:57+00:00",
-    "keyword": "арсенал – манчестер сіті",
-    "geo": "PL",
-    "decision": "rejected",
-    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
-  },
-  {
-    "runAt": "2026-11-29T17:50:57+00:00",
-    "keyword": "dortmund - leverkusen",
-    "geo": "MX",
-    "decision": "rejected",
-    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
-  },
-  {
-    "runAt": "2026-11-29T17:50:57+00:00",
-    "keyword": "enzo fernández",
-    "geo": "MX",
-    "decision": "rejected",
-    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
-  },
-  {
-    "runAt": "2026-11-29T17:50:57+00:00",
-    "keyword": "toulouse vs",
-    "geo": "MX",
-    "decision": "rejected",
-    "reason": "low-volume: 100 < 500"
-  },
-  {
-    "runAt": "2026-11-29T17:50:57+00:00",
-    "keyword": "city",
-    "geo": "MX",
-    "decision": "rejected",
-    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
-  },
-  {
-    "runAt": "2026-11-29T17:50:57+00:00",
-    "keyword": "colts - giants",
-    "geo": "MX",
-    "decision": "rejected",
-    "reason": "low-volume: 200 < 500"
-  },
-  {
-    "runAt": "2026-11-29T17:50:57+00:00",
-    "keyword": "dolphins - jets",
-    "geo": "MX",
-    "decision": "rejected",
-    "reason": "low-volume: 200 < 500"
-  },
-  {
-    "runAt": "2026-11-29T17:50:57+00:00",
-    "keyword": "iztaccihuatl",
-    "geo": "MX",
-    "decision": "rejected",
-    "reason": "low-volume: 100 < 500"
-  },
-  {
-    "runAt": "2026-11-29T17:50:57+00:00",
-    "keyword": "hoffenheim vs",
-    "geo": "MX",
-    "decision": "rejected",
-    "reason": "low-volume: 100 < 500"
-  },
-  {
-    "runAt": "2026-11-29T17:50:57+00:00",
-    "keyword": "russell",
-    "geo": "AR",
-    "decision": "rejected",
-    "reason": "low-volume: 100 < 500"
-  },
-  {
-    "runAt": "2026-11-29T17:50:57+00:00",
-    "keyword": "lamine yamal",
-    "geo": "AR",
-    "decision": "rejected",
-    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
-  },
-  {
-    "runAt": "2026-11-29T17:50:57+00:00",
-    "keyword": "central vs barracas",
-    "geo": "AR",
-    "decision": "rejected",
-    "reason": "low-volume: 200 < 500"
-  },
-  {
-    "runAt": "2026-11-29T17:50:57+00:00",
-    "keyword": "rio ferdinand",
-    "geo": "AR",
-    "decision": "rejected",
-    "reason": "low-volume: 100 < 500"
-  },
-  {
-    "runAt": "2026-11-29T17:50:57+00:00",
-    "keyword": "fenerbahçe",
-    "geo": "AR",
-    "decision": "rejected",
-    "reason": "low-volume: 200 < 500"
-  },
-  {
-    "runAt": "2026-11-29T17:50:57+00:00",
-    "keyword": "city vs",
-    "geo": "AR",
-    "decision": "rejected",
-    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
-  },
-  {
-    "runAt": "2026-11-29T17:50:57+00:00",
-    "keyword": "city vs",
-    "geo": "ID",
-    "decision": "rejected",
-    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
-  },
-  {
-    "runAt": "2026-11-29T17:50:57+00:00",
-    "keyword": "kai havertz",
-    "geo": "ID",
-    "decision": "rejected",
-    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
-  },
-  {
-    "runAt": "2026-11-29T17:50:57+00:00",
-    "keyword": "twente",
-    "geo": "ID",
-    "decision": "rejected",
-    "reason": "low-volume: 100 < 500"
-  },
-  {
-    "runAt": "2026-11-29T17:50:57+00:00",
-    "keyword": "white",
-    "geo": "ID",
-    "decision": "rejected",
-    "reason": "low-volume: 100 < 500"
-  },
-  {
-    "runAt": "2026-11-29T17:50:57+00:00",
-    "keyword": "anthony gordon",
-    "geo": "ID",
-    "decision": "rejected",
-    "reason": "low-volume: 200 < 500"
-  },
-  {
-    "runAt": "2026-11-29T17:50:57+00:00",
-    "keyword": "taylor",
-    "geo": "ID",
-    "decision": "rejected",
-    "reason": "low-volume: 100 < 500"
-  },
-  {
-    "runAt": "2026-11-29T17:50:57+00:00",
-    "keyword": "abdukodir khusanov",
-    "geo": "ID",
-    "decision": "rejected",
-    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
-  },
-  {
-    "runAt": "2026-11-29T17:50:57+00:00",
-    "keyword": "sampdoria vs cremonese",
-    "geo": "ID",
-    "decision": "rejected",
-    "reason": "low-volume: 100 < 500"
-  },
-  {
-    "runAt": "2026-11-29T17:50:57+00:00",
-    "keyword": "deportivo de la coruna vs fc barcelona standings",
-    "geo": "SG",
-    "decision": "rejected",
-    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
-  },
-  {
-    "runAt": "2026-11-29T17:50:57+00:00",
-    "keyword": "f1 qatar",
-    "geo": "SG",
-    "decision": "rejected",
-    "reason": "low-volume: 100 < 500"
-  },
-  {
-    "runAt": "2026-11-29T17:50:57+00:00",
-    "keyword": "arsenal vs man city",
-    "geo": "SG",
-    "decision": "rejected",
-    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
-  },
-  {
-    "runAt": "2026-11-29T17:50:57+00:00",
-    "keyword": "sassuolo vs napoli",
-    "geo": "SG",
-    "decision": "rejected",
-    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
-  },
-  {
-    "runAt": "2026-11-29T17:50:57+00:00",
-    "keyword": "deportivo vs barcelona",
-    "geo": "SG",
-    "decision": "rejected",
-    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
-  },
-  {
-    "runAt": "2026-11-29T17:50:57+00:00",
-    "keyword": "qatar gp",
-    "geo": "SG",
-    "decision": "rejected",
-    "reason": "low-volume: 200 < 500"
-  },
-  {
-    "runAt": "2026-11-29T17:50:57+00:00",
-    "keyword": "crime",
-    "geo": "SG",
-    "decision": "rejected",
-    "reason": "low-volume: 200 < 500"
-  },
-  {
-    "runAt": "2026-11-29T17:50:57+00:00",
-    "keyword": "enzo fernández",
-    "geo": "ZA",
-    "decision": "rejected",
-    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
-  },
-  {
-    "runAt": "2026-11-29T17:50:57+00:00",
-    "keyword": "davis cup finals 2026",
-    "geo": "ZA",
-    "decision": "rejected",
-    "reason": "low-volume: 100 < 500"
-  },
-  {
-    "runAt": "2026-11-29T17:50:57+00:00",
-    "keyword": "cyber monday deals",
-    "geo": "ZA",
-    "decision": "rejected",
-    "reason": "low-volume: 200 < 500"
-  },
-  {
-    "runAt": "2026-11-29T17:50:57+00:00",
-    "keyword": "roma",
-    "geo": "ZA",
-    "decision": "rejected",
-    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
-  },
-  {
-    "runAt": "2026-11-29T17:50:57+00:00",
-    "keyword": "pec zwolle vs az",
-    "geo": "ZA",
-    "decision": "rejected",
-    "reason": "low-volume: 100 < 500"
-  },
-  {
-    "runAt": "2026-11-29T17:50:57+00:00",
-    "keyword": "man city games",
-    "geo": "ZA",
-    "decision": "rejected",
-    "reason": "low-volume: 100 < 500"
-  },
-  {
-    "runAt": "2026-11-29T17:50:57+00:00",
-    "keyword": "standard vs club brugge",
-    "geo": "ZA",
-    "decision": "rejected",
-    "reason": "low-volume: 200 < 500"
-  },
-  {
-    "runAt": "2026-11-29T17:50:57+00:00",
-    "keyword": "f1 live",
-    "geo": "ZA",
-    "decision": "rejected",
-    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
-  },
-  {
-    "runAt": "2026-11-29T17:50:57+00:00",
-    "keyword": "laliga stats",
-    "geo": "ZA",
-    "decision": "rejected",
-    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
-  },
-  {
-    "runAt": "2026-11-29T17:50:57+00:00",
-    "keyword": "roma vs monza",
-    "geo": "IE",
-    "decision": "rejected",
-    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
-  },
-  {
-    "runAt": "2026-11-29T17:50:57+00:00",
-    "keyword": "deportivo de la coruna vs fc barcelona standings",
-    "geo": "IE",
-    "decision": "rejected",
-    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
-  },
-  {
-    "runAt": "2026-11-29T17:50:57+00:00",
-    "keyword": "f1",
-    "geo": "IE",
-    "decision": "rejected",
-    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
-  },
-  {
-    "runAt": "2026-11-29T17:50:57+00:00",
-    "keyword": "spain elections",
-    "geo": "IE",
-    "decision": "rejected",
-    "reason": "low-volume: 100 < 500"
-  },
-  {
-    "runAt": "2026-11-29T17:50:57+00:00",
-    "keyword": "delta air lines",
-    "geo": "IE",
-    "decision": "rejected",
-    "reason": "low-volume: 200 < 500"
-  },
-  {
-    "runAt": "2026-11-29T17:50:57+00:00",
-    "keyword": "charles iii",
-    "geo": "IE",
-    "decision": "rejected",
-    "reason": "low-volume: 200 < 500"
-  },
-  {
-    "runAt": "2026-11-29T17:50:57+00:00",
-    "keyword": "yellow rain warning",
-    "geo": "IE",
-    "decision": "rejected",
-    "reason": "blacklist C3-tragedy: matched 'dies'"
-  },
-  {
-    "runAt": "2026-11-29T17:50:57+00:00",
-    "keyword": "elecciones españa",
-    "geo": "IE",
-    "decision": "rejected",
-    "reason": "C5-sources: no named news source in feed"
-  },
-  {
-    "runAt": "2026-11-29T17:50:57+00:00",
-    "keyword": "hull city",
-    "geo": "IE",
-    "decision": "rejected",
-    "reason": "low-volume: 100 < 500"
-  },
-  {
-    "runAt": "2026-11-29T17:50:57+00:00",
-    "keyword": "mauricio pochettino",
-    "geo": "IE",
-    "decision": "rejected",
-    "reason": "dedup: same keyword published within 7 days"
-  },
-  {
-    "runAt": "2026-11-29T17:50:57+00:00",
-    "keyword": "f1 results",
-    "geo": "NZ",
-    "decision": "rejected",
-    "reason": "low-volume: 200 < 500"
-  },
-  {
-    "runAt": "2026-11-29T17:50:57+00:00",
-    "keyword": "deportivo vs barcelona",
-    "geo": "NZ",
-    "decision": "rejected",
-    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
-  },
-  {
-    "runAt": "2026-11-29T17:50:57+00:00",
-    "keyword": "f1",
-    "geo": "NZ",
-    "decision": "rejected",
-    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
-  },
-  {
-    "runAt": "2026-11-29T17:50:57+00:00",
-    "keyword": "everton f.c. vs liverpool f.c. standings",
-    "geo": "NZ",
-    "decision": "rejected",
-    "reason": "low-volume: 200 < 500"
-  },
-  {
-    "runAt": "2026-11-29T17:50:57+00:00",
-    "keyword": "arsenal vs man city",
-    "geo": "NZ",
-    "decision": "rejected",
-    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
-  },
-  {
-    "runAt": "2026-11-29T17:50:57+00:00",
-    "keyword": "arsenal",
-    "geo": "NZ",
-    "decision": "rejected",
-    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
-  },
-  {
-    "runAt": "2026-11-29T17:50:57+00:00",
-    "keyword": "grand theft auto vi",
-    "geo": "NZ",
-    "decision": "rejected",
-    "reason": "low-volume: 200 < 500"
-  },
-  {
-    "runAt": "2026-11-29T17:50:57+00:00",
-    "keyword": "lotto first division $1m winner",
-    "geo": "NZ",
-    "decision": "rejected",
-    "reason": "low-volume: 200 < 500"
-  },
-  {
-    "runAt": "2026-11-29T17:50:57+00:00",
-    "keyword": "sunderland vs spurs",
-    "geo": "NZ",
-    "decision": "rejected",
-    "reason": "low-volume: 200 < 500"
-  },
-  {
-    "runAt": "2026-11-29T17:50:57+00:00",
-    "keyword": "vic sotto",
-    "geo": "PH",
-    "decision": "rejected",
-    "reason": "low-volume: 100 < 500"
-  },
-  {
-    "runAt": "2026-11-29T17:50:57+00:00",
-    "keyword": "arsenal vs man city",
-    "geo": "PH",
-    "decision": "rejected",
-    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
-  },
-  {
-    "runAt": "2026-11-29T17:50:57+00:00",
-    "keyword": "gaspard ulliel",
-    "geo": "PH",
-    "decision": "rejected",
-    "reason": "low-volume: 100 < 500"
-  },
-  {
-    "runAt": "2026-11-29T17:50:57+00:00",
-    "keyword": "deportivo vs barcelona",
-    "geo": "PH",
-    "decision": "rejected",
-    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
-  },
-  {
-    "runAt": "2026-11-29T17:50:57+00:00",
-    "keyword": "sunderland vs spurs",
-    "geo": "PH",
-    "decision": "rejected",
-    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
-  },
-  {
-    "runAt": "2026-11-29T17:50:57+00:00",
-    "keyword": "epl",
-    "geo": "PH",
-    "decision": "rejected",
-    "reason": "low-volume: 100 < 500"
-  },
-  {
-    "runAt": "2026-11-29T17:50:57+00:00",
-    "keyword": "liverpool",
-    "geo": "PH",
-    "decision": "rejected",
-    "reason": "low-volume: 100 < 500"
-  },
-  {
-    "runAt": "2026-11-29T17:50:57+00:00",
-    "keyword": "motogp",
-    "geo": "PH",
-    "decision": "rejected",
-    "reason": "low-volume: 200 < 500"
-  },
-  {
-    "runAt": "2026-11-29T17:50:57+00:00",
-    "keyword": "evidence",
-    "geo": "PH",
-    "decision": "rejected",
-    "reason": "low-volume: 200 < 500"
-  },
-  {
-    "runAt": "2026-11-29T17:50:57+00:00",
-    "keyword": "celta vs villarreal",
-    "geo": "MY",
-    "decision": "rejected",
-    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
-  },
-  {
-    "runAt": "2026-11-29T17:50:57+00:00",
-    "keyword": "f1 live stream",
-    "geo": "MY",
-    "decision": "rejected",
-    "reason": "low-volume: 200 < 500"
-  },
-  {
-    "runAt": "2026-11-29T17:50:57+00:00",
-    "keyword": "qatar gp 2026",
-    "geo": "MY",
-    "decision": "rejected",
-    "reason": "low-volume: 200 < 500"
-  },
-  {
-    "runAt": "2026-11-29T17:50:57+00:00",
-    "keyword": "qatar f1",
-    "geo": "MY",
-    "decision": "rejected",
-    "reason": "low-volume: 100 < 500"
-  },
-  {
-    "runAt": "2026-11-29T17:50:57+00:00",
-    "keyword": "bein sports",
-    "geo": "MY",
-    "decision": "rejected",
-    "reason": "low-volume: 200 < 500"
-  },
-  {
-    "runAt": "2026-11-29T17:50:57+00:00",
-    "keyword": "阿森纳 - 曼城",
-    "geo": "MY",
-    "decision": "rejected",
-    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
-  },
-  {
-    "runAt": "2026-11-29T17:50:57+00:00",
-    "keyword": "dortmund vs leverkusen",
-    "geo": "NG",
-    "decision": "rejected",
-    "reason": "low-volume: 200 < 500"
-  },
-  {
-    "runAt": "2026-11-29T17:50:57+00:00",
-    "keyword": "club brugge",
-    "geo": "NG",
-    "decision": "rejected",
-    "reason": "low-volume: 100 < 500"
-  },
-  {
-    "runAt": "2026-11-29T17:50:57+00:00",
-    "keyword": "az alkmaar",
-    "geo": "NG",
-    "decision": "rejected",
-    "reason": "low-volume: 200 < 500"
-  },
-  {
-    "runAt": "2026-11-29T17:50:57+00:00",
-    "keyword": "hajduk split",
-    "geo": "NG",
-    "decision": "rejected",
-    "reason": "C5-sources: no named news source in feed"
-  },
-  {
-    "runAt": "2026-11-29T17:50:57+00:00",
-    "keyword": "roma",
-    "geo": "NG",
-    "decision": "rejected",
-    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
-  },
-  {
-    "runAt": "2026-11-29T17:50:57+00:00",
-    "keyword": "standard vs club brugge",
-    "geo": "NG",
-    "decision": "rejected",
-    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
-  },
-  {
-    "runAt": "2026-11-29T17:50:57+00:00",
-    "keyword": "sc freiburg vs rb leipzig standings",
-    "geo": "NG",
-    "decision": "rejected",
-    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
-  },
-  {
-    "runAt": "2026-11-29T17:50:57+00:00",
-    "keyword": "dapo abiodun",
-    "geo": "NG",
-    "decision": "rejected",
-    "reason": "low-volume: 100 < 500"
-  },
-  {
-    "runAt": "2026-11-29T17:50:57+00:00",
-    "keyword": "enzo fernández",
-    "geo": "KE",
-    "decision": "rejected",
-    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
-  },
-  {
-    "runAt": "2026-11-29T17:50:57+00:00",
-    "keyword": "man city games",
-    "geo": "KE",
-    "decision": "rejected",
-    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
-  },
-  {
-    "runAt": "2026-11-29T17:50:57+00:00",
-    "keyword": "deportivo de la coruna vs fc barcelona standings",
-    "geo": "KE",
-    "decision": "rejected",
-    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
-  },
-  {
-    "runAt": "2026-11-29T17:50:57+00:00",
-    "keyword": "standard vs club brugge",
-    "geo": "KE",
-    "decision": "rejected",
-    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
-  },
-  {
-    "runAt": "2026-11-29T17:50:57+00:00",
-    "keyword": "roma",
-    "geo": "KE",
-    "decision": "rejected",
-    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
-  },
-  {
-    "runAt": "2026-11-29T17:50:57+00:00",
-    "keyword": "mikel merino",
-    "geo": "KE",
-    "decision": "rejected",
-    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
-  },
-  {
-    "runAt": "2026-11-29T17:50:57+00:00",
-    "keyword": "fenerbahçe vs erzurumspor",
-    "geo": "KE",
-    "decision": "rejected",
-    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
-  },
-  {
-    "runAt": "2026-11-29T17:50:57+00:00",
-    "keyword": "erling haaland",
-    "geo": "KE",
-    "decision": "rejected",
-    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
-  },
-  {
-    "runAt": "2026-11-29T17:50:57+00:00",
-    "keyword": "south africa vs france",
-    "geo": "KE",
-    "decision": "rejected",
-    "reason": "low-volume: 200 < 500"
-  },
-  {
-    "runAt": "2026-11-29T17:50:57+00:00",
-    "keyword": "celta de vigo - villarreal",
-    "geo": "PT",
-    "decision": "rejected",
-    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
-  },
-  {
-    "runAt": "2026-11-29T17:50:57+00:00",
-    "keyword": "liga 3",
-    "geo": "PT",
-    "decision": "rejected",
-    "reason": "low-volume: 100 < 500"
-  },
-  {
-    "runAt": "2026-11-29T17:50:57+00:00",
-    "keyword": "arsenal x city",
-    "geo": "PT",
-    "decision": "rejected",
-    "reason": "low-volume: 100 < 500"
-  },
-  {
-    "runAt": "2026-11-29T17:50:57+00:00",
-    "keyword": "isabel de herédia",
-    "geo": "PT",
-    "decision": "rejected",
-    "reason": "low-volume: 100 < 500"
-  },
-  {
-    "runAt": "2026-11-29T17:50:57+00:00",
-    "keyword": "pedro pascal",
-    "geo": "PT",
-    "decision": "rejected",
-    "reason": "low-volume: 200 < 500"
-  },
-  {
-    "runAt": "2026-11-29T17:50:57+00:00",
-    "keyword": "elecciones españa",
-    "geo": "PT",
-    "decision": "rejected",
-    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
-  },
-  {
-    "runAt": "2026-11-29T17:50:57+00:00",
-    "keyword": "south africa vs france",
-    "geo": "CH",
-    "decision": "rejected",
-    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
-  },
-  {
-    "runAt": "2026-11-29T17:50:57+00:00",
-    "keyword": "musetti",
-    "geo": "CH",
-    "decision": "rejected",
-    "reason": "low-volume: 100 < 500"
-  },
-  {
-    "runAt": "2026-11-29T17:50:57+00:00",
-    "keyword": "coppa davis",
-    "geo": "CH",
-    "decision": "rejected",
-    "reason": "low-volume: 100 < 500"
-  },
-  {
-    "runAt": "2026-11-29T17:50:57+00:00",
-    "keyword": "sanae takaichi",
-    "geo": "CH",
-    "decision": "rejected",
-    "reason": "low-volume: 100 < 500"
-  },
-  {
-    "runAt": "2026-11-29T17:50:57+00:00",
-    "keyword": "riesenslalom männer heute",
-    "geo": "CH",
-    "decision": "rejected",
-    "reason": "low-volume: 100 < 500"
-  },
-  {
-    "runAt": "2026-11-29T17:50:57+00:00",
-    "keyword": "roma - monza",
-    "geo": "CH",
-    "decision": "rejected",
-    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
-  },
-  {
-    "runAt": "2026-11-29T17:50:57+00:00",
-    "keyword": "hoffenheim – augsburg",
-    "geo": "CH",
-    "decision": "rejected",
-    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
-  },
-  {
-    "runAt": "2026-11-29T17:50:57+00:00",
-    "keyword": "wahlen thun",
-    "geo": "CH",
-    "decision": "rejected",
-    "reason": "low-volume: 100 < 500"
-  },
-  {
-    "runAt": "2026-11-29T17:50:57+00:00",
-    "keyword": "skirennen heute",
-    "geo": "CH",
-    "decision": "rejected",
-    "reason": "low-volume: 200 < 500"
-  },
-  {
-    "runAt": "2026-11-29T17:50:57+00:00",
-    "keyword": "dortmund – leverkusen",
-    "geo": "AT",
-    "decision": "rejected",
-    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
-  },
-  {
-    "runAt": "2026-11-29T17:50:57+00:00",
-    "keyword": "kryptowährung",
-    "geo": "AT",
-    "decision": "rejected",
-    "reason": "low-volume: 100 < 500"
-  },
-  {
     "runAt": "2026-11-29T17:50:57+00:00",
     "keyword": "kimi antonelli",
     "geo": "AT",
@@ -7011,5 +4204,2811 @@
     "decision": "published",
     "reason": "score 1.0 (rules)",
     "slug": "2026-11-30-mike-evans"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "bank",
+    "geo": "US",
+    "decision": "rejected",
+    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "allison saul boulder city",
+    "geo": "US",
+    "decision": "rejected",
+    "reason": "blacklist C3-tragedy: matched 'shooting'"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "boss",
+    "geo": "US",
+    "decision": "rejected",
+    "reason": "low-volume: 100 < 500"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "delimitation bill",
+    "geo": "US",
+    "decision": "rejected",
+    "reason": "low-volume: 200 < 500"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "paul walker",
+    "geo": "US",
+    "decision": "rejected",
+    "reason": "low-volume: 200 < 500"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "sunday post thanksgiving flight status",
+    "geo": "US",
+    "decision": "rejected",
+    "reason": "low-volume: 200 < 500"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "christchurch weather",
+    "geo": "US",
+    "decision": "rejected",
+    "reason": "low-volume: 200 < 500"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "polly james",
+    "geo": "GB",
+    "decision": "rejected",
+    "reason": "low-volume: 100 < 500"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "max verstappen qatar grand prix damage",
+    "geo": "GB",
+    "decision": "rejected",
+    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "delimitation bill",
+    "geo": "GB",
+    "decision": "rejected",
+    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "robert wagner",
+    "geo": "GB",
+    "decision": "rejected",
+    "reason": "blacklist C3-tragedy: matched 'died'"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "haissem hassan",
+    "geo": "GB",
+    "decision": "rejected",
+    "reason": "low-volume: 100 < 500"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "martin lewis money saving expert",
+    "geo": "GB",
+    "decision": "rejected",
+    "reason": "low-volume: 100 < 500"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "dakota johnson",
+    "geo": "GB",
+    "decision": "rejected",
+    "reason": "low-volume: 100 < 500"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "policier",
+    "geo": "CA",
+    "decision": "rejected",
+    "reason": "low-volume: 100 < 500"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "delimitation bill",
+    "geo": "CA",
+    "decision": "rejected",
+    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "israel",
+    "geo": "CA",
+    "decision": "rejected",
+    "reason": "low-volume: 200 < 500"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "michael mayer",
+    "geo": "CA",
+    "decision": "rejected",
+    "reason": "low-volume: 100 < 500"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "cruz azul",
+    "geo": "CA",
+    "decision": "rejected",
+    "reason": "low-volume: 200 < 500"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "carson schwesinger",
+    "geo": "CA",
+    "decision": "rejected",
+    "reason": "low-volume: 100 < 500"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "brandon ingram",
+    "geo": "CA",
+    "decision": "rejected",
+    "reason": "low-volume: 200 < 500"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "pedro pascal interview",
+    "geo": "AU",
+    "decision": "rejected",
+    "reason": "low-volume: 200 < 500"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "cricket news",
+    "geo": "AU",
+    "decision": "rejected",
+    "reason": "low-volume: 200 < 500"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "princess kate three peaks documentary",
+    "geo": "AU",
+    "decision": "rejected",
+    "reason": "low-volume: 100 < 500"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "heytea",
+    "geo": "AU",
+    "decision": "rejected",
+    "reason": "low-volume: 200 < 500"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "we are mobilise australia homeless charity",
+    "geo": "AU",
+    "decision": "rejected",
+    "reason": "low-volume: 100 < 500"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "john wayne",
+    "geo": "AU",
+    "decision": "rejected",
+    "reason": "low-volume: 200 < 500"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "martin alciaturi",
+    "geo": "AU",
+    "decision": "rejected",
+    "reason": "low-volume: 200 < 500"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "शर्वरी वाघ",
+    "geo": "IN",
+    "decision": "rejected",
+    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "അനുപമ പരമേശ്വരന്",
+    "geo": "IN",
+    "decision": "rejected",
+    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "wochenhoroskop",
+    "geo": "DE",
+    "decision": "rejected",
+    "reason": "low-volume: 200 < 500"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "vanessa borck",
+    "geo": "DE",
+    "decision": "rejected",
+    "reason": "low-volume: 100 < 500"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "karoline offigstad knotten",
+    "geo": "DE",
+    "decision": "rejected",
+    "reason": "low-volume: 200 < 500"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "stürmer",
+    "geo": "DE",
+    "decision": "rejected",
+    "reason": "low-volume: 200 < 500"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "hormus",
+    "geo": "DE",
+    "decision": "rejected",
+    "reason": "C5-sources: no named news source in feed"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "sam darnold",
+    "geo": "DE",
+    "decision": "rejected",
+    "reason": "low-volume: 200 < 500"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "alsfeld",
+    "geo": "DE",
+    "decision": "rejected",
+    "reason": "low-volume: 200 < 500"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "john stewart",
+    "geo": "BR",
+    "decision": "rejected",
+    "reason": "low-volume: 200 < 500"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "justin bieber",
+    "geo": "BR",
+    "decision": "rejected",
+    "reason": "low-volume: 100 < 500"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "cruz azul fc",
+    "geo": "BR",
+    "decision": "rejected",
+    "reason": "low-volume: 100 < 500"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "denzel washington",
+    "geo": "BR",
+    "decision": "rejected",
+    "reason": "low-volume: 200 < 500"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "lindbergh farias",
+    "geo": "BR",
+    "decision": "rejected",
+    "reason": "low-volume: 100 < 500"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "liga mx",
+    "geo": "BR",
+    "decision": "rejected",
+    "reason": "low-volume: 200 < 500"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "ダウンタウン",
+    "geo": "JP",
+    "decision": "rejected",
+    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "山田龍聖",
+    "geo": "JP",
+    "decision": "rejected",
+    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "ゴルフ日本シリーズ",
+    "geo": "JP",
+    "decision": "rejected",
+    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "8035",
+    "geo": "JP",
+    "decision": "rejected",
+    "reason": "low-volume: 200 < 500"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "エスピノーザ",
+    "geo": "JP",
+    "decision": "rejected",
+    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "日産・テラノ",
+    "geo": "JP",
+    "decision": "rejected",
+    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "エアアジア",
+    "geo": "JP",
+    "decision": "rejected",
+    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "東国 原 春香",
+    "geo": "JP",
+    "decision": "rejected",
+    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "ラピダス",
+    "geo": "JP",
+    "decision": "rejected",
+    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "気象庁",
+    "geo": "JP",
+    "decision": "rejected",
+    "reason": "dedup: same keyword published within 7 days"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "luge",
+    "geo": "FR",
+    "decision": "rejected",
+    "reason": "low-volume: 200 < 500"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "hilary swank",
+    "geo": "FR",
+    "decision": "rejected",
+    "reason": "low-volume: 200 < 500"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "a47",
+    "geo": "FR",
+    "decision": "rejected",
+    "reason": "low-volume: 100 < 500"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "kim jong-un",
+    "geo": "FR",
+    "decision": "rejected",
+    "reason": "low-volume: 200 < 500"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "émilien jacquelin",
+    "geo": "FR",
+    "decision": "rejected",
+    "reason": "low-volume: 100 < 500"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "ethan hawke",
+    "geo": "FR",
+    "decision": "rejected",
+    "reason": "low-volume: 100 < 500"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "roberto dipiazza",
+    "geo": "IT",
+    "decision": "rejected",
+    "reason": "low-volume: 100 < 500"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "nikkei 225",
+    "geo": "IT",
+    "decision": "rejected",
+    "reason": "low-volume: 200 < 500"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "iran news",
+    "geo": "IT",
+    "decision": "rejected",
+    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "moses concas",
+    "geo": "IT",
+    "decision": "rejected",
+    "reason": "low-volume: 200 < 500"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "pietro ceccatelli",
+    "geo": "IT",
+    "decision": "rejected",
+    "reason": "low-volume: 200 < 500"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "ibex",
+    "geo": "ES",
+    "decision": "rejected",
+    "reason": "low-volume: 200 < 500"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "salvados gran hermano vip",
+    "geo": "ES",
+    "decision": "rejected",
+    "reason": "low-volume: 200 < 500"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "jon kortajarena",
+    "geo": "ES",
+    "decision": "rejected",
+    "reason": "low-volume: 200 < 500"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "iñaki urdangarin",
+    "geo": "ES",
+    "decision": "rejected",
+    "reason": "low-volume: 200 < 500"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "calendario diciembre 2026",
+    "geo": "ES",
+    "decision": "rejected",
+    "reason": "low-volume: 200 < 500"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "asalto aéreo",
+    "geo": "ES",
+    "decision": "rejected",
+    "reason": "low-volume: 200 < 500"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "rodrigo duterte",
+    "geo": "NL",
+    "decision": "rejected",
+    "reason": "low-volume: 200 < 500"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "tibor del grosso",
+    "geo": "NL",
+    "decision": "rejected",
+    "reason": "low-volume: 100 < 500"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "30 november",
+    "geo": "NL",
+    "decision": "rejected",
+    "reason": "low-volume: 100 < 500"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "asielzoeker",
+    "geo": "NL",
+    "decision": "rejected",
+    "reason": "low-volume: 200 < 500"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "chris hemsworth",
+    "geo": "NL",
+    "decision": "rejected",
+    "reason": "low-volume: 100 < 500"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "top2000",
+    "geo": "NL",
+    "decision": "rejected",
+    "reason": "low-volume: 100 < 500"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "handelsoorlog",
+    "geo": "NL",
+    "decision": "rejected",
+    "reason": "low-volume: 100 < 500"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "de heen",
+    "geo": "NL",
+    "decision": "rejected",
+    "reason": "low-volume: 100 < 500"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "daan rots",
+    "geo": "NL",
+    "decision": "rejected",
+    "reason": "low-volume: 100 < 500"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "lastbil",
+    "geo": "SE",
+    "decision": "rejected",
+    "reason": "low-volume: 200 < 500"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "jordbävning",
+    "geo": "SE",
+    "decision": "rejected",
+    "reason": "low-volume: 100 < 500"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "banhoppning",
+    "geo": "SE",
+    "decision": "rejected",
+    "reason": "low-volume: 200 < 500"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "borås tidning",
+    "geo": "SE",
+    "decision": "rejected",
+    "reason": "low-volume: 200 < 500"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "tomas ledin",
+    "geo": "SE",
+    "decision": "rejected",
+    "reason": "low-volume: 200 < 500"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "rick bowness",
+    "geo": "SE",
+    "decision": "rejected",
+    "reason": "low-volume: 200 < 500"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "hampus nessvold",
+    "geo": "SE",
+    "decision": "rejected",
+    "reason": "low-volume: 200 < 500"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "jan piński",
+    "geo": "PL",
+    "decision": "rejected",
+    "reason": "low-volume: 200 < 500"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "lance stroll",
+    "geo": "PL",
+    "decision": "rejected",
+    "reason": "low-volume: 200 < 500"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "czek",
+    "geo": "PL",
+    "decision": "rejected",
+    "reason": "low-volume: 100 < 500"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "stacja paliw",
+    "geo": "PL",
+    "decision": "rejected",
+    "reason": "low-volume: 200 < 500"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "życzenia imieninowe dla andrzeja",
+    "geo": "PL",
+    "decision": "rejected",
+    "reason": "C5-sources: no named news source in feed"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "greg hancock",
+    "geo": "PL",
+    "decision": "rejected",
+    "reason": "low-volume: 200 < 500"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "red bull salzburg",
+    "geo": "PL",
+    "decision": "rejected",
+    "reason": "low-volume: 200 < 500"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "ozuna",
+    "geo": "MX",
+    "decision": "rejected",
+    "reason": "low-volume: 200 < 500"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "clima en tijuana",
+    "geo": "MX",
+    "decision": "rejected",
+    "reason": "low-volume: 100 < 500"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "pronostico tijuana",
+    "geo": "MX",
+    "decision": "rejected",
+    "reason": "low-volume: 100 < 500"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "aduana",
+    "geo": "MX",
+    "decision": "rejected",
+    "reason": "low-volume: 200 < 500"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "espanyol vs getafe",
+    "geo": "MX",
+    "decision": "rejected",
+    "reason": "low-volume: 200 < 500"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "atalanta",
+    "geo": "MX",
+    "decision": "rejected",
+    "reason": "low-volume: 200 < 500"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "intercontinental",
+    "geo": "MX",
+    "decision": "rejected",
+    "reason": "low-volume: 100 < 500"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "eclipse solar",
+    "geo": "MX",
+    "decision": "rejected",
+    "reason": "low-volume: 100 < 500"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "nathan fielder",
+    "geo": "MX",
+    "decision": "rejected",
+    "reason": "low-volume: 100 < 500"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "dustin hoffman",
+    "geo": "AR",
+    "decision": "rejected",
+    "reason": "low-volume: 200 < 500"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "mala fama",
+    "geo": "AR",
+    "decision": "rejected",
+    "reason": "low-volume: 200 < 500"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "clima san luis",
+    "geo": "AR",
+    "decision": "rejected",
+    "reason": "low-volume: 100 < 500"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "clima salta",
+    "geo": "AR",
+    "decision": "rejected",
+    "reason": "low-volume: 100 < 500"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "cruz azul - león",
+    "geo": "AR",
+    "decision": "rejected",
+    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "loteria de santa fe",
+    "geo": "AR",
+    "decision": "rejected",
+    "reason": "low-volume: 200 < 500"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "doctor doom",
+    "geo": "AR",
+    "decision": "rejected",
+    "reason": "low-volume: 100 < 500"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "play-off",
+    "geo": "AR",
+    "decision": "rejected",
+    "reason": "low-volume: 100 < 500"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "kings - timberwolves",
+    "geo": "AR",
+    "decision": "rejected",
+    "reason": "low-volume: 200 < 500"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "real oviedo",
+    "geo": "ID",
+    "decision": "rejected",
+    "reason": "low-volume: 100 < 500"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "jennie",
+    "geo": "ID",
+    "decision": "rejected",
+    "reason": "low-volume: 200 < 500"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "lpdp",
+    "geo": "ID",
+    "decision": "rejected",
+    "reason": "low-volume: 200 < 500"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "espanyol vs getafe",
+    "geo": "ID",
+    "decision": "rejected",
+    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "spain election results",
+    "geo": "ID",
+    "decision": "rejected",
+    "reason": "low-volume: 100 < 500"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "singapore rare dragonfly discoveries",
+    "geo": "SG",
+    "decision": "rejected",
+    "reason": "low-volume: 200 < 500"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "interest rate",
+    "geo": "SG",
+    "decision": "rejected",
+    "reason": "blacklist C1-YMYL-finance: matched 'loan'"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "armed forces",
+    "geo": "SG",
+    "decision": "rejected",
+    "reason": "low-volume: 100 < 500"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "失踪者",
+    "geo": "SG",
+    "decision": "rejected",
+    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "bts concert singapore",
+    "geo": "SG",
+    "decision": "rejected",
+    "reason": "C5-sources: no named news source in feed"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "chick fil a",
+    "geo": "SG",
+    "decision": "rejected",
+    "reason": "low-volume: 100 < 500"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "sp",
+    "geo": "SG",
+    "decision": "rejected",
+    "reason": "low-volume: 100 < 500"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "kings vs timberwolves",
+    "geo": "SG",
+    "decision": "rejected",
+    "reason": "low-volume: 200 < 500"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "south africa bb+ upgrade s&p",
+    "geo": "ZA",
+    "decision": "rejected",
+    "reason": "low-volume: 200 < 500"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "spain elections",
+    "geo": "ZA",
+    "decision": "rejected",
+    "reason": "low-volume: 200 < 500"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "rassie erasmus",
+    "geo": "IE",
+    "decision": "rejected",
+    "reason": "low-volume: 200 < 500"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "richarlison",
+    "geo": "IE",
+    "decision": "rejected",
+    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "lego",
+    "geo": "IE",
+    "decision": "rejected",
+    "reason": "low-volume: 100 < 500"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "luas",
+    "geo": "IE",
+    "decision": "rejected",
+    "reason": "low-volume: 100 < 500"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "cyber monday",
+    "geo": "IE",
+    "decision": "rejected",
+    "reason": "low-volume: 200 < 500"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "погода",
+    "geo": "IE",
+    "decision": "rejected",
+    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "black doves",
+    "geo": "IE",
+    "decision": "rejected",
+    "reason": "low-volume: 200 < 500"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "lawsuit",
+    "geo": "IE",
+    "decision": "rejected",
+    "reason": "low-volume: 100 < 500"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "earthquake nz",
+    "geo": "NZ",
+    "decision": "rejected",
+    "reason": "low-volume: 200 < 500"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "mushfiqur rahim",
+    "geo": "NZ",
+    "decision": "rejected",
+    "reason": "low-volume: 200 < 500"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "gareth morgan",
+    "geo": "NZ",
+    "decision": "rejected",
+    "reason": "low-volume: 100 < 500"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "israel adesanya",
+    "geo": "NZ",
+    "decision": "rejected",
+    "reason": "blacklist C4-gossip: matched 'breakup'"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "franco colapinto",
+    "geo": "NZ",
+    "decision": "rejected",
+    "reason": "low-volume: 200 < 500"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "golf",
+    "geo": "NZ",
+    "decision": "rejected",
+    "reason": "low-volume: 100 < 500"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "browns vs raiders",
+    "geo": "NZ",
+    "decision": "rejected",
+    "reason": "low-volume: 100 < 500"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "francis pangilinan",
+    "geo": "PH",
+    "decision": "rejected",
+    "reason": "low-volume: 200 < 500"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "weather forecast tomorrow",
+    "geo": "PH",
+    "decision": "rejected",
+    "reason": "low-volume: 100 < 500"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "mark leviste",
+    "geo": "PH",
+    "decision": "rejected",
+    "reason": "low-volume: 100 < 500"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "anne hathaway",
+    "geo": "PH",
+    "decision": "rejected",
+    "reason": "low-volume: 100 < 500"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "cal",
+    "geo": "PH",
+    "decision": "rejected",
+    "reason": "low-volume: 100 < 500"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "netflix subscription",
+    "geo": "PH",
+    "decision": "rejected",
+    "reason": "low-volume: 100 < 500"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "keaton wagler",
+    "geo": "PH",
+    "decision": "rejected",
+    "reason": "blacklist C3-tragedy: matched 'shooting'"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "bones hyland",
+    "geo": "PH",
+    "decision": "rejected",
+    "reason": "low-volume: 200 < 500"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "research vessel",
+    "geo": "PH",
+    "decision": "rejected",
+    "reason": "low-volume: 200 < 500"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "ocbc",
+    "geo": "MY",
+    "decision": "rejected",
+    "reason": "low-volume: 200 < 500"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "disney hexed",
+    "geo": "MY",
+    "decision": "rejected",
+    "reason": "low-volume: 200 < 500"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "sultan selangor",
+    "geo": "MY",
+    "decision": "rejected",
+    "reason": "low-volume: 100 < 500"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "michelle yeoh",
+    "geo": "MY",
+    "decision": "rejected",
+    "reason": "low-volume: 200 < 500"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "go live",
+    "geo": "MY",
+    "decision": "rejected",
+    "reason": "low-volume: 200 < 500"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "kingsley coman",
+    "geo": "MY",
+    "decision": "rejected",
+    "reason": "low-volume: 100 < 500"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "phoom chirathivat",
+    "geo": "MY",
+    "decision": "rejected",
+    "reason": "blacklist C3-tragedy: matched 'dies'"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "doris uzoka-anite",
+    "geo": "NG",
+    "decision": "rejected",
+    "reason": "low-volume: 100 < 500"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "funke akindele",
+    "geo": "NG",
+    "decision": "rejected",
+    "reason": "low-volume: 200 < 500"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "iran",
+    "geo": "NG",
+    "decision": "rejected",
+    "reason": "low-volume: 200 < 500"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "esut",
+    "geo": "NG",
+    "decision": "rejected",
+    "reason": "low-volume: 100 < 500"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "delta air lines",
+    "geo": "NG",
+    "decision": "rejected",
+    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "spain election results",
+    "geo": "NG",
+    "decision": "rejected",
+    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "boeing 747-8",
+    "geo": "NG",
+    "decision": "rejected",
+    "reason": "low-volume: 100 < 500"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "bribery",
+    "geo": "KE",
+    "decision": "rejected",
+    "reason": "blacklist C4-gossip: matched 'arrested'"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "kenya pipeline company",
+    "geo": "KE",
+    "decision": "rejected",
+    "reason": "low-volume: 100 < 500"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "richarlison",
+    "geo": "KE",
+    "decision": "rejected",
+    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "pension",
+    "geo": "KE",
+    "decision": "rejected",
+    "reason": "low-volume: 200 < 500"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "delta air lines",
+    "geo": "KE",
+    "decision": "rejected",
+    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "waste",
+    "geo": "KE",
+    "decision": "rejected",
+    "reason": "low-volume: 100 < 500"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "pastor",
+    "geo": "KE",
+    "decision": "rejected",
+    "reason": "blacklist C3-tragedy: matched 'death of'"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "fc porto vs sporting cp standings",
+    "geo": "KE",
+    "decision": "rejected",
+    "reason": "low-volume: 200 < 500"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "ojogo",
+    "geo": "PT",
+    "decision": "rejected",
+    "reason": "low-volume: 200 < 500"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "santarém",
+    "geo": "PT",
+    "decision": "rejected",
+    "reason": "low-volume: 100 < 500"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "charles leclerc",
+    "geo": "PT",
+    "decision": "rejected",
+    "reason": "low-volume: 100 < 500"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "terremoto",
+    "geo": "PT",
+    "decision": "rejected",
+    "reason": "low-volume: 200 < 500"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "santa maria da feira",
+    "geo": "PT",
+    "decision": "rejected",
+    "reason": "low-volume: 100 < 500"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "senhorio",
+    "geo": "PT",
+    "decision": "rejected",
+    "reason": "low-volume: 100 < 500"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "hackerangriff",
+    "geo": "CH",
+    "decision": "rejected",
+    "reason": "low-volume: 200 < 500"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "derendingen",
+    "geo": "CH",
+    "decision": "rejected",
+    "reason": "low-volume: 200 < 500"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "pensionamento",
+    "geo": "CH",
+    "decision": "rejected",
+    "reason": "low-volume: 100 < 500"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "aleuten",
+    "geo": "CH",
+    "decision": "rejected",
+    "reason": "low-volume: 200 < 500"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "alaska",
+    "geo": "CH",
+    "decision": "rejected",
+    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "novak djokovic",
+    "geo": "CH",
+    "decision": "rejected",
+    "reason": "low-volume: 200 < 500"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "swiss league",
+    "geo": "CH",
+    "decision": "rejected",
+    "reason": "low-volume: 200 < 500"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "michael douglas",
+    "geo": "CH",
+    "decision": "rejected",
+    "reason": "low-volume: 200 < 500"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "peter hajek kommissar rex",
+    "geo": "AT",
+    "decision": "rejected",
+    "reason": "low-volume: 200 < 500"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "jason momoa",
+    "geo": "AT",
+    "decision": "rejected",
+    "reason": "low-volume: 100 < 500"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "bergsteigen",
+    "geo": "AT",
+    "decision": "rejected",
+    "reason": "low-volume: 100 < 500"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "nachzahlung",
+    "geo": "AT",
+    "decision": "rejected",
+    "reason": "C5-sources: no named news source in feed"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "patrick budgen",
+    "geo": "AT",
+    "decision": "rejected",
+    "reason": "low-volume: 200 < 500"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "energiespeicher",
+    "geo": "AT",
+    "decision": "rejected",
+    "reason": "low-volume: 200 < 500"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "silberpreis prognose",
+    "geo": "AT",
+    "decision": "rejected",
+    "reason": "low-volume: 200 < 500"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "plainte",
+    "geo": "BE",
+    "decision": "rejected",
+    "reason": "low-volume: 200 < 500"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "piloot",
+    "geo": "BE",
+    "decision": "rejected",
+    "reason": "low-volume: 100 < 500"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "qmusic",
+    "geo": "BE",
+    "decision": "rejected",
+    "reason": "low-volume: 200 < 500"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "grand theft auto",
+    "geo": "BE",
+    "decision": "rejected",
+    "reason": "low-volume: 200 < 500"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "jérémy doku",
+    "geo": "BE",
+    "decision": "rejected",
+    "reason": "low-volume: 200 < 500"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "natasja borup",
+    "geo": "DK",
+    "decision": "rejected",
+    "reason": "low-volume: 100 < 500"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "asteroide",
+    "geo": "DK",
+    "decision": "rejected",
+    "reason": "low-volume: 200 < 500"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "harm vanhoucke",
+    "geo": "DK",
+    "decision": "rejected",
+    "reason": "low-volume: 200 < 500"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "angreb",
+    "geo": "DK",
+    "decision": "rejected",
+    "reason": "low-volume: 200 < 500"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "landbrugsavisen",
+    "geo": "DK",
+    "decision": "rejected",
+    "reason": "low-volume: 100 < 500"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "cyber monday 2026",
+    "geo": "DK",
+    "decision": "rejected",
+    "reason": "low-volume: 200 < 500"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "elecciones españa",
+    "geo": "DK",
+    "decision": "rejected",
+    "reason": "low-volume: 100 < 500"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "bahareh letnes",
+    "geo": "NO",
+    "decision": "rejected",
+    "reason": "low-volume: 200 < 500"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "kasper moen flatla",
+    "geo": "NO",
+    "decision": "rejected",
+    "reason": "low-volume: 200 < 500"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "julekalender",
+    "geo": "NO",
+    "decision": "rejected",
+    "reason": "low-volume: 100 < 500"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "погода",
+    "geo": "NO",
+    "decision": "rejected",
+    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "ibu-cupen",
+    "geo": "NO",
+    "decision": "rejected",
+    "reason": "low-volume: 100 < 500"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "maanjäristys",
+    "geo": "FI",
+    "decision": "rejected",
+    "reason": "low-volume: 100 < 500"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "boeing 787 dreamliner",
+    "geo": "FI",
+    "decision": "rejected",
+    "reason": "low-volume: 100 < 500"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "maaseudun tulevaisuus",
+    "geo": "FI",
+    "decision": "rejected",
+    "reason": "low-volume: 200 < 500"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "judd trump",
+    "geo": "FI",
+    "decision": "rejected",
+    "reason": "low-volume: 200 < 500"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "donald trump",
+    "geo": "FI",
+    "decision": "rejected",
+    "reason": "dedup: same keyword published within 7 days"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "singapore",
+    "geo": "FI",
+    "decision": "rejected",
+    "reason": "low-volume: 100 < 500"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "kamil pokorný",
+    "geo": "CZ",
+    "decision": "rejected",
+    "reason": "low-volume: 100 < 500"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "dpp",
+    "geo": "CZ",
+    "decision": "rejected",
+    "reason": "low-volume: 200 < 500"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "soutěž",
+    "geo": "CZ",
+    "decision": "rejected",
+    "reason": "low-volume: 200 < 500"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "fotbal",
+    "geo": "CZ",
+    "decision": "rejected",
+    "reason": "low-volume: 200 < 500"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "marele premiu al qatarului",
+    "geo": "RO",
+    "decision": "rejected",
+    "reason": "low-volume: 200 < 500"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "accident",
+    "geo": "RO",
+    "decision": "rejected",
+    "reason": "low-volume: 100 < 500"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "ținutul secuiesc",
+    "geo": "RO",
+    "decision": "rejected",
+    "reason": "low-volume: 200 < 500"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "ac milan",
+    "geo": "RO",
+    "decision": "rejected",
+    "reason": "low-volume: 200 < 500"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "armă nucleară",
+    "geo": "RO",
+    "decision": "rejected",
+    "reason": "low-volume: 200 < 500"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "nyugdíj",
+    "geo": "RO",
+    "decision": "rejected",
+    "reason": "low-volume: 200 < 500"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "sibel karaca sivrikaya",
+    "geo": "TR",
+    "decision": "rejected",
+    "reason": "low-volume: 100 < 500"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "mersin",
+    "geo": "TR",
+    "decision": "rejected",
+    "reason": "low-volume: 200 < 500"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "idam",
+    "geo": "TR",
+    "decision": "rejected",
+    "reason": "low-volume: 100 < 500"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "ik sirius",
+    "geo": "TR",
+    "decision": "rejected",
+    "reason": "low-volume: 100 < 500"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "benzine zam",
+    "geo": "TR",
+    "decision": "rejected",
+    "reason": "low-volume: 200 < 500"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "star tv yayın akışı",
+    "geo": "TR",
+    "decision": "rejected",
+    "reason": "low-volume: 200 < 500"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "serhan kerim adalı",
+    "geo": "TR",
+    "decision": "rejected",
+    "reason": "low-volume: 100 < 500"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "izmit belediyesi",
+    "geo": "TR",
+    "decision": "rejected",
+    "reason": "low-volume: 100 < 500"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "adli tıp kurumu personel alımı",
+    "geo": "TR",
+    "decision": "rejected",
+    "reason": "low-volume: 200 < 500"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "pensión",
+    "geo": "CL",
+    "decision": "rejected",
+    "reason": "low-volume: 100 < 500"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "cruz azul",
+    "geo": "CL",
+    "decision": "rejected",
+    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "tomás rau",
+    "geo": "CL",
+    "decision": "rejected",
+    "reason": "low-volume: 100 < 500"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "cruz azul vs",
+    "geo": "CL",
+    "decision": "rejected",
+    "reason": "low-volume: 100 < 500"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "kings - timberwolves",
+    "geo": "CL",
+    "decision": "rejected",
+    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "televisión nacional de chile",
+    "geo": "CL",
+    "decision": "rejected",
+    "reason": "low-volume: 100 < 500"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "hasta cuándo dura el black friday",
+    "geo": "CL",
+    "decision": "rejected",
+    "reason": "low-volume: 200 < 500"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "rumania",
+    "geo": "CL",
+    "decision": "rejected",
+    "reason": "low-volume: 200 < 500"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "hasta cuando es el black friday 2026",
+    "geo": "CL",
+    "decision": "rejected",
+    "reason": "low-volume: 200 < 500"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "alcalde de tomé",
+    "geo": "CL",
+    "decision": "rejected",
+    "reason": "low-volume: 200 < 500"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "kings - timberwolves",
+    "geo": "CO",
+    "decision": "rejected",
+    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "agua",
+    "geo": "CO",
+    "decision": "rejected",
+    "reason": "low-volume: 200 < 500"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "jorge bava",
+    "geo": "CO",
+    "decision": "rejected",
+    "reason": "low-volume: 200 < 500"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "independiente medellín vs once caldas standings",
+    "geo": "CO",
+    "decision": "rejected",
+    "reason": "low-volume: 200 < 500"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "dumek turbay",
+    "geo": "CO",
+    "decision": "rejected",
+    "reason": "low-volume: 200 < 500"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "alaska",
+    "geo": "PE",
+    "decision": "rejected",
+    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "precio del dólar en perú hoy",
+    "geo": "PE",
+    "decision": "rejected",
+    "reason": "low-volume: 100 < 500"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "barco",
+    "geo": "PE",
+    "decision": "rejected",
+    "reason": "low-volume: 100 < 500"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "mina antitanque",
+    "geo": "PE",
+    "decision": "rejected",
+    "reason": "low-volume: 100 < 500"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "kings - timberwolves",
+    "geo": "PE",
+    "decision": "rejected",
+    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "cruz azul - león",
+    "geo": "PE",
+    "decision": "rejected",
+    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "posiciones de deportivo independiente medellín contra once caldas",
+    "geo": "PE",
+    "decision": "rejected",
+    "reason": "low-volume: 200 < 500"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "shutterstock",
+    "geo": "VN",
+    "decision": "rejected",
+    "reason": "low-volume: 100 < 500"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "kế hoạch",
+    "geo": "VN",
+    "decision": "rejected",
+    "reason": "low-volume: 200 < 500"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "nguyễn ngọc thủy",
+    "geo": "VN",
+    "decision": "rejected",
+    "reason": "low-volume: 200 < 500"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "vanuatu",
+    "geo": "VN",
+    "decision": "rejected",
+    "reason": "low-volume: 200 < 500"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "cyber monday",
+    "geo": "HU",
+    "decision": "rejected",
+    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "paks ii. atomerőmű",
+    "geo": "HU",
+    "decision": "rejected",
+    "reason": "low-volume: 200 < 500"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "bűnügyi nyomozás",
+    "geo": "HU",
+    "decision": "rejected",
+    "reason": "low-volume: 200 < 500"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "november 30.",
+    "geo": "HU",
+    "decision": "rejected",
+    "reason": "low-volume: 200 < 500"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "hvg",
+    "geo": "HU",
+    "decision": "rejected",
+    "reason": "low-volume: 100 < 500"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "new zealand national cricket team vs india national cricket team",
+    "geo": "IN",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 3 > max 2"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "liverpool fc",
+    "geo": "HU",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 4 > max 2"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "december petrol reduction south africa",
+    "geo": "ZA",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 5 > max 2"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "kenley jansen",
+    "geo": "US",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 6 > max 2"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "yaxel lendeborg",
+    "geo": "BR",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 7 > max 2"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "cruz azul - león",
+    "geo": "CO",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 8 > max 2"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "mum vs ap",
+    "geo": "IN",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 9 > max 2"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "delta air lines",
+    "geo": "SG",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 10 > max 2"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "warriors - clippers",
+    "geo": "PE",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 11 > max 2"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "when is spotify wrapped 2026",
+    "geo": "GB",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 12 > max 2"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "ai cold calling australian superannuation",
+    "geo": "AU",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 13 > max 2"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "unicredit banca",
+    "geo": "IT",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 14 > max 2"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "dagens ps",
+    "geo": "SE",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 15 > max 2"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "boeing 787",
+    "geo": "PL",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 16 > max 2"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "ticketmaster",
+    "geo": "SG",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 17 > max 2"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "absa",
+    "geo": "ZA",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 18 > max 2"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "semirara mining and power corporation",
+    "geo": "PH",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 19 > max 2"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "mikel arteta arsenal touchline ban",
+    "geo": "NG",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 20 > max 2"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "warriors vs clippers",
+    "geo": "KE",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 21 > max 2"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "verviers",
+    "geo": "BE",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 22 > max 2"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "avtale",
+    "geo": "NO",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 23 > max 2"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "pavel durov",
+    "geo": "VN",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 24 > max 2"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "stock market",
+    "geo": "IN",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 25 > max 2"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "alaska earthquake",
+    "geo": "CA",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 26 > max 2"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "bogdan święczkowski",
+    "geo": "PL",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 27 > max 2"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "weather tomorrow",
+    "geo": "NZ",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 28 > max 2"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "iran news",
+    "geo": "US",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 29 > max 2"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "gold silver rate",
+    "geo": "IN",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 30 > max 2"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "richarlison",
+    "geo": "NG",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 31 > max 2"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "været",
+    "geo": "NO",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 32 > max 2"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "policie",
+    "geo": "CZ",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 33 > max 2"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "liga dimayor",
+    "geo": "CO",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 34 > max 2"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "unfall bus hamburg",
+    "geo": "DE",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 35 > max 2"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "fraude",
+    "geo": "FR",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 36 > max 2"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "scioperi dicembre 2026",
+    "geo": "IT",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 37 > max 2"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "garlasco",
+    "geo": "IT",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 38 > max 2"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "taxista",
+    "geo": "ES",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 39 > max 2"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "gift vid första ögonkastet 2026",
+    "geo": "SE",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 40 > max 2"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "ekstraklasa w piłce nożnej",
+    "geo": "PL",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 41 > max 2"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "manchester united f.c.",
+    "geo": "IE",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 42 > max 2"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "suisse",
+    "geo": "CH",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 43 > max 2"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "hundertjähriger kalender",
+    "geo": "AT",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 44 > max 2"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "bart peeters",
+    "geo": "BE",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 45 > max 2"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "denim",
+    "geo": "CZ",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 46 > max 2"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "laurențiu reghecampf",
+    "geo": "RO",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 47 > max 2"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "prognoză",
+    "geo": "RO",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 48 > max 2"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "cadena de supermercados",
+    "geo": "CO",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 49 > max 2"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "guadalajara - pachuca",
+    "geo": "PE",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 50 > max 2"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "tăng lương hưu",
+    "geo": "VN",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 51 > max 2"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "tuoitre",
+    "geo": "VN",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 52 > max 2"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "red bull racing",
+    "geo": "HU",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 53 > max 2"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "russia news",
+    "geo": "US",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 54 > max 2"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "ricky hatton",
+    "geo": "GB",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 55 > max 2"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "bank",
+    "geo": "CA",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 56 > max 2"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "flight",
+    "geo": "CA",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 57 > max 2"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "shreyas iyer",
+    "geo": "IN",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 58 > max 2"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "selina grotian",
+    "geo": "DE",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 59 > max 2"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "vaccination",
+    "geo": "FR",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 60 > max 2"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "oroscopo della settimana",
+    "geo": "IT",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 61 > max 2"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "russia",
+    "geo": "IT",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 62 > max 2"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "gh vip",
+    "geo": "ES",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 63 > max 2"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "estado del bienestar",
+    "geo": "ES",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 64 > max 2"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "eindhoven",
+    "geo": "NL",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 65 > max 2"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "telekino",
+    "geo": "AR",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 66 > max 2"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "alaska",
+    "geo": "ID",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 67 > max 2"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "herman mashaba joburg infrastructure tour",
+    "geo": "ZA",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 68 > max 2"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "max verstappen qatar grand prix damage",
+    "geo": "ZA",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 69 > max 2"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "cleo sol south africa",
+    "geo": "ZA",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 70 > max 2"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "liquidation",
+    "geo": "ZA",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 71 > max 2"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "huw edwards",
+    "geo": "IE",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 72 > max 2"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "wests tigers",
+    "geo": "NZ",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 73 > max 2"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "almada",
+    "geo": "PT",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 74 > max 2"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "tankstelle",
+    "geo": "CH",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 75 > max 2"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "bauernregel",
+    "geo": "AT",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 76 > max 2"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "håndbold",
+    "geo": "DK",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 77 > max 2"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "russland",
+    "geo": "NO",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 78 > max 2"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "2026",
+    "geo": "FI",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 79 > max 2"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "työnantaja",
+    "geo": "FI",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 80 > max 2"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "jääkiekko",
+    "geo": "FI",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 81 > max 2"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "horoskop",
+    "geo": "CZ",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 82 > max 2"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "isack hadjar",
+    "geo": "CZ",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 83 > max 2"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "transfer",
+    "geo": "TR",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 84 > max 2"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "jackson martínez",
+    "geo": "CO",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 85 > max 2"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "giáo sư",
+    "geo": "VN",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 86 > max 2"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "schadl györgy",
+    "geo": "HU",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 87 > max 2"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "weather edinburgh",
+    "geo": "GB",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 88 > max 2"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "elijah hollands",
+    "geo": "AU",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 89 > max 2"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "honda",
+    "geo": "IN",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 90 > max 2"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "mohammed azharuddeen",
+    "geo": "IN",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 91 > max 2"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "amit shah",
+    "geo": "IN",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 92 > max 2"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "sarah thonig",
+    "geo": "DE",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 93 > max 2"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "crédito",
+    "geo": "BR",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 94 > max 2"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "frei gilson",
+    "geo": "BR",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 95 > max 2"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "r7.com acerte ou caia",
+    "geo": "BR",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 96 > max 2"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "chauffage",
+    "geo": "FR",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 97 > max 2"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "stockholmsbörsen",
+    "geo": "SE",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 98 > max 2"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "gonzalo piovi",
+    "geo": "MX",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 99 > max 2"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "timnas putri indonesia",
+    "geo": "ID",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 100 > max 2"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "bandar udara internasional soekarno–hatta",
+    "geo": "ID",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 101 > max 2"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "pramono anung",
+    "geo": "ID",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 102 > max 2"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "lewis hamilton charles leclerc qatar",
+    "geo": "ZA",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 103 > max 2"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "patrice motsepe",
+    "geo": "ZA",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 104 > max 2"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "paul eagle",
+    "geo": "NZ",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 105 > max 2"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "glock 19",
+    "geo": "MY",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 106 > max 2"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "piala uber",
+    "geo": "MY",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 107 > max 2"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "benni mccarthy",
+    "geo": "KE",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 108 > max 2"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "dinheiro",
+    "geo": "PT",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 109 > max 2"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "mãe",
+    "geo": "PT",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 110 > max 2"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "expulso big brother all stars",
+    "geo": "PT",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 111 > max 2"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "cameron douglas",
+    "geo": "AT",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 112 > max 2"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "uitslag verkiezingen spanje",
+    "geo": "BE",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 113 > max 2"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "belgië",
+    "geo": "BE",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 114 > max 2"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "anticonceptie",
+    "geo": "BE",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 115 > max 2"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "nato",
+    "geo": "DK",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 116 > max 2"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "andreas christensen",
+    "geo": "DK",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 117 > max 2"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "suzanne axell",
+    "geo": "NO",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 118 > max 2"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "weather",
+    "geo": "NO",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 119 > max 2"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "pehmoaino jäähalli",
+    "geo": "FI",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 120 > max 2"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "princ harry",
+    "geo": "CZ",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 121 > max 2"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "ledovka",
+    "geo": "CZ",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 122 > max 2"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "piața muncii",
+    "geo": "RO",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 123 > max 2"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "căldură",
+    "geo": "RO",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 124 > max 2"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "hemofilia",
+    "geo": "CO",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 125 > max 2"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "servicio geológico colombiano",
+    "geo": "PE",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 126 > max 2"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "giá vàng ngày 30 11 2026",
+    "geo": "VN",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 127 > max 2"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "hàng không",
+    "geo": "VN",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 128 > max 2"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "pedagógusok demokratikus szakszervezete",
+    "geo": "HU",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 129 > max 2"
+  },
+  {
+    "runAt": "2026-11-30T08:23:02+00:00",
+    "keyword": "phil taylor",
+    "geo": "HU",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 130 > max 2"
+  },
+  {
+    "runAt": "2026-11-30T08:23:04+00:00",
+    "keyword": "malaysia data centre project setbacks",
+    "geo": "MY",
+    "decision": "published",
+    "reason": "score 1.0 (rules)",
+    "slug": "2026-11-30-malaysia-data-centre-project-setbacks"
+  },
+  {
+    "runAt": "2026-11-30T08:23:05+00:00",
+    "keyword": "zone euro",
+    "geo": "FR",
+    "decision": "published",
+    "reason": "score 1.0 (rules)",
+    "slug": "2026-11-30-zone-euro"
+  },
+  {
+    "runAt": "2026-11-30T08:23:07+00:00",
+    "keyword": "ibex35",
+    "geo": "ES",
+    "decision": "published",
+    "reason": "score 1.0 (rules)",
+    "slug": "2026-11-30-ibex35"
+  },
+  {
+    "runAt": "2026-11-30T08:23:08+00:00",
+    "keyword": "water cooling",
+    "geo": "AU",
+    "decision": "published",
+    "reason": "score 1.0 (rules)",
+    "slug": "2026-11-30-water-cooling"
+  },
+  {
+    "runAt": "2026-11-30T08:23:09+00:00",
+    "keyword": "arsenal fc manchester city football",
+    "geo": "NG",
+    "decision": "published",
+    "reason": "score 1.0 (rules)",
+    "slug": "2026-11-30-arsenal-fc-manchester-city-football"
+  },
+  {
+    "runAt": "2026-11-30T08:23:10+00:00",
+    "keyword": "dony tri pamungkas",
+    "geo": "ID",
+    "decision": "published",
+    "reason": "score 1.0 (rules)",
+    "slug": "2026-11-30-dony-tri-pamungkas"
   }
 ]
