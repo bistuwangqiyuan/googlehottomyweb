@@ -1,2809 +1,5 @@
 [
   {
-    "runAt": "2027-01-01T00:34:39+00:00",
-    "keyword": "moerbeke",
-    "geo": "BE",
-    "decision": "rejected",
-    "reason": "low-volume: 100 < 500"
-  },
-  {
-    "runAt": "2027-01-01T00:34:39+00:00",
-    "keyword": "new year's day",
-    "geo": "BE",
-    "decision": "rejected",
-    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
-  },
-  {
-    "runAt": "2027-01-01T00:34:39+00:00",
-    "keyword": "rtve",
-    "geo": "BE",
-    "decision": "rejected",
-    "reason": "low-volume: 100 < 500"
-  },
-  {
-    "runAt": "2027-01-01T00:34:39+00:00",
-    "keyword": "rtbf",
-    "geo": "BE",
-    "decision": "rejected",
-    "reason": "low-volume: 100 < 500"
-  },
-  {
-    "runAt": "2027-01-01T00:34:39+00:00",
-    "keyword": "elon musk",
-    "geo": "BE",
-    "decision": "rejected",
-    "reason": "dedup: same keyword published within 7 days"
-  },
-  {
-    "runAt": "2027-01-01T00:34:39+00:00",
-    "keyword": "dolly parton",
-    "geo": "DK",
-    "decision": "rejected",
-    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
-  },
-  {
-    "runAt": "2027-01-01T00:34:39+00:00",
-    "keyword": "new year's day",
-    "geo": "DK",
-    "decision": "rejected",
-    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
-  },
-  {
-    "runAt": "2027-01-01T00:34:39+00:00",
-    "keyword": "uber",
-    "geo": "DK",
-    "decision": "rejected",
-    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
-  },
-  {
-    "runAt": "2027-01-01T00:34:39+00:00",
-    "keyword": "countdown",
-    "geo": "DK",
-    "decision": "rejected",
-    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
-  },
-  {
-    "runAt": "2027-01-01T00:34:39+00:00",
-    "keyword": "countdown new year",
-    "geo": "DK",
-    "decision": "rejected",
-    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
-  },
-  {
-    "runAt": "2027-01-01T00:34:39+00:00",
-    "keyword": "nedtælling til nytår",
-    "geo": "DK",
-    "decision": "rejected",
-    "reason": "low-volume: 200 < 500"
-  },
-  {
-    "runAt": "2027-01-01T00:34:39+00:00",
-    "keyword": "nicole",
-    "geo": "DK",
-    "decision": "rejected",
-    "reason": "blacklist C1-YMYL-medical: matched 'diagnosis'"
-  },
-  {
-    "runAt": "2027-01-01T00:34:39+00:00",
-    "keyword": "tvguide dk",
-    "geo": "DK",
-    "decision": "rejected",
-    "reason": "low-volume: 200 < 500"
-  },
-  {
-    "runAt": "2027-01-01T00:34:39+00:00",
-    "keyword": "aftenbladet",
-    "geo": "NO",
-    "decision": "rejected",
-    "reason": "low-volume: 100 < 500"
-  },
-  {
-    "runAt": "2027-01-01T00:34:39+00:00",
-    "keyword": "new year's day",
-    "geo": "NO",
-    "decision": "rejected",
-    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
-  },
-  {
-    "runAt": "2027-01-01T00:34:39+00:00",
-    "keyword": "bt",
-    "geo": "NO",
-    "decision": "rejected",
-    "reason": "low-volume: 100 < 500"
-  },
-  {
-    "runAt": "2027-01-01T00:34:39+00:00",
-    "keyword": "dolly parton",
-    "geo": "NO",
-    "decision": "rejected",
-    "reason": "blacklist C3-tragedy: matched 'died'"
-  },
-  {
-    "runAt": "2027-01-01T00:34:39+00:00",
-    "keyword": "countdown",
-    "geo": "NO",
-    "decision": "rejected",
-    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
-  },
-  {
-    "runAt": "2027-01-01T00:34:39+00:00",
-    "keyword": "countdown new year",
-    "geo": "NO",
-    "decision": "rejected",
-    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
-  },
-  {
-    "runAt": "2027-01-01T00:34:39+00:00",
-    "keyword": "bruce willis",
-    "geo": "NO",
-    "decision": "rejected",
-    "reason": "low-volume: 200 < 500"
-  },
-  {
-    "runAt": "2027-01-01T00:34:39+00:00",
-    "keyword": "iihf",
-    "geo": "FI",
-    "decision": "rejected",
-    "reason": "low-volume: 100 < 500"
-  },
-  {
-    "runAt": "2027-01-01T00:34:39+00:00",
-    "keyword": "new year's day",
-    "geo": "FI",
-    "decision": "rejected",
-    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
-  },
-  {
-    "runAt": "2027-01-01T00:34:39+00:00",
-    "keyword": "uuttavuotta",
-    "geo": "FI",
-    "decision": "rejected",
-    "reason": "low-volume: 100 < 500"
-  },
-  {
-    "runAt": "2027-01-01T00:34:39+00:00",
-    "keyword": "marlboro man",
-    "geo": "FI",
-    "decision": "rejected",
-    "reason": "blacklist C3-tragedy: matched 'dies'"
-  },
-  {
-    "runAt": "2027-01-01T00:34:39+00:00",
-    "keyword": "jalkapallo",
-    "geo": "FI",
-    "decision": "rejected",
-    "reason": "low-volume: 100 < 500"
-  },
-  {
-    "runAt": "2027-01-01T00:34:39+00:00",
-    "keyword": "погода завтра",
-    "geo": "FI",
-    "decision": "rejected",
-    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
-  },
-  {
-    "runAt": "2027-01-01T00:34:39+00:00",
-    "keyword": "taylor swift",
-    "geo": "CZ",
-    "decision": "rejected",
-    "reason": "low-volume: 200 < 500"
-  },
-  {
-    "runAt": "2027-01-01T00:34:39+00:00",
-    "keyword": "livesport",
-    "geo": "CZ",
-    "decision": "rejected",
-    "reason": "low-volume: 200 < 500"
-  },
-  {
-    "runAt": "2027-01-01T00:34:39+00:00",
-    "keyword": "new year's day",
-    "geo": "CZ",
-    "decision": "rejected",
-    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
-  },
-  {
-    "runAt": "2027-01-01T00:34:39+00:00",
-    "keyword": "edmonton",
-    "geo": "CZ",
-    "decision": "rejected",
-    "reason": "low-volume: 200 < 500"
-  },
-  {
-    "runAt": "2027-01-01T00:34:39+00:00",
-    "keyword": "67",
-    "geo": "CZ",
-    "decision": "rejected",
-    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
-  },
-  {
-    "runAt": "2027-01-01T00:34:39+00:00",
-    "keyword": "oneplay",
-    "geo": "CZ",
-    "decision": "rejected",
-    "reason": "low-volume: 200 < 500"
-  },
-  {
-    "runAt": "2027-01-01T00:34:39+00:00",
-    "keyword": "ohňostroj",
-    "geo": "CZ",
-    "decision": "rejected",
-    "reason": "low-volume: 200 < 500"
-  },
-  {
-    "runAt": "2027-01-01T00:34:39+00:00",
-    "keyword": "countdown",
-    "geo": "CZ",
-    "decision": "rejected",
-    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
-  },
-  {
-    "runAt": "2027-01-01T00:34:39+00:00",
-    "keyword": "time is",
-    "geo": "CZ",
-    "decision": "rejected",
-    "reason": "low-volume: 200 < 500"
-  },
-  {
-    "runAt": "2027-01-01T00:34:39+00:00",
-    "keyword": "újév napja",
-    "geo": "RO",
-    "decision": "rejected",
-    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
-  },
-  {
-    "runAt": "2027-01-01T00:34:39+00:00",
-    "keyword": "amna",
-    "geo": "RO",
-    "decision": "rejected",
-    "reason": "low-volume: 100 < 500"
-  },
-  {
-    "runAt": "2027-01-01T00:34:39+00:00",
-    "keyword": "new year's day",
-    "geo": "RO",
-    "decision": "rejected",
-    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
-  },
-  {
-    "runAt": "2027-01-01T00:34:39+00:00",
-    "keyword": "lobont bogdan",
-    "geo": "RO",
-    "decision": "rejected",
-    "reason": "low-volume: 200 < 500"
-  },
-  {
-    "runAt": "2027-01-01T00:34:39+00:00",
-    "keyword": "67",
-    "geo": "RO",
-    "decision": "rejected",
-    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
-  },
-  {
-    "runAt": "2027-01-01T00:34:39+00:00",
-    "keyword": "petarde",
-    "geo": "RO",
-    "decision": "rejected",
-    "reason": "low-volume: 200 < 500"
-  },
-  {
-    "runAt": "2027-01-01T00:34:39+00:00",
-    "keyword": "time",
-    "geo": "RO",
-    "decision": "rejected",
-    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
-  },
-  {
-    "runAt": "2027-01-01T00:34:39+00:00",
-    "keyword": "maurice munteanu",
-    "geo": "RO",
-    "decision": "rejected",
-    "reason": "low-volume: 200 < 500"
-  },
-  {
-    "runAt": "2027-01-01T00:34:39+00:00",
-    "keyword": "neujahr",
-    "geo": "TR",
-    "decision": "rejected",
-    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
-  },
-  {
-    "runAt": "2027-01-01T00:34:39+00:00",
-    "keyword": "obsession",
-    "geo": "TR",
-    "decision": "rejected",
-    "reason": "low-volume: 200 < 500"
-  },
-  {
-    "runAt": "2027-01-01T00:34:39+00:00",
-    "keyword": "marmaray saatleri",
-    "geo": "TR",
-    "decision": "rejected",
-    "reason": "low-volume: 200 < 500"
-  },
-  {
-    "runAt": "2027-01-01T00:34:39+00:00",
-    "keyword": "عيد رأس السنة",
-    "geo": "TR",
-    "decision": "rejected",
-    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
-  },
-  {
-    "runAt": "2027-01-01T00:34:39+00:00",
-    "keyword": "altın ne olacak",
-    "geo": "TR",
-    "decision": "rejected",
-    "reason": "low-volume: 200 < 500"
-  },
-  {
-    "runAt": "2027-01-01T00:34:39+00:00",
-    "keyword": "hamal dizisi oyuncuları",
-    "geo": "TR",
-    "decision": "rejected",
-    "reason": "low-volume: 200 < 500"
-  },
-  {
-    "runAt": "2027-01-01T00:34:39+00:00",
-    "keyword": "mill",
-    "geo": "TR",
-    "decision": "rejected",
-    "reason": "blacklist C3-tragedy: matched 'obituary'"
-  },
-  {
-    "runAt": "2027-01-01T00:34:39+00:00",
-    "keyword": "ley",
-    "geo": "CL",
-    "decision": "rejected",
-    "reason": "low-volume: 200 < 500"
-  },
-  {
-    "runAt": "2027-01-01T00:34:39+00:00",
-    "keyword": "ciberataque",
-    "geo": "CL",
-    "decision": "rejected",
-    "reason": "low-volume: 100 < 500"
-  },
-  {
-    "runAt": "2027-01-01T00:34:39+00:00",
-    "keyword": "weather tomorrow",
-    "geo": "CL",
-    "decision": "rejected",
-    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
-  },
-  {
-    "runAt": "2027-01-01T00:34:39+00:00",
-    "keyword": "kings - nets",
-    "geo": "CL",
-    "decision": "rejected",
-    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
-  },
-  {
-    "runAt": "2027-01-01T00:34:39+00:00",
-    "keyword": "capitán de navío",
-    "geo": "CL",
-    "decision": "rejected",
-    "reason": "low-volume: 200 < 500"
-  },
-  {
-    "runAt": "2027-01-01T00:34:39+00:00",
-    "keyword": "arresto",
-    "geo": "CL",
-    "decision": "rejected",
-    "reason": "low-volume: 200 < 500"
-  },
-  {
-    "runAt": "2027-01-01T00:34:39+00:00",
-    "keyword": "francisco gonzález metilli",
-    "geo": "CL",
-    "decision": "rejected",
-    "reason": "low-volume: 200 < 500"
-  },
-  {
-    "runAt": "2027-01-01T00:34:39+00:00",
-    "keyword": "andrea bocelli",
-    "geo": "CL",
-    "decision": "rejected",
-    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
-  },
-  {
-    "runAt": "2027-01-01T00:34:39+00:00",
-    "keyword": "cavaliers - clippers",
-    "geo": "CL",
-    "decision": "rejected",
-    "reason": "low-volume: 200 < 500"
-  },
-  {
-    "runAt": "2027-01-01T00:34:39+00:00",
-    "keyword": "jugador de fútbol",
-    "geo": "CO",
-    "decision": "rejected",
-    "reason": "C5-sources: no named news source in feed"
-  },
-  {
-    "runAt": "2027-01-01T00:34:39+00:00",
-    "keyword": "jugador",
-    "geo": "CO",
-    "decision": "rejected",
-    "reason": "low-volume: 200 < 500"
-  },
-  {
-    "runAt": "2027-01-01T00:34:39+00:00",
-    "keyword": "kings - nets",
-    "geo": "CO",
-    "decision": "rejected",
-    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
-  },
-  {
-    "runAt": "2027-01-01T00:34:39+00:00",
-    "keyword": "léa seydoux",
-    "geo": "CO",
-    "decision": "rejected",
-    "reason": "low-volume: 100 < 500"
-  },
-  {
-    "runAt": "2027-01-01T00:34:39+00:00",
-    "keyword": "te deum",
-    "geo": "CO",
-    "decision": "rejected",
-    "reason": "low-volume: 100 < 500"
-  },
-  {
-    "runAt": "2027-01-01T00:34:39+00:00",
-    "keyword": "mercado de fichajes",
-    "geo": "CO",
-    "decision": "rejected",
-    "reason": "low-volume: 200 < 500"
-  },
-  {
-    "runAt": "2027-01-01T00:34:39+00:00",
-    "keyword": "horario d1 31 de diciembre",
-    "geo": "CO",
-    "decision": "rejected",
-    "reason": "low-volume: 100 < 500"
-  },
-  {
-    "runAt": "2027-01-01T00:34:39+00:00",
-    "keyword": "josé manuel restrepo",
-    "geo": "CO",
-    "decision": "rejected",
-    "reason": "low-volume: 200 < 500"
-  },
-  {
-    "runAt": "2027-01-01T00:34:39+00:00",
-    "keyword": "champagne",
-    "geo": "PE",
-    "decision": "rejected",
-    "reason": "low-volume: 100 < 500"
-  },
-  {
-    "runAt": "2027-01-01T00:34:39+00:00",
-    "keyword": "georgina rodríguez",
-    "geo": "PE",
-    "decision": "rejected",
-    "reason": "low-volume: 100 < 500"
-  },
-  {
-    "runAt": "2027-01-01T00:34:39+00:00",
-    "keyword": "carlos zambrano",
-    "geo": "PE",
-    "decision": "rejected",
-    "reason": "low-volume: 200 < 500"
-  },
-  {
-    "runAt": "2027-01-01T00:34:39+00:00",
-    "keyword": "kings - nets",
-    "geo": "PE",
-    "decision": "rejected",
-    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
-  },
-  {
-    "runAt": "2027-01-01T00:34:39+00:00",
-    "keyword": "coronavirus mers cov",
-    "geo": "PE",
-    "decision": "rejected",
-    "reason": "low-volume: 200 < 500"
-  },
-  {
-    "runAt": "2027-01-01T00:34:39+00:00",
-    "keyword": "líbero",
-    "geo": "PE",
-    "decision": "rejected",
-    "reason": "low-volume: 200 < 500"
-  },
-  {
-    "runAt": "2027-01-01T00:34:39+00:00",
-    "keyword": "endrick",
-    "geo": "PE",
-    "decision": "rejected",
-    "reason": "blacklist C1-YMYL-medical: matched 'surgery'"
-  },
-  {
-    "runAt": "2027-01-01T00:34:39+00:00",
-    "keyword": "timberwolves - nuggets",
-    "geo": "PE",
-    "decision": "rejected",
-    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
-  },
-  {
-    "runAt": "2027-01-01T00:34:39+00:00",
-    "keyword": "diego simeone",
-    "geo": "PE",
-    "decision": "rejected",
-    "reason": "C5-sources: no named news source in feed"
-  },
-  {
-    "runAt": "2027-01-01T00:34:39+00:00",
-    "keyword": "cavaliers - clippers",
-    "geo": "PE",
-    "decision": "rejected",
-    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
-  },
-  {
-    "runAt": "2027-01-01T00:34:39+00:00",
-    "keyword": "ngày đầu năm mới nên làm gì",
-    "geo": "VN",
-    "decision": "rejected",
-    "reason": "low-volume: 100 < 500"
-  },
-  {
-    "runAt": "2027-01-01T00:34:39+00:00",
-    "keyword": "hồ ngọc hà",
-    "geo": "VN",
-    "decision": "rejected",
-    "reason": "low-volume: 100 < 500"
-  },
-  {
-    "runAt": "2027-01-01T00:34:39+00:00",
-    "keyword": "nhac xuan",
-    "geo": "VN",
-    "decision": "rejected",
-    "reason": "low-volume: 100 < 500"
-  },
-  {
-    "runAt": "2027-01-01T00:34:39+00:00",
-    "keyword": "doc bao",
-    "geo": "VN",
-    "decision": "rejected",
-    "reason": "low-volume: 200 < 500"
-  },
-  {
-    "runAt": "2027-01-01T00:34:39+00:00",
-    "keyword": "chi lợn",
-    "geo": "VN",
-    "decision": "rejected",
-    "reason": "low-volume: 200 < 500"
-  },
-  {
-    "runAt": "2027-01-01T00:34:39+00:00",
-    "keyword": "tt",
-    "geo": "VN",
-    "decision": "rejected",
-    "reason": "low-volume: 100 < 500"
-  },
-  {
-    "runAt": "2027-01-01T00:34:39+00:00",
-    "keyword": "new year's day",
-    "geo": "HU",
-    "decision": "rejected",
-    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
-  },
-  {
-    "runAt": "2027-01-01T00:34:39+00:00",
-    "keyword": "new year countdown",
-    "geo": "HU",
-    "decision": "rejected",
-    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
-  },
-  {
-    "runAt": "2027-01-01T00:34:39+00:00",
-    "keyword": "countdown",
-    "geo": "HU",
-    "decision": "rejected",
-    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
-  },
-  {
-    "runAt": "2027-01-01T00:34:39+00:00",
-    "keyword": "ora",
-    "geo": "HU",
-    "decision": "rejected",
-    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
-  },
-  {
-    "runAt": "2027-01-01T00:34:39+00:00",
-    "keyword": "time",
-    "geo": "HU",
-    "decision": "rejected",
-    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
-  },
-  {
-    "runAt": "2027-01-01T00:34:39+00:00",
-    "keyword": "idő",
-    "geo": "HU",
-    "decision": "rejected",
-    "reason": "low-volume: 200 < 500"
-  },
-  {
-    "runAt": "2027-01-01T00:34:39+00:00",
-    "keyword": "ido",
-    "geo": "HU",
-    "decision": "rejected",
-    "reason": "low-volume: 200 < 500"
-  },
-  {
-    "runAt": "2027-01-01T00:34:39+00:00",
-    "keyword": "m1 live",
-    "geo": "HU",
-    "decision": "rejected",
-    "reason": "low-volume: 200 < 500"
-  },
-  {
-    "runAt": "2027-01-01T00:34:39+00:00",
-    "keyword": "timberwolves vs nuggets",
-    "geo": "PH",
-    "decision": "rejected",
-    "reason": "skipped-capacity: non-infra rank 3 > max 2"
-  },
-  {
-    "runAt": "2027-01-01T00:34:39+00:00",
-    "keyword": "jets vs flames",
-    "geo": "CA",
-    "decision": "rejected",
-    "reason": "skipped-capacity: non-infra rank 4 > max 2"
-  },
-  {
-    "runAt": "2027-01-01T00:34:39+00:00",
-    "keyword": "kings vs nets",
-    "geo": "PH",
-    "decision": "rejected",
-    "reason": "skipped-capacity: non-infra rank 5 > max 2"
-  },
-  {
-    "runAt": "2027-01-01T00:34:39+00:00",
-    "keyword": "gta vi game",
-    "geo": "AU",
-    "decision": "rejected",
-    "reason": "skipped-capacity: non-infra rank 6 > max 2"
-  },
-  {
-    "runAt": "2027-01-01T00:34:39+00:00",
-    "keyword": "hornets vs spurs",
-    "geo": "SG",
-    "decision": "rejected",
-    "reason": "skipped-capacity: non-infra rank 7 > max 2"
-  },
-  {
-    "runAt": "2027-01-01T00:34:39+00:00",
-    "keyword": "timberwolves - nuggets",
-    "geo": "CL",
-    "decision": "rejected",
-    "reason": "skipped-capacity: non-infra rank 8 > max 2"
-  },
-  {
-    "runAt": "2027-01-01T00:34:39+00:00",
-    "keyword": "mayor of london",
-    "geo": "GB",
-    "decision": "rejected",
-    "reason": "skipped-capacity: non-infra rank 9 > max 2"
-  },
-  {
-    "runAt": "2027-01-01T00:34:39+00:00",
-    "keyword": "uconn vs butler",
-    "geo": "US",
-    "decision": "rejected",
-    "reason": "skipped-capacity: non-infra rank 10 > max 2"
-  },
-  {
-    "runAt": "2027-01-01T00:34:39+00:00",
-    "keyword": "uber",
-    "geo": "DE",
-    "decision": "rejected",
-    "reason": "skipped-capacity: non-infra rank 11 > max 2"
-  },
-  {
-    "runAt": "2027-01-01T00:34:39+00:00",
-    "keyword": "la catalina",
-    "geo": "MX",
-    "decision": "rejected",
-    "reason": "skipped-capacity: non-infra rank 12 > max 2"
-  },
-  {
-    "runAt": "2027-01-01T00:34:39+00:00",
-    "keyword": "countdown 2027",
-    "geo": "BE",
-    "decision": "rejected",
-    "reason": "skipped-capacity: non-infra rank 13 > max 2"
-  },
-  {
-    "runAt": "2027-01-01T00:34:39+00:00",
-    "keyword": "giải vđqg ả rập xê út",
-    "geo": "VN",
-    "decision": "rejected",
-    "reason": "skipped-capacity: non-infra rank 14 > max 2"
-  },
-  {
-    "runAt": "2027-01-01T00:34:39+00:00",
-    "keyword": "pelicans - lakers",
-    "geo": "MX",
-    "decision": "rejected",
-    "reason": "skipped-capacity: non-infra rank 15 > max 2"
-  },
-  {
-    "runAt": "2027-01-01T00:34:39+00:00",
-    "keyword": "kings - nets",
-    "geo": "AR",
-    "decision": "rejected",
-    "reason": "skipped-capacity: non-infra rank 16 > max 2"
-  },
-  {
-    "runAt": "2027-01-01T00:34:39+00:00",
-    "keyword": "siya kolisi",
-    "geo": "NZ",
-    "decision": "rejected",
-    "reason": "skipped-capacity: non-infra rank 17 > max 2"
-  },
-  {
-    "runAt": "2027-01-01T00:34:39+00:00",
-    "keyword": "cody williams",
-    "geo": "PH",
-    "decision": "rejected",
-    "reason": "skipped-capacity: non-infra rank 18 > max 2"
-  },
-  {
-    "runAt": "2027-01-01T00:34:39+00:00",
-    "keyword": "jj gabriel",
-    "geo": "KE",
-    "decision": "rejected",
-    "reason": "skipped-capacity: non-infra rank 19 > max 2"
-  },
-  {
-    "runAt": "2027-01-01T00:34:39+00:00",
-    "keyword": "countdown",
-    "geo": "PT",
-    "decision": "rejected",
-    "reason": "skipped-capacity: non-infra rank 20 > max 2"
-  },
-  {
-    "runAt": "2027-01-01T00:34:39+00:00",
-    "keyword": "john wick",
-    "geo": "TR",
-    "decision": "rejected",
-    "reason": "skipped-capacity: non-infra rank 21 > max 2"
-  },
-  {
-    "runAt": "2027-01-01T00:34:39+00:00",
-    "keyword": "2026",
-    "geo": "CO",
-    "decision": "rejected",
-    "reason": "skipped-capacity: non-infra rank 22 > max 2"
-  },
-  {
-    "runAt": "2027-01-01T00:34:39+00:00",
-    "keyword": "câu lạc bộ bóng đá al-hilal",
-    "geo": "VN",
-    "decision": "rejected",
-    "reason": "skipped-capacity: non-infra rank 23 > max 2"
-  },
-  {
-    "runAt": "2027-01-01T00:34:39+00:00",
-    "keyword": "clima para amanhã",
-    "geo": "BR",
-    "decision": "rejected",
-    "reason": "skipped-capacity: non-infra rank 24 > max 2"
-  },
-  {
-    "runAt": "2027-01-01T00:34:39+00:00",
-    "keyword": "weather tomorrow",
-    "geo": "KE",
-    "decision": "rejected",
-    "reason": "skipped-capacity: non-infra rank 25 > max 2"
-  },
-  {
-    "runAt": "2027-01-01T00:34:39+00:00",
-    "keyword": "nagui",
-    "geo": "FR",
-    "decision": "rejected",
-    "reason": "skipped-capacity: non-infra rank 26 > max 2"
-  },
-  {
-    "runAt": "2027-01-01T00:34:39+00:00",
-    "keyword": "new year's day",
-    "geo": "ZA",
-    "decision": "rejected",
-    "reason": "skipped-capacity: non-infra rank 27 > max 2"
-  },
-  {
-    "runAt": "2027-01-01T00:34:39+00:00",
-    "keyword": "xăng",
-    "geo": "VN",
-    "decision": "rejected",
-    "reason": "skipped-capacity: non-infra rank 28 > max 2"
-  },
-  {
-    "runAt": "2027-01-01T00:34:39+00:00",
-    "keyword": "woolworths online shopping restoration",
-    "geo": "AU",
-    "decision": "rejected",
-    "reason": "skipped-capacity: non-infra rank 29 > max 2"
-  },
-  {
-    "runAt": "2027-01-01T00:34:39+00:00",
-    "keyword": "cpf",
-    "geo": "SG",
-    "decision": "rejected",
-    "reason": "skipped-capacity: non-infra rank 30 > max 2"
-  },
-  {
-    "runAt": "2027-01-01T00:34:39+00:00",
-    "keyword": "new years countdown",
-    "geo": "IE",
-    "decision": "rejected",
-    "reason": "skipped-capacity: non-infra rank 31 > max 2"
-  },
-  {
-    "runAt": "2027-01-01T00:34:39+00:00",
-    "keyword": "michael caine",
-    "geo": "GB",
-    "decision": "rejected",
-    "reason": "skipped-capacity: non-infra rank 32 > max 2"
-  },
-  {
-    "runAt": "2027-01-01T00:34:39+00:00",
-    "keyword": "ミネソタ・ティンバーウルブズ 対 デンバー・ナゲッツ",
-    "geo": "JP",
-    "decision": "rejected",
-    "reason": "skipped-capacity: non-infra rank 33 > max 2"
-  },
-  {
-    "runAt": "2027-01-01T00:34:39+00:00",
-    "keyword": "cher",
-    "geo": "ES",
-    "decision": "rejected",
-    "reason": "skipped-capacity: non-infra rank 34 > max 2"
-  },
-  {
-    "runAt": "2027-01-01T00:34:39+00:00",
-    "keyword": "sylwester w sydney",
-    "geo": "PL",
-    "decision": "rejected",
-    "reason": "skipped-capacity: non-infra rank 35 > max 2"
-  },
-  {
-    "runAt": "2027-01-01T00:34:39+00:00",
-    "keyword": "club atlético de san luis",
-    "geo": "MX",
-    "decision": "rejected",
-    "reason": "skipped-capacity: non-infra rank 36 > max 2"
-  },
-  {
-    "runAt": "2027-01-01T00:34:39+00:00",
-    "keyword": "crans montana",
-    "geo": "CH",
-    "decision": "rejected",
-    "reason": "skipped-capacity: non-infra rank 37 > max 2"
-  },
-  {
-    "runAt": "2027-01-01T00:34:39+00:00",
-    "keyword": "neujahr",
-    "geo": "CH",
-    "decision": "rejected",
-    "reason": "skipped-capacity: non-infra rank 38 > max 2"
-  },
-  {
-    "runAt": "2027-01-01T00:34:39+00:00",
-    "keyword": "orf",
-    "geo": "AT",
-    "decision": "rejected",
-    "reason": "skipped-capacity: non-infra rank 39 > max 2"
-  },
-  {
-    "runAt": "2027-01-01T00:34:39+00:00",
-    "keyword": "nieuwjaarsdag",
-    "geo": "BE",
-    "decision": "rejected",
-    "reason": "skipped-capacity: non-infra rank 40 > max 2"
-  },
-  {
-    "runAt": "2027-01-01T00:34:39+00:00",
-    "keyword": "nytårsdag",
-    "geo": "DK",
-    "decision": "rejected",
-    "reason": "skipped-capacity: non-infra rank 41 > max 2"
-  },
-  {
-    "runAt": "2027-01-01T00:34:39+00:00",
-    "keyword": "første nyttårsdag",
-    "geo": "NO",
-    "decision": "rejected",
-    "reason": "skipped-capacity: non-infra rank 42 > max 2"
-  },
-  {
-    "runAt": "2027-01-01T00:34:39+00:00",
-    "keyword": "čt sport",
-    "geo": "CZ",
-    "decision": "rejected",
-    "reason": "skipped-capacity: non-infra rank 43 > max 2"
-  },
-  {
-    "runAt": "2027-01-01T00:34:39+00:00",
-    "keyword": "újév napja",
-    "geo": "HU",
-    "decision": "rejected",
-    "reason": "skipped-capacity: non-infra rank 44 > max 2"
-  },
-  {
-    "runAt": "2027-01-01T00:34:39+00:00",
-    "keyword": "m1",
-    "geo": "HU",
-    "decision": "rejected",
-    "reason": "skipped-capacity: non-infra rank 45 > max 2"
-  },
-  {
-    "runAt": "2027-01-01T00:34:39+00:00",
-    "keyword": "how much do london new year fireworks cost",
-    "geo": "GB",
-    "decision": "rejected",
-    "reason": "skipped-capacity: non-infra rank 46 > max 2"
-  },
-  {
-    "runAt": "2027-01-01T00:34:39+00:00",
-    "keyword": "count down",
-    "geo": "GB",
-    "decision": "rejected",
-    "reason": "skipped-capacity: non-infra rank 47 > max 2"
-  },
-  {
-    "runAt": "2027-01-01T00:34:39+00:00",
-    "keyword": "kaia gerber",
-    "geo": "CA",
-    "decision": "rejected",
-    "reason": "skipped-capacity: non-infra rank 48 > max 2"
-  },
-  {
-    "runAt": "2027-01-01T00:34:39+00:00",
-    "keyword": "pelicans x lakers",
-    "geo": "BR",
-    "decision": "rejected",
-    "reason": "skipped-capacity: non-infra rank 49 > max 2"
-  },
-  {
-    "runAt": "2027-01-01T00:34:39+00:00",
-    "keyword": "vœux bonne année 2027",
-    "geo": "FR",
-    "decision": "rejected",
-    "reason": "skipped-capacity: non-infra rank 50 > max 2"
-  },
-  {
-    "runAt": "2027-01-01T00:34:39+00:00",
-    "keyword": "news",
-    "geo": "IT",
-    "decision": "rejected",
-    "reason": "skipped-capacity: non-infra rank 51 > max 2"
-  },
-  {
-    "runAt": "2027-01-01T00:34:39+00:00",
-    "keyword": "justin bieber",
-    "geo": "ES",
-    "decision": "rejected",
-    "reason": "skipped-capacity: non-infra rank 52 > max 2"
-  },
-  {
-    "runAt": "2027-01-01T00:34:39+00:00",
-    "keyword": "tv canaria directo",
-    "geo": "ES",
-    "decision": "rejected",
-    "reason": "skipped-capacity: non-infra rank 53 > max 2"
-  },
-  {
-    "runAt": "2027-01-01T00:34:39+00:00",
-    "keyword": "raketer",
-    "geo": "SE",
-    "decision": "rejected",
-    "reason": "skipped-capacity: non-infra rank 54 > max 2"
-  },
-  {
-    "runAt": "2027-01-01T00:34:39+00:00",
-    "keyword": "kebangkrutan",
-    "geo": "ID",
-    "decision": "rejected",
-    "reason": "skipped-capacity: non-infra rank 55 > max 2"
-  },
-  {
-    "runAt": "2027-01-01T00:34:39+00:00",
-    "keyword": "umno",
-    "geo": "SG",
-    "decision": "rejected",
-    "reason": "skipped-capacity: non-infra rank 56 > max 2"
-  },
-  {
-    "runAt": "2027-01-01T00:34:39+00:00",
-    "keyword": "singapore cybersecurity breach",
-    "geo": "SG",
-    "decision": "rejected",
-    "reason": "skipped-capacity: non-infra rank 57 > max 2"
-  },
-  {
-    "runAt": "2027-01-01T00:34:39+00:00",
-    "keyword": "time",
-    "geo": "IE",
-    "decision": "rejected",
-    "reason": "skipped-capacity: non-infra rank 58 > max 2"
-  },
-  {
-    "runAt": "2027-01-01T00:34:39+00:00",
-    "keyword": "bbc iplayer",
-    "geo": "IE",
-    "decision": "rejected",
-    "reason": "skipped-capacity: non-infra rank 59 > max 2"
-  },
-  {
-    "runAt": "2027-01-01T00:34:39+00:00",
-    "keyword": "jour de l'an",
-    "geo": "CH",
-    "decision": "rejected",
-    "reason": "skipped-capacity: non-infra rank 60 > max 2"
-  },
-  {
-    "runAt": "2027-01-01T00:34:39+00:00",
-    "keyword": "roland kaiser",
-    "geo": "AT",
-    "decision": "rejected",
-    "reason": "skipped-capacity: non-infra rank 61 > max 2"
-  },
-  {
-    "runAt": "2027-01-01T00:34:39+00:00",
-    "keyword": "staatsloterij",
-    "geo": "BE",
-    "decision": "rejected",
-    "reason": "skipped-capacity: non-infra rank 62 > max 2"
-  },
-  {
-    "runAt": "2027-01-01T00:34:39+00:00",
-    "keyword": "tv2",
-    "geo": "DK",
-    "decision": "rejected",
-    "reason": "skipped-capacity: non-infra rank 63 > max 2"
-  },
-  {
-    "runAt": "2027-01-01T00:34:39+00:00",
-    "keyword": "nuorten mm jääkiekko 2027",
-    "geo": "FI",
-    "decision": "rejected",
-    "reason": "skipped-capacity: non-infra rank 64 > max 2"
-  },
-  {
-    "runAt": "2027-01-01T00:34:39+00:00",
-    "keyword": "suomi slovakia u20",
-    "geo": "FI",
-    "decision": "rejected",
-    "reason": "skipped-capacity: non-infra rank 65 > max 2"
-  },
-  {
-    "runAt": "2027-01-01T00:34:39+00:00",
-    "keyword": "new year countdown",
-    "geo": "RO",
-    "decision": "rejected",
-    "reason": "skipped-capacity: non-infra rank 66 > max 2"
-  },
-  {
-    "runAt": "2027-01-01T00:34:39+00:00",
-    "keyword": "lionel messi",
-    "geo": "VN",
-    "decision": "rejected",
-    "reason": "skipped-capacity: non-infra rank 67 > max 2"
-  },
-  {
-    "runAt": "2027-01-01T00:34:39+00:00",
-    "keyword": "calais campbell",
-    "geo": "US",
-    "decision": "rejected",
-    "reason": "skipped-capacity: non-infra rank 68 > max 2"
-  },
-  {
-    "runAt": "2027-01-01T00:34:39+00:00",
-    "keyword": "2026 movies",
-    "geo": "US",
-    "decision": "rejected",
-    "reason": "skipped-capacity: non-infra rank 69 > max 2"
-  },
-  {
-    "runAt": "2027-01-01T00:34:39+00:00",
-    "keyword": "ray lewis",
-    "geo": "US",
-    "decision": "rejected",
-    "reason": "skipped-capacity: non-infra rank 70 > max 2"
-  },
-  {
-    "runAt": "2027-01-01T00:34:39+00:00",
-    "keyword": "abortion",
-    "geo": "US",
-    "decision": "rejected",
-    "reason": "skipped-capacity: non-infra rank 71 > max 2"
-  },
-  {
-    "runAt": "2027-01-01T00:34:39+00:00",
-    "keyword": "power cuts",
-    "geo": "GB",
-    "decision": "rejected",
-    "reason": "skipped-capacity: non-infra rank 72 > max 2"
-  },
-  {
-    "runAt": "2027-01-01T00:34:39+00:00",
-    "keyword": "what day is it",
-    "geo": "GB",
-    "decision": "rejected",
-    "reason": "skipped-capacity: non-infra rank 73 > max 2"
-  },
-  {
-    "runAt": "2027-01-01T00:34:39+00:00",
-    "keyword": "countdown nye",
-    "geo": "GB",
-    "decision": "rejected",
-    "reason": "skipped-capacity: non-infra rank 74 > max 2"
-  },
-  {
-    "runAt": "2027-01-01T00:34:39+00:00",
-    "keyword": "rupaul's drag race",
-    "geo": "GB",
-    "decision": "rejected",
-    "reason": "skipped-capacity: non-infra rank 75 > max 2"
-  },
-  {
-    "runAt": "2027-01-01T00:34:39+00:00",
-    "keyword": "kiefer sutherland",
-    "geo": "CA",
-    "decision": "rejected",
-    "reason": "skipped-capacity: non-infra rank 76 > max 2"
-  },
-  {
-    "runAt": "2027-01-01T00:34:39+00:00",
-    "keyword": "singapore changi airport",
-    "geo": "AU",
-    "decision": "rejected",
-    "reason": "skipped-capacity: non-infra rank 77 > max 2"
-  },
-  {
-    "runAt": "2027-01-01T00:34:39+00:00",
-    "keyword": "costco",
-    "geo": "AU",
-    "decision": "rejected",
-    "reason": "skipped-capacity: non-infra rank 78 > max 2"
-  },
-  {
-    "runAt": "2027-01-01T00:34:39+00:00",
-    "keyword": "nowy rok",
-    "geo": "DE",
-    "decision": "rejected",
-    "reason": "skipped-capacity: non-infra rank 79 > max 2"
-  },
-  {
-    "runAt": "2027-01-01T00:34:39+00:00",
-    "keyword": "köln",
-    "geo": "DE",
-    "decision": "rejected",
-    "reason": "skipped-capacity: non-infra rank 80 > max 2"
-  },
-  {
-    "runAt": "2027-01-01T00:34:39+00:00",
-    "keyword": "claro tv",
-    "geo": "BR",
-    "decision": "rejected",
-    "reason": "skipped-capacity: non-infra rank 81 > max 2"
-  },
-  {
-    "runAt": "2027-01-01T00:34:39+00:00",
-    "keyword": "chantal ladesou",
-    "geo": "FR",
-    "decision": "rejected",
-    "reason": "skipped-capacity: non-infra rank 82 > max 2"
-  },
-  {
-    "runAt": "2027-01-01T00:34:39+00:00",
-    "keyword": "tgcom24",
-    "geo": "IT",
-    "decision": "rejected",
-    "reason": "skipped-capacity: non-infra rank 83 > max 2"
-  },
-  {
-    "runAt": "2027-01-01T00:34:39+00:00",
-    "keyword": "omroep brabant",
-    "geo": "NL",
-    "decision": "rejected",
-    "reason": "skipped-capacity: non-infra rank 84 > max 2"
-  },
-  {
-    "runAt": "2027-01-01T00:34:39+00:00",
-    "keyword": "jools holland",
-    "geo": "NL",
-    "decision": "rejected",
-    "reason": "skipped-capacity: non-infra rank 85 > max 2"
-  },
-  {
-    "runAt": "2027-01-01T00:34:39+00:00",
-    "keyword": "hugh grant",
-    "geo": "SE",
-    "decision": "rejected",
-    "reason": "skipped-capacity: non-infra rank 86 > max 2"
-  },
-  {
-    "runAt": "2027-01-01T00:34:39+00:00",
-    "keyword": "supermarket chain",
-    "geo": "SG",
-    "decision": "rejected",
-    "reason": "skipped-capacity: non-infra rank 87 > max 2"
-  },
-  {
-    "runAt": "2027-01-01T00:34:39+00:00",
-    "keyword": "new year song",
-    "geo": "ZA",
-    "decision": "rejected",
-    "reason": "skipped-capacity: non-infra rank 88 > max 2"
-  },
-  {
-    "runAt": "2027-01-01T00:34:39+00:00",
-    "keyword": "new years count down",
-    "geo": "ZA",
-    "decision": "rejected",
-    "reason": "skipped-capacity: non-infra rank 89 > max 2"
-  },
-  {
-    "runAt": "2027-01-01T00:34:39+00:00",
-    "keyword": "nye countdown",
-    "geo": "IE",
-    "decision": "rejected",
-    "reason": "skipped-capacity: non-infra rank 90 > max 2"
-  },
-  {
-    "runAt": "2027-01-01T00:34:39+00:00",
-    "keyword": "road",
-    "geo": "NZ",
-    "decision": "rejected",
-    "reason": "skipped-capacity: non-infra rank 91 > max 2"
-  },
-  {
-    "runAt": "2027-01-01T00:34:39+00:00",
-    "keyword": "ambulance demand new year's eve",
-    "geo": "NZ",
-    "decision": "rejected",
-    "reason": "skipped-capacity: non-infra rank 92 > max 2"
-  },
-  {
-    "runAt": "2027-01-01T00:34:39+00:00",
-    "keyword": "lhdn",
-    "geo": "MY",
-    "decision": "rejected",
-    "reason": "skipped-capacity: non-infra rank 93 > max 2"
-  },
-  {
-    "runAt": "2027-01-01T00:34:39+00:00",
-    "keyword": "kumpulan wang simpanan pekerja",
-    "geo": "MY",
-    "decision": "rejected",
-    "reason": "skipped-capacity: non-infra rank 94 > max 2"
-  },
-  {
-    "runAt": "2027-01-01T00:34:39+00:00",
-    "keyword": "polis",
-    "geo": "MY",
-    "decision": "rejected",
-    "reason": "skipped-capacity: non-infra rank 95 > max 2"
-  },
-  {
-    "runAt": "2027-01-01T00:34:39+00:00",
-    "keyword": "jimmy odukoya",
-    "geo": "NG",
-    "decision": "rejected",
-    "reason": "skipped-capacity: non-infra rank 96 > max 2"
-  },
-  {
-    "runAt": "2027-01-01T00:34:39+00:00",
-    "keyword": "radio comercial",
-    "geo": "PT",
-    "decision": "rejected",
-    "reason": "skipped-capacity: non-infra rank 97 > max 2"
-  },
-  {
-    "runAt": "2027-01-01T00:34:39+00:00",
-    "keyword": "countdown new year",
-    "geo": "BE",
-    "decision": "rejected",
-    "reason": "skipped-capacity: non-infra rank 98 > max 2"
-  },
-  {
-    "runAt": "2027-01-01T00:34:39+00:00",
-    "keyword": "andrea bocelli",
-    "geo": "NO",
-    "decision": "rejected",
-    "reason": "skipped-capacity: non-infra rank 99 > max 2"
-  },
-  {
-    "runAt": "2027-01-01T00:34:39+00:00",
-    "keyword": "politiloggen",
-    "geo": "NO",
-    "decision": "rejected",
-    "reason": "skipped-capacity: non-infra rank 100 > max 2"
-  },
-  {
-    "runAt": "2027-01-01T00:34:39+00:00",
-    "keyword": "daniel sazonov",
-    "geo": "FI",
-    "decision": "rejected",
-    "reason": "skipped-capacity: non-infra rank 101 > max 2"
-  },
-  {
-    "runAt": "2027-01-01T00:34:39+00:00",
-    "keyword": "tommi tikka",
-    "geo": "FI",
-    "decision": "rejected",
-    "reason": "skipped-capacity: non-infra rank 102 > max 2"
-  },
-  {
-    "runAt": "2027-01-01T00:34:39+00:00",
-    "keyword": "ora",
-    "geo": "RO",
-    "decision": "rejected",
-    "reason": "skipped-capacity: non-infra rank 103 > max 2"
-  },
-  {
-    "runAt": "2027-01-01T00:34:39+00:00",
-    "keyword": "burak sevinç nereli",
-    "geo": "TR",
-    "decision": "rejected",
-    "reason": "skipped-capacity: non-infra rank 104 > max 2"
-  },
-  {
-    "runAt": "2027-01-01T00:34:39+00:00",
-    "keyword": "katy perry",
-    "geo": "TR",
-    "decision": "rejected",
-    "reason": "skipped-capacity: non-infra rank 105 > max 2"
-  },
-  {
-    "runAt": "2027-01-01T00:34:39+00:00",
-    "keyword": "colombia",
-    "geo": "CO",
-    "decision": "rejected",
-    "reason": "skipped-capacity: non-infra rank 106 > max 2"
-  },
-  {
-    "runAt": "2027-01-01T00:34:42+00:00",
-    "keyword": "ia",
-    "geo": "BR",
-    "decision": "published",
-    "reason": "score 1.0 (rules)",
-    "slug": "2027-01-01-ia"
-  },
-  {
-    "runAt": "2027-01-01T00:34:44+00:00",
-    "keyword": "happy new year 2027 wishes",
-    "geo": "KE",
-    "decision": "published",
-    "reason": "score 1.0 (rules)",
-    "slug": "2027-01-01-happy-new-year-2027-wishes"
-  },
-  {
-    "runAt": "2027-01-01T00:34:45+00:00",
-    "keyword": "s&p 500",
-    "geo": "ZA",
-    "decision": "rejected",
-    "reason": "review gate: ungrounded number in text: 10,000; ungrounded number in text: 10,000"
-  },
-  {
-    "runAt": "2027-01-01T00:34:47+00:00",
-    "keyword": "lakers vs pelicans",
-    "geo": "US",
-    "decision": "published",
-    "reason": "score 1.0 (rules)",
-    "slug": "2027-01-01-lakers-vs-pelicans"
-  },
-  {
-    "runAt": "2027-01-01T00:34:48+00:00",
-    "keyword": "heat vs thunder",
-    "geo": "US",
-    "decision": "published",
-    "reason": "score 1.0 (rules)",
-    "slug": "2027-01-01-heat-vs-thunder"
-  },
-  {
-    "runAt": "2027-01-01T08:18:12+00:00",
-    "keyword": "time count down",
-    "geo": "US",
-    "decision": "rejected",
-    "reason": "low-volume: 100 < 500"
-  },
-  {
-    "runAt": "2027-01-01T08:18:12+00:00",
-    "keyword": "new home",
-    "geo": "US",
-    "decision": "rejected",
-    "reason": "low-volume: 200 < 500"
-  },
-  {
-    "runAt": "2027-01-01T08:18:12+00:00",
-    "keyword": "countries",
-    "geo": "US",
-    "decision": "rejected",
-    "reason": "low-volume: 100 < 500"
-  },
-  {
-    "runAt": "2027-01-01T08:18:12+00:00",
-    "keyword": "margot robbie",
-    "geo": "US",
-    "decision": "rejected",
-    "reason": "low-volume: 200 < 500"
-  },
-  {
-    "runAt": "2027-01-01T08:18:12+00:00",
-    "keyword": "marcin rozalski",
-    "geo": "US",
-    "decision": "rejected",
-    "reason": "low-volume: 100 < 500"
-  },
-  {
-    "runAt": "2027-01-01T08:18:12+00:00",
-    "keyword": "blade",
-    "geo": "US",
-    "decision": "rejected",
-    "reason": "low-volume: 100 < 500"
-  },
-  {
-    "runAt": "2027-01-01T08:18:12+00:00",
-    "keyword": "elle fanning",
-    "geo": "US",
-    "decision": "rejected",
-    "reason": "low-volume: 200 < 500"
-  },
-  {
-    "runAt": "2027-01-01T08:18:12+00:00",
-    "keyword": "star wars starfighter",
-    "geo": "US",
-    "decision": "rejected",
-    "reason": "low-volume: 200 < 500"
-  },
-  {
-    "runAt": "2027-01-01T08:18:12+00:00",
-    "keyword": "καιρόσ",
-    "geo": "GB",
-    "decision": "rejected",
-    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
-  },
-  {
-    "runAt": "2027-01-01T08:18:12+00:00",
-    "keyword": "is it bad luck to clean on new year's day",
-    "geo": "GB",
-    "decision": "rejected",
-    "reason": "low-volume: 100 < 500"
-  },
-  {
-    "runAt": "2027-01-01T08:18:12+00:00",
-    "keyword": "world news",
-    "geo": "GB",
-    "decision": "rejected",
-    "reason": "low-volume: 100 < 500"
-  },
-  {
-    "runAt": "2027-01-01T08:18:12+00:00",
-    "keyword": "lotto set for life results",
-    "geo": "GB",
-    "decision": "rejected",
-    "reason": "blacklist C2-gambling-adult: matched 'lottery numbers'"
-  },
-  {
-    "runAt": "2027-01-01T08:18:12+00:00",
-    "keyword": "r-360 neptune",
-    "geo": "GB",
-    "decision": "rejected",
-    "reason": "low-volume: 100 < 500"
-  },
-  {
-    "runAt": "2027-01-01T08:18:12+00:00",
-    "keyword": "погода",
-    "geo": "GB",
-    "decision": "rejected",
-    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
-  },
-  {
-    "runAt": "2027-01-01T08:18:12+00:00",
-    "keyword": "cryptography",
-    "geo": "CA",
-    "decision": "rejected",
-    "reason": "low-volume: 100 < 500"
-  },
-  {
-    "runAt": "2027-01-01T08:18:12+00:00",
-    "keyword": "edmonton",
-    "geo": "CA",
-    "decision": "rejected",
-    "reason": "blacklist C3-tragedy: matched 'killed'"
-  },
-  {
-    "runAt": "2027-01-01T08:18:12+00:00",
-    "keyword": "time zones",
-    "geo": "CA",
-    "decision": "rejected",
-    "reason": "low-volume: 100 < 500"
-  },
-  {
-    "runAt": "2027-01-01T08:18:12+00:00",
-    "keyword": "super bowl 2027",
-    "geo": "CA",
-    "decision": "rejected",
-    "reason": "low-volume: 200 < 500"
-  },
-  {
-    "runAt": "2027-01-01T08:18:12+00:00",
-    "keyword": "cher",
-    "geo": "CA",
-    "decision": "rejected",
-    "reason": "low-volume: 100 < 500"
-  },
-  {
-    "runAt": "2027-01-01T08:18:12+00:00",
-    "keyword": "the twin netflix",
-    "geo": "AU",
-    "decision": "rejected",
-    "reason": "low-volume: 100 < 500"
-  },
-  {
-    "runAt": "2027-01-01T08:18:12+00:00",
-    "keyword": "jackjumpers vs wildcats",
-    "geo": "AU",
-    "decision": "rejected",
-    "reason": "low-volume: 200 < 500"
-  },
-  {
-    "runAt": "2027-01-01T08:18:12+00:00",
-    "keyword": "hur vs hea",
-    "geo": "AU",
-    "decision": "rejected",
-    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
-  },
-  {
-    "runAt": "2027-01-01T08:18:12+00:00",
-    "keyword": "fine",
-    "geo": "AU",
-    "decision": "rejected",
-    "reason": "low-volume: 200 < 500"
-  },
-  {
-    "runAt": "2027-01-01T08:18:12+00:00",
-    "keyword": "encryption",
-    "geo": "AU",
-    "decision": "rejected",
-    "reason": "blacklist C1-YMYL-finance: matched 'crypto'"
-  },
-  {
-    "runAt": "2027-01-01T08:18:12+00:00",
-    "keyword": "samsung galaxy s27 ultra",
-    "geo": "AU",
-    "decision": "rejected",
-    "reason": "low-volume: 200 < 500"
-  },
-  {
-    "runAt": "2027-01-01T08:18:12+00:00",
-    "keyword": "josh brown",
-    "geo": "AU",
-    "decision": "rejected",
-    "reason": "low-volume: 200 < 500"
-  },
-  {
-    "runAt": "2027-01-01T08:18:12+00:00",
-    "keyword": "western sydney wanderers fc vs macarthur",
-    "geo": "IN",
-    "decision": "rejected",
-    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
-  },
-  {
-    "runAt": "2027-01-01T08:18:12+00:00",
-    "keyword": "hyundai",
-    "geo": "IN",
-    "decision": "rejected",
-    "reason": "low-volume: 200 < 500"
-  },
-  {
-    "runAt": "2027-01-01T08:18:12+00:00",
-    "keyword": "സൂര്യകുമാര് യാദവ്",
-    "geo": "IN",
-    "decision": "rejected",
-    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
-  },
-  {
-    "runAt": "2027-01-01T08:18:12+00:00",
-    "keyword": "lottery sambad",
-    "geo": "IN",
-    "decision": "rejected",
-    "reason": "blacklist C2-gambling-adult: matched 'jackpot'"
-  },
-  {
-    "runAt": "2027-01-01T08:18:12+00:00",
-    "keyword": "మిచెల్ స్టార్క్",
-    "geo": "IN",
-    "decision": "rejected",
-    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
-  },
-  {
-    "runAt": "2027-01-01T08:18:12+00:00",
-    "keyword": "टैरो",
-    "geo": "IN",
-    "decision": "rejected",
-    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
-  },
-  {
-    "runAt": "2027-01-01T08:18:12+00:00",
-    "keyword": "max",
-    "geo": "IN",
-    "decision": "rejected",
-    "reason": "low-volume: 200 < 500"
-  },
-  {
-    "runAt": "2027-01-01T08:18:12+00:00",
-    "keyword": "ilia malinin",
-    "geo": "DE",
-    "decision": "rejected",
-    "reason": "low-volume: 200 < 500"
-  },
-  {
-    "runAt": "2027-01-01T08:18:12+00:00",
-    "keyword": "ndr info",
-    "geo": "DE",
-    "decision": "rejected",
-    "reason": "low-volume: 200 < 500"
-  },
-  {
-    "runAt": "2027-01-01T08:18:12+00:00",
-    "keyword": "указ президента україни",
-    "geo": "DE",
-    "decision": "rejected",
-    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
-  },
-  {
-    "runAt": "2027-01-01T08:18:12+00:00",
-    "keyword": "badische zeitung",
-    "geo": "DE",
-    "decision": "rejected",
-    "reason": "C5-sources: no named news source in feed"
-  },
-  {
-    "runAt": "2027-01-01T08:18:12+00:00",
-    "keyword": "2027 countdown timer",
-    "geo": "DE",
-    "decision": "rejected",
-    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
-  },
-  {
-    "runAt": "2027-01-01T08:18:12+00:00",
-    "keyword": "uber",
-    "geo": "BR",
-    "decision": "rejected",
-    "reason": "low-volume: 100 < 500"
-  },
-  {
-    "runAt": "2027-01-01T08:18:12+00:00",
-    "keyword": "a",
-    "geo": "BR",
-    "decision": "rejected",
-    "reason": "low-volume: 200 < 500"
-  },
-  {
-    "runAt": "2027-01-01T08:18:12+00:00",
-    "keyword": "z",
-    "geo": "BR",
-    "decision": "rejected",
-    "reason": "low-volume: 100 < 500"
-  },
-  {
-    "runAt": "2027-01-01T08:18:12+00:00",
-    "keyword": "mcdonald's",
-    "geo": "BR",
-    "decision": "rejected",
-    "reason": "low-volume: 200 < 500"
-  },
-  {
-    "runAt": "2027-01-01T08:18:12+00:00",
-    "keyword": "musicas virada 2027",
-    "geo": "BR",
-    "decision": "rejected",
-    "reason": "low-volume: 100 < 500"
-  },
-  {
-    "runAt": "2027-01-01T08:18:12+00:00",
-    "keyword": "prefeito de angical do piauí",
-    "geo": "BR",
-    "decision": "rejected",
-    "reason": "low-volume: 100 < 500"
-  },
-  {
-    "runAt": "2027-01-01T08:18:12+00:00",
-    "keyword": "伊東四朗",
-    "geo": "JP",
-    "decision": "rejected",
-    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
-  },
-  {
-    "runAt": "2027-01-01T08:18:12+00:00",
-    "keyword": "阪神タイガース",
-    "geo": "JP",
-    "decision": "rejected",
-    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
-  },
-  {
-    "runAt": "2027-01-01T08:18:12+00:00",
-    "keyword": "坂本 花織",
-    "geo": "JP",
-    "decision": "rejected",
-    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
-  },
-  {
-    "runAt": "2027-01-01T08:18:12+00:00",
-    "keyword": "山本有真",
-    "geo": "JP",
-    "decision": "rejected",
-    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
-  },
-  {
-    "runAt": "2027-01-01T08:18:12+00:00",
-    "keyword": "高校サッカー 選手権 チケット",
-    "geo": "JP",
-    "decision": "rejected",
-    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
-  },
-  {
-    "runAt": "2027-01-01T08:18:12+00:00",
-    "keyword": "城島健司",
-    "geo": "JP",
-    "decision": "rejected",
-    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
-  },
-  {
-    "runAt": "2027-01-01T08:18:12+00:00",
-    "keyword": "瀬古利彦",
-    "geo": "JP",
-    "decision": "rejected",
-    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
-  },
-  {
-    "runAt": "2027-01-01T08:18:12+00:00",
-    "keyword": "河本準一 離婚",
-    "geo": "JP",
-    "decision": "rejected",
-    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
-  },
-  {
-    "runAt": "2027-01-01T08:18:12+00:00",
-    "keyword": "ios 脆弱性",
-    "geo": "JP",
-    "decision": "rejected",
-    "reason": "C5-sources: no named news source in feed"
-  },
-  {
-    "runAt": "2027-01-01T08:18:12+00:00",
-    "keyword": "déviation",
-    "geo": "FR",
-    "decision": "rejected",
-    "reason": "low-volume: 200 < 500"
-  },
-  {
-    "runAt": "2027-01-01T08:18:12+00:00",
-    "keyword": "demain nous appartient du 1 janvier 2027",
-    "geo": "FR",
-    "decision": "rejected",
-    "reason": "low-volume: 100 < 500"
-  },
-  {
-    "runAt": "2027-01-01T08:18:12+00:00",
-    "keyword": "from",
-    "geo": "FR",
-    "decision": "rejected",
-    "reason": "low-volume: 100 < 500"
-  },
-  {
-    "runAt": "2027-01-01T08:18:12+00:00",
-    "keyword": "concert du nouvel an",
-    "geo": "FR",
-    "decision": "rejected",
-    "reason": "low-volume: 200 < 500"
-  },
-  {
-    "runAt": "2027-01-01T08:18:12+00:00",
-    "keyword": "spacex",
-    "geo": "FR",
-    "decision": "rejected",
-    "reason": "dedup: same keyword published within 7 days"
-  },
-  {
-    "runAt": "2027-01-01T08:18:12+00:00",
-    "keyword": "la depeche",
-    "geo": "FR",
-    "decision": "rejected",
-    "reason": "low-volume: 100 < 500"
-  },
-  {
-    "runAt": "2027-01-01T08:18:12+00:00",
-    "keyword": "vosges matin",
-    "geo": "FR",
-    "decision": "rejected",
-    "reason": "C5-sources: no named news source in feed"
-  },
-  {
-    "runAt": "2027-01-01T08:18:12+00:00",
-    "keyword": "paris weather",
-    "geo": "FR",
-    "decision": "rejected",
-    "reason": "low-volume: 200 < 500"
-  },
-  {
-    "runAt": "2027-01-01T08:18:12+00:00",
-    "keyword": "programmi tv oggi",
-    "geo": "IT",
-    "decision": "rejected",
-    "reason": "low-volume: 100 < 500"
-  },
-  {
-    "runAt": "2027-01-01T08:18:12+00:00",
-    "keyword": "california",
-    "geo": "IT",
-    "decision": "rejected",
-    "reason": "low-volume: 100 < 500"
-  },
-  {
-    "runAt": "2027-01-01T08:18:12+00:00",
-    "keyword": "ruud krol",
-    "geo": "IT",
-    "decision": "rejected",
-    "reason": "low-volume: 100 < 500"
-  },
-  {
-    "runAt": "2027-01-01T08:18:12+00:00",
-    "keyword": "il giornale di vicenza",
-    "geo": "IT",
-    "decision": "rejected",
-    "reason": "low-volume: 100 < 500"
-  },
-  {
-    "runAt": "2027-01-01T08:18:12+00:00",
-    "keyword": "lecceprima",
-    "geo": "IT",
-    "decision": "rejected",
-    "reason": "low-volume: 100 < 500"
-  },
-  {
-    "runAt": "2027-01-01T08:18:12+00:00",
-    "keyword": "gds",
-    "geo": "IT",
-    "decision": "rejected",
-    "reason": "low-volume: 100 < 500"
-  },
-  {
-    "runAt": "2027-01-01T08:18:12+00:00",
-    "keyword": "quando iniziano i saldi",
-    "geo": "IT",
-    "decision": "rejected",
-    "reason": "low-volume: 100 < 500"
-  },
-  {
-    "runAt": "2027-01-01T08:18:12+00:00",
-    "keyword": "giovanni ayroldi",
-    "geo": "IT",
-    "decision": "rejected",
-    "reason": "low-volume: 100 < 500"
-  },
-  {
-    "runAt": "2027-01-01T08:18:12+00:00",
-    "keyword": "allenatore",
-    "geo": "IT",
-    "decision": "rejected",
-    "reason": "low-volume: 100 < 500"
-  },
-  {
-    "runAt": "2027-01-01T08:18:12+00:00",
-    "keyword": "fuego",
-    "geo": "ES",
-    "decision": "rejected",
-    "reason": "C5-sources: no named news source in feed"
-  },
-  {
-    "runAt": "2027-01-01T08:18:12+00:00",
-    "keyword": "donald tusk",
-    "geo": "ES",
-    "decision": "rejected",
-    "reason": "low-volume: 100 < 500"
-  },
-  {
-    "runAt": "2027-01-01T08:18:12+00:00",
-    "keyword": "vertele",
-    "geo": "ES",
-    "decision": "rejected",
-    "reason": "low-volume: 200 < 500"
-  },
-  {
-    "runAt": "2027-01-01T08:18:12+00:00",
-    "keyword": "pensioen",
-    "geo": "ES",
-    "decision": "rejected",
-    "reason": "low-volume: 100 < 500"
-  },
-  {
-    "runAt": "2027-01-01T08:18:12+00:00",
-    "keyword": "publico",
-    "geo": "ES",
-    "decision": "rejected",
-    "reason": "low-volume: 100 < 500"
-  },
-  {
-    "runAt": "2027-01-01T08:18:12+00:00",
-    "keyword": "news",
-    "geo": "ES",
-    "decision": "rejected",
-    "reason": "low-volume: 200 < 500"
-  },
-  {
-    "runAt": "2027-01-01T08:18:12+00:00",
-    "keyword": "henricapolder",
-    "geo": "NL",
-    "decision": "rejected",
-    "reason": "low-volume: 100 < 500"
-  },
-  {
-    "runAt": "2027-01-01T08:18:12+00:00",
-    "keyword": "mishandeling",
-    "geo": "NL",
-    "decision": "rejected",
-    "reason": "low-volume: 100 < 500"
-  },
-  {
-    "runAt": "2027-01-01T08:18:12+00:00",
-    "keyword": "toto wolff",
-    "geo": "NL",
-    "decision": "rejected",
-    "reason": "low-volume: 200 < 500"
-  },
-  {
-    "runAt": "2027-01-01T08:18:12+00:00",
-    "keyword": "adrian lewis",
-    "geo": "NL",
-    "decision": "rejected",
-    "reason": "low-volume: 200 < 500"
-  },
-  {
-    "runAt": "2027-01-01T08:18:12+00:00",
-    "keyword": "overvecht",
-    "geo": "NL",
-    "decision": "rejected",
-    "reason": "low-volume: 100 < 500"
-  },
-  {
-    "runAt": "2027-01-01T08:18:12+00:00",
-    "keyword": "michel tsiba",
-    "geo": "NL",
-    "decision": "rejected",
-    "reason": "low-volume: 100 < 500"
-  },
-  {
-    "runAt": "2027-01-01T08:18:12+00:00",
-    "keyword": "kinderopvang",
-    "geo": "NL",
-    "decision": "rejected",
-    "reason": "low-volume: 200 < 500"
-  },
-  {
-    "runAt": "2027-01-01T08:18:12+00:00",
-    "keyword": "hillegom",
-    "geo": "NL",
-    "decision": "rejected",
-    "reason": "low-volume: 200 < 500"
-  },
-  {
-    "runAt": "2027-01-01T08:18:12+00:00",
-    "keyword": "tino martin toppers",
-    "geo": "NL",
-    "decision": "rejected",
-    "reason": "low-volume: 100 < 500"
-  },
-  {
-    "runAt": "2027-01-01T08:18:12+00:00",
-    "keyword": "love härenstam",
-    "geo": "SE",
-    "decision": "rejected",
-    "reason": "low-volume: 100 < 500"
-  },
-  {
-    "runAt": "2027-01-01T08:18:12+00:00",
-    "keyword": "trelleborgs allehanda",
-    "geo": "SE",
-    "decision": "rejected",
-    "reason": "low-volume: 200 < 500"
-  },
-  {
-    "runAt": "2027-01-01T08:18:12+00:00",
-    "keyword": "svt nyheter",
-    "geo": "SE",
-    "decision": "rejected",
-    "reason": "low-volume: 200 < 500"
-  },
-  {
-    "runAt": "2027-01-01T08:18:12+00:00",
-    "keyword": "nya lagar 2027",
-    "geo": "SE",
-    "decision": "rejected",
-    "reason": "low-volume: 100 < 500"
-  },
-  {
-    "runAt": "2027-01-01T08:18:12+00:00",
-    "keyword": "if björklöven",
-    "geo": "SE",
-    "decision": "rejected",
-    "reason": "low-volume: 200 < 500"
-  },
-  {
-    "runAt": "2027-01-01T08:18:12+00:00",
-    "keyword": "vinterstudion",
-    "geo": "SE",
-    "decision": "rejected",
-    "reason": "low-volume: 100 < 500"
-  },
-  {
-    "runAt": "2027-01-01T08:18:12+00:00",
-    "keyword": "openai",
-    "geo": "PL",
-    "decision": "rejected",
-    "reason": "dedup: same keyword published within 7 days"
-  },
-  {
-    "runAt": "2027-01-01T08:18:12+00:00",
-    "keyword": "refundacja",
-    "geo": "PL",
-    "decision": "rejected",
-    "reason": "low-volume: 200 < 500"
-  },
-  {
-    "runAt": "2027-01-01T08:18:12+00:00",
-    "keyword": "płaca minimalna",
-    "geo": "PL",
-    "decision": "rejected",
-    "reason": "low-volume: 200 < 500"
-  },
-  {
-    "runAt": "2027-01-01T08:18:12+00:00",
-    "keyword": "wetter",
-    "geo": "PL",
-    "decision": "rejected",
-    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
-  },
-  {
-    "runAt": "2027-01-01T08:18:12+00:00",
-    "keyword": "gazeta",
-    "geo": "PL",
-    "decision": "rejected",
-    "reason": "low-volume: 200 < 500"
-  },
-  {
-    "runAt": "2027-01-01T08:18:12+00:00",
-    "keyword": "hotel paradise",
-    "geo": "PL",
-    "decision": "rejected",
-    "reason": "low-volume: 100 < 500"
-  },
-  {
-    "runAt": "2027-01-01T08:18:12+00:00",
-    "keyword": "rmf24",
-    "geo": "PL",
-    "decision": "rejected",
-    "reason": "low-volume: 100 < 500"
-  },
-  {
-    "runAt": "2027-01-01T08:18:12+00:00",
-    "keyword": "poker",
-    "geo": "MX",
-    "decision": "rejected",
-    "reason": "low-volume: 200 < 500"
-  },
-  {
-    "runAt": "2027-01-01T08:18:12+00:00",
-    "keyword": "2028",
-    "geo": "MX",
-    "decision": "rejected",
-    "reason": "low-volume: 100 < 500"
-  },
-  {
-    "runAt": "2027-01-01T08:18:12+00:00",
-    "keyword": "people",
-    "geo": "MX",
-    "decision": "rejected",
-    "reason": "low-volume: 200 < 500"
-  },
-  {
-    "runAt": "2027-01-01T08:18:12+00:00",
-    "keyword": "andrea legarreta",
-    "geo": "MX",
-    "decision": "rejected",
-    "reason": "low-volume: 200 < 500"
-  },
-  {
-    "runAt": "2027-01-01T08:18:12+00:00",
-    "keyword": "hoy",
-    "geo": "MX",
-    "decision": "rejected",
-    "reason": "blacklist C3-tragedy: matched 'obituary'"
-  },
-  {
-    "runAt": "2027-01-01T08:18:12+00:00",
-    "keyword": "new year's day",
-    "geo": "MX",
-    "decision": "rejected",
-    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
-  },
-  {
-    "runAt": "2027-01-01T08:18:12+00:00",
-    "keyword": "a",
-    "geo": "AR",
-    "decision": "rejected",
-    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
-  },
-  {
-    "runAt": "2027-01-01T08:18:12+00:00",
-    "keyword": "lewis hamilton",
-    "geo": "AR",
-    "decision": "rejected",
-    "reason": "low-volume: 100 < 500"
-  },
-  {
-    "runAt": "2027-01-01T08:18:12+00:00",
-    "keyword": "sebastian",
-    "geo": "AR",
-    "decision": "rejected",
-    "reason": "low-volume: 100 < 500"
-  },
-  {
-    "runAt": "2027-01-01T08:18:12+00:00",
-    "keyword": "quinta presidencial de olivos",
-    "geo": "AR",
-    "decision": "rejected",
-    "reason": "low-volume: 200 < 500"
-  },
-  {
-    "runAt": "2027-01-01T08:18:12+00:00",
-    "keyword": "coppola",
-    "geo": "AR",
-    "decision": "rejected",
-    "reason": "low-volume: 100 < 500"
-  },
-  {
-    "runAt": "2027-01-01T08:18:12+00:00",
-    "keyword": "new year's day",
-    "geo": "AR",
-    "decision": "rejected",
-    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
-  },
-  {
-    "runAt": "2027-01-01T08:18:12+00:00",
-    "keyword": "muñecos en la plata",
-    "geo": "AR",
-    "decision": "rejected",
-    "reason": "low-volume: 200 < 500"
-  },
-  {
-    "runAt": "2027-01-01T08:18:12+00:00",
-    "keyword": "la popu",
-    "geo": "AR",
-    "decision": "rejected",
-    "reason": "low-volume: 100 < 500"
-  },
-  {
-    "runAt": "2027-01-01T08:18:12+00:00",
-    "keyword": "2027",
-    "geo": "AR",
-    "decision": "rejected",
-    "reason": "dedup: same keyword published within 7 days"
-  },
-  {
-    "runAt": "2027-01-01T08:18:12+00:00",
-    "keyword": "cek bsu 2027",
-    "geo": "ID",
-    "decision": "rejected",
-    "reason": "C5-sources: no named news source in feed"
-  },
-  {
-    "runAt": "2027-01-01T08:18:12+00:00",
-    "keyword": "operasi pesta copet",
-    "geo": "ID",
-    "decision": "rejected",
-    "reason": "C5-sources: no named news source in feed"
-  },
-  {
-    "runAt": "2027-01-01T08:18:12+00:00",
-    "keyword": "zulkifli hasan",
-    "geo": "ID",
-    "decision": "rejected",
-    "reason": "low-volume: 100 < 500"
-  },
-  {
-    "runAt": "2027-01-01T08:18:12+00:00",
-    "keyword": "leoni",
-    "geo": "ID",
-    "decision": "rejected",
-    "reason": "low-volume: 200 < 500"
-  },
-  {
-    "runAt": "2027-01-01T08:18:12+00:00",
-    "keyword": "leeds vs everton",
-    "geo": "ID",
-    "decision": "rejected",
-    "reason": "low-volume: 100 < 500"
-  },
-  {
-    "runAt": "2027-01-01T08:18:12+00:00",
-    "keyword": "prasetyo hadi",
-    "geo": "ID",
-    "decision": "rejected",
-    "reason": "low-volume: 100 < 500"
-  },
-  {
-    "runAt": "2027-01-01T08:18:12+00:00",
-    "keyword": "film bioskop terbaru",
-    "geo": "ID",
-    "decision": "rejected",
-    "reason": "C5-sources: no named news source in feed"
-  },
-  {
-    "runAt": "2027-01-01T08:18:12+00:00",
-    "keyword": "warren buffett",
-    "geo": "SG",
-    "decision": "rejected",
-    "reason": "low-volume: 200 < 500"
-  },
-  {
-    "runAt": "2027-01-01T08:18:12+00:00",
-    "keyword": "kashima antlers vs gamba osaka",
-    "geo": "SG",
-    "decision": "rejected",
-    "reason": "low-volume: 200 < 500"
-  },
-  {
-    "runAt": "2027-01-01T08:18:12+00:00",
-    "keyword": "singapore police veteran tiger rajan",
-    "geo": "SG",
-    "decision": "rejected",
-    "reason": "blacklist C3-tragedy: matched 'dies'"
-  },
-  {
-    "runAt": "2027-01-01T08:18:12+00:00",
-    "keyword": "new york time",
-    "geo": "SG",
-    "decision": "rejected",
-    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
-  },
-  {
-    "runAt": "2027-01-01T08:18:12+00:00",
-    "keyword": "auckland fc vs adelaide united",
-    "geo": "SG",
-    "decision": "rejected",
-    "reason": "low-volume: 200 < 500"
-  },
-  {
-    "runAt": "2027-01-01T08:18:12+00:00",
-    "keyword": "bitcoin",
-    "geo": "SG",
-    "decision": "rejected",
-    "reason": "blacklist C1-YMYL-finance: matched 'crypto'"
-  },
-  {
-    "runAt": "2027-01-01T08:18:12+00:00",
-    "keyword": "suns vs knicks",
-    "geo": "SG",
-    "decision": "rejected",
-    "reason": "low-volume: 200 < 500"
-  },
-  {
-    "runAt": "2027-01-01T08:18:12+00:00",
-    "keyword": "adviser",
-    "geo": "ZA",
-    "decision": "rejected",
-    "reason": "blacklist C3-tragedy: matched 'death of'"
-  },
-  {
-    "runAt": "2027-01-01T08:18:12+00:00",
-    "keyword": "king misuzulu first wife",
-    "geo": "ZA",
-    "decision": "rejected",
-    "reason": "blacklist C3-tragedy: matched 'dies'"
-  },
-  {
-    "runAt": "2027-01-01T08:18:12+00:00",
-    "keyword": "charlene, princess of monaco",
-    "geo": "ZA",
-    "decision": "rejected",
-    "reason": "low-volume: 200 < 500"
-  },
-  {
-    "runAt": "2027-01-01T08:18:12+00:00",
-    "keyword": "mary bell",
-    "geo": "ZA",
-    "decision": "rejected",
-    "reason": "blacklist C3-tragedy: matched 'dies'"
-  },
-  {
-    "runAt": "2027-01-01T08:18:12+00:00",
-    "keyword": "stormers defend sacha feinberg-mngomezulu",
-    "geo": "ZA",
-    "decision": "rejected",
-    "reason": "low-volume: 200 < 500"
-  },
-  {
-    "runAt": "2027-01-01T08:18:12+00:00",
-    "keyword": "alex ferguson",
-    "geo": "IE",
-    "decision": "rejected",
-    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
-  },
-  {
-    "runAt": "2027-01-01T08:18:12+00:00",
-    "keyword": "irish passports issued 2026",
-    "geo": "IE",
-    "decision": "rejected",
-    "reason": "low-volume: 200 < 500"
-  },
-  {
-    "runAt": "2027-01-01T08:18:12+00:00",
-    "keyword": "pelicans vs lakers",
-    "geo": "IE",
-    "decision": "rejected",
-    "reason": "low-volume: 200 < 500"
-  },
-  {
-    "runAt": "2027-01-01T08:18:12+00:00",
-    "keyword": "airstrike",
-    "geo": "IE",
-    "decision": "rejected",
-    "reason": "low-volume: 200 < 500"
-  },
-  {
-    "runAt": "2027-01-01T08:18:12+00:00",
-    "keyword": "jennifer grey",
-    "geo": "IE",
-    "decision": "rejected",
-    "reason": "low-volume: 200 < 500"
-  },
-  {
-    "runAt": "2027-01-01T08:18:12+00:00",
-    "keyword": "chinese new year 2027",
-    "geo": "IE",
-    "decision": "rejected",
-    "reason": "low-volume: 100 < 500"
-  },
-  {
-    "runAt": "2027-01-01T08:18:12+00:00",
-    "keyword": "western sydney wanderers fc vs macarthur",
-    "geo": "NZ",
-    "decision": "rejected",
-    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
-  },
-  {
-    "runAt": "2027-01-01T08:18:12+00:00",
-    "keyword": "jamie dornan",
-    "geo": "NZ",
-    "decision": "rejected",
-    "reason": "low-volume: 100 < 500"
-  },
-  {
-    "runAt": "2027-01-01T08:18:12+00:00",
-    "keyword": "andrew scott",
-    "geo": "NZ",
-    "decision": "rejected",
-    "reason": "low-volume: 100 < 500"
-  },
-  {
-    "runAt": "2027-01-01T08:18:12+00:00",
-    "keyword": "melbourne storm sign warriors player",
-    "geo": "NZ",
-    "decision": "rejected",
-    "reason": "low-volume: 100 < 500"
-  },
-  {
-    "runAt": "2027-01-01T08:18:12+00:00",
-    "keyword": "submarine",
-    "geo": "NZ",
-    "decision": "rejected",
-    "reason": "low-volume: 100 < 500"
-  },
-  {
-    "runAt": "2027-01-01T08:18:12+00:00",
-    "keyword": "f1 2028 driver market lawson",
-    "geo": "NZ",
-    "decision": "rejected",
-    "reason": "low-volume: 200 < 500"
-  },
-  {
-    "runAt": "2027-01-01T08:18:12+00:00",
-    "keyword": "aleague",
-    "geo": "NZ",
-    "decision": "rejected",
-    "reason": "low-volume: 100 < 500"
-  },
-  {
-    "runAt": "2027-01-01T08:18:12+00:00",
-    "keyword": "craigs investment partners security hack",
-    "geo": "NZ",
-    "decision": "rejected",
-    "reason": "low-volume: 100 < 500"
-  },
-  {
-    "runAt": "2027-01-01T08:18:12+00:00",
-    "keyword": "wonju db promy vs changwon",
-    "geo": "PH",
-    "decision": "rejected",
-    "reason": "low-volume: 200 < 500"
-  },
-  {
-    "runAt": "2027-01-01T08:18:12+00:00",
-    "keyword": "jose manalo",
-    "geo": "PH",
-    "decision": "rejected",
-    "reason": "blacklist C1-YMYL-medical: matched 'surgery'"
-  },
-  {
-    "runAt": "2027-01-01T08:18:12+00:00",
-    "keyword": "twice",
-    "geo": "PH",
-    "decision": "rejected",
-    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
-  },
-  {
-    "runAt": "2027-01-01T08:18:12+00:00",
-    "keyword": "moa",
-    "geo": "PH",
-    "decision": "rejected",
-    "reason": "low-volume: 200 < 500"
-  },
-  {
-    "runAt": "2027-01-01T08:18:12+00:00",
-    "keyword": "james wiseman",
-    "geo": "PH",
-    "decision": "rejected",
-    "reason": "low-volume: 200 < 500"
-  },
-  {
-    "runAt": "2027-01-01T08:18:12+00:00",
-    "keyword": "ramadan 2027",
-    "geo": "MY",
-    "decision": "rejected",
-    "reason": "low-volume: 100 < 500"
-  },
-  {
-    "runAt": "2027-01-01T08:18:12+00:00",
-    "keyword": "twice",
-    "geo": "MY",
-    "decision": "rejected",
-    "reason": "low-volume: 200 < 500"
-  },
-  {
-    "runAt": "2027-01-01T08:18:12+00:00",
-    "keyword": "suns vs knicks",
-    "geo": "MY",
-    "decision": "rejected",
-    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
-  },
-  {
-    "runAt": "2027-01-01T08:18:12+00:00",
-    "keyword": "magnus carlsen",
-    "geo": "MY",
-    "decision": "rejected",
-    "reason": "low-volume: 100 < 500"
-  },
-  {
-    "runAt": "2027-01-01T08:18:12+00:00",
-    "keyword": "new york time now",
-    "geo": "MY",
-    "decision": "rejected",
-    "reason": "low-volume: 100 < 500"
-  },
-  {
-    "runAt": "2027-01-01T08:18:12+00:00",
-    "keyword": "new york time",
-    "geo": "MY",
-    "decision": "rejected",
-    "reason": "dedup: same keyword published within 7 days"
-  },
-  {
-    "runAt": "2027-01-01T08:18:12+00:00",
-    "keyword": "alex ferguson",
-    "geo": "MY",
-    "decision": "rejected",
-    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
-  },
-  {
-    "runAt": "2027-01-01T08:18:12+00:00",
-    "keyword": "sir alex ferguson",
-    "geo": "NG",
-    "decision": "rejected",
-    "reason": "low-volume: 100 < 500"
-  },
-  {
-    "runAt": "2027-01-01T08:18:12+00:00",
-    "keyword": "owerri",
-    "geo": "NG",
-    "decision": "rejected",
-    "reason": "blacklist C3-tragedy: matched 'killed'"
-  },
-  {
-    "runAt": "2027-01-01T08:18:12+00:00",
-    "keyword": "kashima antlers vs gamba osaka",
-    "geo": "NG",
-    "decision": "rejected",
-    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
-  },
-  {
-    "runAt": "2027-01-01T08:18:12+00:00",
-    "keyword": "david raya",
-    "geo": "NG",
-    "decision": "rejected",
-    "reason": "low-volume: 200 < 500"
-  },
-  {
-    "runAt": "2027-01-01T08:18:12+00:00",
-    "keyword": "bbc hausa",
-    "geo": "NG",
-    "decision": "rejected",
-    "reason": "low-volume: 200 < 500"
-  },
-  {
-    "runAt": "2027-01-01T08:18:12+00:00",
-    "keyword": "alex ferguson",
-    "geo": "NG",
-    "decision": "rejected",
-    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
-  },
-  {
-    "runAt": "2027-01-01T08:18:12+00:00",
-    "keyword": "vehicle",
-    "geo": "KE",
-    "decision": "rejected",
-    "reason": "blacklist C3-tragedy: matched 'killed'"
-  },
-  {
-    "runAt": "2027-01-01T08:18:12+00:00",
-    "keyword": "elon musk",
-    "geo": "KE",
-    "decision": "rejected",
-    "reason": "dedup: same keyword published within 7 days"
-  },
-  {
-    "runAt": "2027-01-01T08:18:12+00:00",
-    "keyword": "south africa",
-    "geo": "KE",
-    "decision": "rejected",
-    "reason": "low-volume: 200 < 500"
-  },
-  {
-    "runAt": "2027-01-01T08:18:12+00:00",
-    "keyword": "alex ferguson",
-    "geo": "KE",
-    "decision": "rejected",
-    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
-  },
-  {
-    "runAt": "2027-01-01T08:18:12+00:00",
-    "keyword": "pelicans vs lakers",
-    "geo": "KE",
-    "decision": "rejected",
-    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
-  },
-  {
-    "runAt": "2027-01-01T08:18:12+00:00",
-    "keyword": "timberwolves vs nuggets",
-    "geo": "KE",
-    "decision": "rejected",
-    "reason": "low-volume: 200 < 500"
-  },
-  {
-    "runAt": "2027-01-01T08:18:12+00:00",
-    "keyword": "ai",
-    "geo": "KE",
-    "decision": "rejected",
-    "reason": "low-volume: 100 < 500"
-  },
-  {
-    "runAt": "2027-01-01T08:18:12+00:00",
-    "keyword": "chatgpt",
-    "geo": "KE",
-    "decision": "rejected",
-    "reason": "dedup: same keyword published within 7 days"
-  },
-  {
-    "runAt": "2027-01-01T08:18:12+00:00",
-    "keyword": "2027 countdown",
-    "geo": "KE",
-    "decision": "rejected",
-    "reason": "low-volume: 100 < 500"
-  },
-  {
-    "runAt": "2027-01-01T08:18:12+00:00",
-    "keyword": "mcdonald's",
-    "geo": "PT",
-    "decision": "rejected",
-    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
-  },
-  {
-    "runAt": "2027-01-01T08:18:12+00:00",
-    "keyword": "trump",
-    "geo": "PT",
-    "decision": "rejected",
-    "reason": "low-volume: 100 < 500"
-  },
-  {
-    "runAt": "2027-01-01T08:18:12+00:00",
-    "keyword": "alicia keys",
-    "geo": "PT",
-    "decision": "rejected",
-    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
-  },
-  {
-    "runAt": "2027-01-01T08:18:12+00:00",
-    "keyword": "alex ferguson",
-    "geo": "PT",
-    "decision": "rejected",
-    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
-  },
-  {
-    "runAt": "2027-01-01T08:18:12+00:00",
-    "keyword": "virus",
-    "geo": "CH",
-    "decision": "rejected",
-    "reason": "low-volume: 200 < 500"
-  },
-  {
-    "runAt": "2027-01-01T08:18:12+00:00",
-    "keyword": "der bergdoktor",
-    "geo": "CH",
-    "decision": "rejected",
-    "reason": "low-volume: 200 < 500"
-  },
-  {
-    "runAt": "2027-01-01T08:18:12+00:00",
-    "keyword": "christina hänni",
-    "geo": "CH",
-    "decision": "rejected",
-    "reason": "C5-sources: no named news source in feed"
-  },
-  {
-    "runAt": "2027-01-01T08:18:12+00:00",
-    "keyword": "st. gallen",
-    "geo": "CH",
-    "decision": "rejected",
-    "reason": "low-volume: 100 < 500"
-  },
-  {
-    "runAt": "2027-01-01T08:18:12+00:00",
-    "keyword": "погода",
-    "geo": "CH",
-    "decision": "rejected",
-    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
-  },
-  {
-    "runAt": "2027-01-01T08:18:12+00:00",
-    "keyword": "tatort schützenfest",
-    "geo": "AT",
-    "decision": "rejected",
-    "reason": "low-volume: 100 < 500"
-  },
-  {
-    "runAt": "2027-01-01T08:18:12+00:00",
-    "keyword": "unterhaltsvorschuss",
-    "geo": "AT",
-    "decision": "rejected",
-    "reason": "low-volume: 200 < 500"
-  },
-  {
-    "runAt": "2027-01-01T08:18:12+00:00",
-    "keyword": "silvester liveticker",
-    "geo": "AT",
-    "decision": "rejected",
-    "reason": "low-volume: 100 < 500"
-  },
-  {
-    "runAt": "2027-01-01T08:18:12+00:00",
-    "keyword": "schauspieler",
-    "geo": "AT",
-    "decision": "rejected",
-    "reason": "low-volume: 100 < 500"
-  },
-  {
-    "runAt": "2027-01-01T08:18:12+00:00",
-    "keyword": "horoskop",
-    "geo": "AT",
-    "decision": "rejected",
-    "reason": "low-volume: 200 < 500"
-  },
-  {
-    "runAt": "2027-01-01T08:18:12+00:00",
-    "keyword": "kleinreifling",
-    "geo": "AT",
-    "decision": "rejected",
-    "reason": "low-volume: 100 < 500"
-  },
-  {
-    "runAt": "2027-01-01T08:18:12+00:00",
-    "keyword": "tankstelle",
-    "geo": "AT",
-    "decision": "rejected",
-    "reason": "low-volume: 200 < 500"
-  },
-  {
-    "runAt": "2027-01-01T08:18:12+00:00",
-    "keyword": "salaire",
-    "geo": "BE",
-    "decision": "rejected",
-    "reason": "low-volume: 200 < 500"
-  },
-  {
-    "runAt": "2027-01-01T08:18:12+00:00",
-    "keyword": "ukraine",
-    "geo": "BE",
-    "decision": "rejected",
-    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
-  },
-  {
-    "runAt": "2027-01-01T08:18:12+00:00",
-    "keyword": "helchteren",
-    "geo": "BE",
-    "decision": "rejected",
-    "reason": "low-volume: 100 < 500"
-  },
-  {
-    "runAt": "2027-01-01T08:18:12+00:00",
-    "keyword": "donald trump",
-    "geo": "BE",
-    "decision": "rejected",
-    "reason": "low-volume: 200 < 500"
-  },
-  {
-    "runAt": "2027-01-01T08:18:12+00:00",
-    "keyword": "rsc anderlecht",
-    "geo": "BE",
-    "decision": "rejected",
-    "reason": "C5-sources: no named news source in feed"
-  },
-  {
-    "runAt": "2027-01-01T08:18:12+00:00",
-    "keyword": "china",
-    "geo": "BE",
-    "decision": "rejected",
-    "reason": "low-volume: 100 < 500"
-  },
-  {
-    "runAt": "2027-01-01T08:18:12+00:00",
-    "keyword": "lotto",
-    "geo": "BE",
-    "decision": "rejected",
-    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
-  },
-  {
-    "runAt": "2027-01-01T08:18:12+00:00",
-    "keyword": "rusland",
-    "geo": "DK",
-    "decision": "rejected",
-    "reason": "low-volume: 200 < 500"
-  },
-  {
-    "runAt": "2027-01-01T08:18:12+00:00",
-    "keyword": "jp",
-    "geo": "DK",
-    "decision": "rejected",
-    "reason": "low-volume: 100 < 500"
-  },
-  {
-    "runAt": "2027-01-01T08:18:12+00:00",
-    "keyword": "tv midtvest",
-    "geo": "DK",
-    "decision": "rejected",
-    "reason": "low-volume: 200 < 500"
-  },
-  {
-    "runAt": "2027-01-01T08:18:12+00:00",
-    "keyword": "canada",
-    "geo": "DK",
-    "decision": "rejected",
-    "reason": "low-volume: 200 < 500"
-  },
-  {
     "runAt": "2027-01-01T08:18:12+00:00",
     "keyword": "bt nyheder",
     "geo": "DK",
@@ -7009,5 +4205,2809 @@
     "decision": "published",
     "reason": "score 1.0 (rules)",
     "slug": "2027-01-01-neom-sports-club-al-ahli-saudi"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "kelly monaco",
+    "geo": "US",
+    "decision": "rejected",
+    "reason": "low-volume: 200 < 500"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "longwood basketball",
+    "geo": "US",
+    "decision": "rejected",
+    "reason": "low-volume: 200 < 500"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "days of our lives spoilers",
+    "geo": "US",
+    "decision": "rejected",
+    "reason": "low-volume: 200 < 500"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "blue light card app offline",
+    "geo": "GB",
+    "decision": "rejected",
+    "reason": "low-volume: 200 < 500"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "euromillions lottery results",
+    "geo": "GB",
+    "decision": "rejected",
+    "reason": "blacklist C2-gambling-adult: matched 'jackpot'"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "worlds strongest man",
+    "geo": "GB",
+    "decision": "rejected",
+    "reason": "low-volume: 200 < 500"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "aaron taylor johnson",
+    "geo": "GB",
+    "decision": "rejected",
+    "reason": "low-volume: 200 < 500"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "ethan ampadu",
+    "geo": "GB",
+    "decision": "rejected",
+    "reason": "low-volume: 200 < 500"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "penelope cruz",
+    "geo": "GB",
+    "decision": "rejected",
+    "reason": "low-volume: 200 < 500"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "heath ledger",
+    "geo": "GB",
+    "decision": "rejected",
+    "reason": "low-volume: 200 < 500"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "rob cross net worth",
+    "geo": "GB",
+    "decision": "rejected",
+    "reason": "blacklist C4-gossip: matched 'divorce'"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "motoneige",
+    "geo": "CA",
+    "decision": "rejected",
+    "reason": "low-volume: 100 < 500"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "bewdley",
+    "geo": "CA",
+    "decision": "rejected",
+    "reason": "low-volume: 100 < 500"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "the pitt season 3",
+    "geo": "CA",
+    "decision": "rejected",
+    "reason": "low-volume: 100 < 500"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "wild vs penguins",
+    "geo": "CA",
+    "decision": "rejected",
+    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "kristaps porzingis",
+    "geo": "CA",
+    "decision": "rejected",
+    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "carson wentz",
+    "geo": "CA",
+    "decision": "rejected",
+    "reason": "low-volume: 100 < 500"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "lawyer",
+    "geo": "CA",
+    "decision": "rejected",
+    "reason": "low-volume: 100 < 500"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "brett lee",
+    "geo": "AU",
+    "decision": "rejected",
+    "reason": "low-volume: 100 < 500"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "markets on today",
+    "geo": "AU",
+    "decision": "rejected",
+    "reason": "low-volume: 100 < 500"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "millie bobby brown",
+    "geo": "AU",
+    "decision": "rejected",
+    "reason": "low-volume: 100 < 500"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "connections hint today",
+    "geo": "AU",
+    "decision": "rejected",
+    "reason": "low-volume: 200 < 500"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "georgia vs byu",
+    "geo": "AU",
+    "decision": "rejected",
+    "reason": "low-volume: 200 < 500"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "sydney test",
+    "geo": "AU",
+    "decision": "rejected",
+    "reason": "low-volume: 100 < 500"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "championship table",
+    "geo": "AU",
+    "decision": "rejected",
+    "reason": "low-volume: 100 < 500"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "alex de minaur",
+    "geo": "AU",
+    "decision": "rejected",
+    "reason": "low-volume: 200 < 500"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "wizards vs spurs",
+    "geo": "AU",
+    "decision": "rejected",
+    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "wizards vs spurs",
+    "geo": "IN",
+    "decision": "rejected",
+    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "scout op kashvi breakup",
+    "geo": "IN",
+    "decision": "rejected",
+    "reason": "blacklist C4-gossip: matched 'breakup'"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "akshay kumar",
+    "geo": "IN",
+    "decision": "rejected",
+    "reason": "low-volume: 100 < 500"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "robinio vaz hull city",
+    "geo": "IN",
+    "decision": "rejected",
+    "reason": "low-volume: 200 < 500"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "taylor swift",
+    "geo": "IN",
+    "decision": "rejected",
+    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "ryan gosling",
+    "geo": "IN",
+    "decision": "rejected",
+    "reason": "low-volume: 100 < 500"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "best",
+    "geo": "IN",
+    "decision": "rejected",
+    "reason": "low-volume: 100 < 500"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "louie pérez",
+    "geo": "DE",
+    "decision": "rejected",
+    "reason": "blacklist C3-tragedy: matched 'dies'"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "beekeeper 2",
+    "geo": "DE",
+    "decision": "rejected",
+    "reason": "low-volume: 100 < 500"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "charlie sheen",
+    "geo": "DE",
+    "decision": "rejected",
+    "reason": "low-volume: 100 < 500"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "nicole kidman",
+    "geo": "DE",
+    "decision": "rejected",
+    "reason": "low-volume: 200 < 500"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "pdc",
+    "geo": "DE",
+    "decision": "rejected",
+    "reason": "low-volume: 200 < 500"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "emine erdoğan",
+    "geo": "DE",
+    "decision": "rejected",
+    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "wizards – spurs",
+    "geo": "DE",
+    "decision": "rejected",
+    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "paolo guerrero",
+    "geo": "BR",
+    "decision": "rejected",
+    "reason": "low-volume: 200 < 500"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "iss",
+    "geo": "BR",
+    "decision": "rejected",
+    "reason": "low-volume: 200 < 500"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "vanessa kirby",
+    "geo": "BR",
+    "decision": "rejected",
+    "reason": "low-volume: 200 < 500"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "luiz gustavo",
+    "geo": "BR",
+    "decision": "rejected",
+    "reason": "low-volume: 100 < 500"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "sisu",
+    "geo": "BR",
+    "decision": "rejected",
+    "reason": "low-volume: 100 < 500"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "camila morgado",
+    "geo": "BR",
+    "decision": "rejected",
+    "reason": "low-volume: 200 < 500"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "ユニクロチラシ初売り",
+    "geo": "JP",
+    "decision": "rejected",
+    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "栗山英樹",
+    "geo": "JP",
+    "decision": "rejected",
+    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "大越健介",
+    "geo": "JP",
+    "decision": "rejected",
+    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "箱根駅伝 中継",
+    "geo": "JP",
+    "decision": "rejected",
+    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "有働由美子",
+    "geo": "JP",
+    "decision": "rejected",
+    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "本田 真凜",
+    "geo": "JP",
+    "decision": "rejected",
+    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "箱根駅伝 スタート地点",
+    "geo": "JP",
+    "decision": "rejected",
+    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "箱根駅伝 放送",
+    "geo": "JP",
+    "decision": "rejected",
+    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "佳子内親王",
+    "geo": "JP",
+    "decision": "rejected",
+    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "ja’kobi gillespie",
+    "geo": "FR",
+    "decision": "rejected",
+    "reason": "low-volume: 200 < 500"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "statistiques de match du joueur wizards – spurs",
+    "geo": "FR",
+    "decision": "rejected",
+    "reason": "low-volume: 200 < 500"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "bilal coulibaly",
+    "geo": "FR",
+    "decision": "rejected",
+    "reason": "low-volume: 200 < 500"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "zara phillips",
+    "geo": "FR",
+    "decision": "rejected",
+    "reason": "low-volume: 200 < 500"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "khalil ayari",
+    "geo": "FR",
+    "decision": "rejected",
+    "reason": "low-volume: 200 < 500"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "phil taylor",
+    "geo": "FR",
+    "decision": "rejected",
+    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "iran",
+    "geo": "IT",
+    "decision": "rejected",
+    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "harry & meghan",
+    "geo": "IT",
+    "decision": "rejected",
+    "reason": "low-volume: 200 < 500"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "wizards - spurs",
+    "geo": "IT",
+    "decision": "rejected",
+    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "borghi",
+    "geo": "IT",
+    "decision": "rejected",
+    "reason": "low-volume: 200 < 500"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "luke littler",
+    "geo": "ES",
+    "decision": "rejected",
+    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "wizards - spurs",
+    "geo": "ES",
+    "decision": "rejected",
+    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "gran wyoming",
+    "geo": "ES",
+    "decision": "rejected",
+    "reason": "low-volume: 200 < 500"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "vaya tropa",
+    "geo": "ES",
+    "decision": "rejected",
+    "reason": "low-volume: 200 < 500"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "kashmir lawine",
+    "geo": "NL",
+    "decision": "rejected",
+    "reason": "low-volume: 100 < 500"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "dak",
+    "geo": "NL",
+    "decision": "rejected",
+    "reason": "low-volume: 100 < 500"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "ruud van nistelrooij",
+    "geo": "NL",
+    "decision": "rejected",
+    "reason": "low-volume: 200 < 500"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "phil taylor",
+    "geo": "NL",
+    "decision": "rejected",
+    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "teresa halbach",
+    "geo": "NL",
+    "decision": "rejected",
+    "reason": "low-volume: 200 < 500"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "boomers op tv",
+    "geo": "NL",
+    "decision": "rejected",
+    "reason": "low-volume: 200 < 500"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "maggie smith",
+    "geo": "NL",
+    "decision": "rejected",
+    "reason": "low-volume: 200 < 500"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "luke littler",
+    "geo": "SE",
+    "decision": "rejected",
+    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "tom hanks",
+    "geo": "SE",
+    "decision": "rejected",
+    "reason": "low-volume: 100 < 500"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "meg ryan",
+    "geo": "SE",
+    "decision": "rejected",
+    "reason": "low-volume: 200 < 500"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "nerikes allehanda",
+    "geo": "SE",
+    "decision": "rejected",
+    "reason": "low-volume: 200 < 500"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "isak bjerkebo",
+    "geo": "SE",
+    "decision": "rejected",
+    "reason": "low-volume: 100 < 500"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "patrizia reggiani",
+    "geo": "SE",
+    "decision": "rejected",
+    "reason": "C5-sources: no named news source in feed"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "jessica biel",
+    "geo": "PL",
+    "decision": "rejected",
+    "reason": "low-volume: 100 < 500"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "wizards – spurs",
+    "geo": "PL",
+    "decision": "rejected",
+    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "anna mucha",
+    "geo": "PL",
+    "decision": "rejected",
+    "reason": "low-volume: 200 < 500"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "tom holland",
+    "geo": "PL",
+    "decision": "rejected",
+    "reason": "low-volume: 200 < 500"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "arthur sales",
+    "geo": "PL",
+    "decision": "rejected",
+    "reason": "blacklist C3-tragedy: matched 'dies'"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "luke littler",
+    "geo": "PL",
+    "decision": "rejected",
+    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "weather tomorrow",
+    "geo": "PL",
+    "decision": "rejected",
+    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "spurs vs",
+    "geo": "MX",
+    "decision": "rejected",
+    "reason": "low-volume: 200 < 500"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "jason statham",
+    "geo": "MX",
+    "decision": "rejected",
+    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "marvel avengers doomsday",
+    "geo": "MX",
+    "decision": "rejected",
+    "reason": "low-volume: 200 < 500"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "wizards - spurs",
+    "geo": "MX",
+    "decision": "rejected",
+    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "audiencia provincial",
+    "geo": "MX",
+    "decision": "rejected",
+    "reason": "low-volume: 200 < 500"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "leeds vs. fulham",
+    "geo": "MX",
+    "decision": "rejected",
+    "reason": "low-volume: 100 < 500"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "estados unidos",
+    "geo": "AR",
+    "decision": "rejected",
+    "reason": "low-volume: 100 < 500"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "trabajo",
+    "geo": "AR",
+    "decision": "rejected",
+    "reason": "low-volume: 200 < 500"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "copa libertadores 2027",
+    "geo": "AR",
+    "decision": "rejected",
+    "reason": "low-volume: 100 < 500"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "antónio damásio",
+    "geo": "AR",
+    "decision": "rejected",
+    "reason": "C5-sources: no named news source in feed"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "wizards - spurs",
+    "geo": "AR",
+    "decision": "rejected",
+    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "wizards vs spurs",
+    "geo": "ID",
+    "decision": "rejected",
+    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "subuh jakarta",
+    "geo": "ID",
+    "decision": "rejected",
+    "reason": "low-volume: 200 < 500"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "sir alex ferguson",
+    "geo": "ID",
+    "decision": "rejected",
+    "reason": "low-volume: 200 < 500"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "noah okafor",
+    "geo": "ID",
+    "decision": "rejected",
+    "reason": "low-volume: 200 < 500"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "stefan bradl",
+    "geo": "ID",
+    "decision": "rejected",
+    "reason": "low-volume: 200 < 500"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "lamine camara",
+    "geo": "ID",
+    "decision": "rejected",
+    "reason": "low-volume: 200 < 500"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "david beckham",
+    "geo": "ID",
+    "decision": "rejected",
+    "reason": "low-volume: 100 < 500"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "al-nassr vs al hilal sfc standings",
+    "geo": "SG",
+    "decision": "rejected",
+    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "leeds vs everton",
+    "geo": "SG",
+    "decision": "rejected",
+    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "traditional medicine",
+    "geo": "SG",
+    "decision": "rejected",
+    "reason": "blacklist C3-tragedy: matched 'death of'"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "neom vs al-ahli",
+    "geo": "SG",
+    "decision": "rejected",
+    "reason": "low-volume: 200 < 500"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "singapore pool",
+    "geo": "SG",
+    "decision": "rejected",
+    "reason": "low-volume: 100 < 500"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "pyramid scheme",
+    "geo": "SG",
+    "decision": "rejected",
+    "reason": "blacklist C4-gossip: matched 'arrested'"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "banksy",
+    "geo": "SG",
+    "decision": "rejected",
+    "reason": "low-volume: 100 < 500"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "christian horner",
+    "geo": "SG",
+    "decision": "rejected",
+    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "wizards vs spurs",
+    "geo": "ZA",
+    "decision": "rejected",
+    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "luke littler",
+    "geo": "ZA",
+    "decision": "rejected",
+    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "mother",
+    "geo": "ZA",
+    "decision": "rejected",
+    "reason": "low-volume: 100 < 500"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "lamine camara",
+    "geo": "ZA",
+    "decision": "rejected",
+    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "wayne mardle",
+    "geo": "IE",
+    "decision": "rejected",
+    "reason": "low-volume: 200 < 500"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "phil taylor",
+    "geo": "IE",
+    "decision": "rejected",
+    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "luke littler",
+    "geo": "IE",
+    "decision": "rejected",
+    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "jeff bezos",
+    "geo": "IE",
+    "decision": "rejected",
+    "reason": "low-volume: 200 < 500"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "theft",
+    "geo": "NZ",
+    "decision": "rejected",
+    "reason": "low-volume: 200 < 500"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "wizards vs spurs",
+    "geo": "NZ",
+    "decision": "rejected",
+    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "luke littler",
+    "geo": "NZ",
+    "decision": "rejected",
+    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "rugby union",
+    "geo": "NZ",
+    "decision": "rejected",
+    "reason": "low-volume: 200 < 500"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "nathan cleary",
+    "geo": "NZ",
+    "decision": "rejected",
+    "reason": "low-volume: 200 < 500"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "weather warning",
+    "geo": "NZ",
+    "decision": "rejected",
+    "reason": "low-volume: 200 < 500"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "christian horner",
+    "geo": "NZ",
+    "decision": "rejected",
+    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "leeds vs everton",
+    "geo": "NZ",
+    "decision": "rejected",
+    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "al-nassr vs al-hilal",
+    "geo": "NZ",
+    "decision": "rejected",
+    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "ja'kobi gillespie",
+    "geo": "PH",
+    "decision": "rejected",
+    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "lotto jan 1 2027",
+    "geo": "PH",
+    "decision": "rejected",
+    "reason": "blacklist C2-gambling-adult: matched 'jackpot'"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "marvel avengers doomsday movie",
+    "geo": "PH",
+    "decision": "rejected",
+    "reason": "low-volume: 200 < 500"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "747",
+    "geo": "PH",
+    "decision": "rejected",
+    "reason": "low-volume: 100 < 500"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "quadrantids meteor shower peak",
+    "geo": "PH",
+    "decision": "rejected",
+    "reason": "low-volume: 100 < 500"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "how is new year's day celebrated",
+    "geo": "PH",
+    "decision": "rejected",
+    "reason": "low-volume: 200 < 500"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "lotto result january 1 2027",
+    "geo": "PH",
+    "decision": "rejected",
+    "reason": "blacklist C2-gambling-adult: matched 'jackpot'"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "judicial reform",
+    "geo": "PH",
+    "decision": "rejected",
+    "reason": "low-volume: 100 < 500"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "b. j. habibie",
+    "geo": "MY",
+    "decision": "rejected",
+    "reason": "blacklist C3-tragedy: matched 'dies'"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "klasemen al-nassr vs al-hilal",
+    "geo": "MY",
+    "decision": "rejected",
+    "reason": "C5-sources: no named news source in feed"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "利兹联 - 埃弗顿",
+    "geo": "MY",
+    "decision": "rejected",
+    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "bristol city vs west ham standings",
+    "geo": "MY",
+    "decision": "rejected",
+    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "liga profesional arab saudi",
+    "geo": "MY",
+    "decision": "rejected",
+    "reason": "low-volume: 100 < 500"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "burnley vs sheffield united",
+    "geo": "MY",
+    "decision": "rejected",
+    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "challenger pesta pulau pinang",
+    "geo": "MY",
+    "decision": "rejected",
+    "reason": "low-volume: 100 < 500"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "middlesbrough vs preston",
+    "geo": "MY",
+    "decision": "rejected",
+    "reason": "low-volume: 100 < 500"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "wizards vs spurs",
+    "geo": "NG",
+    "decision": "rejected",
+    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "chido obi",
+    "geo": "NG",
+    "decision": "rejected",
+    "reason": "blacklist C1-YMYL-finance: matched 'loan'"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "fpl",
+    "geo": "NG",
+    "decision": "rejected",
+    "reason": "low-volume: 100 < 500"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "football transfer news man utd",
+    "geo": "NG",
+    "decision": "rejected",
+    "reason": "low-volume: 100 < 500"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "la masia",
+    "geo": "NG",
+    "decision": "rejected",
+    "reason": "low-volume: 200 < 500"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "pochettino on maguire and shaw",
+    "geo": "NG",
+    "decision": "rejected",
+    "reason": "low-volume: 200 < 500"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "samsung galaxy s27 ultra price",
+    "geo": "NG",
+    "decision": "rejected",
+    "reason": "low-volume: 200 < 500"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "immigration",
+    "geo": "NG",
+    "decision": "rejected",
+    "reason": "low-volume: 200 < 500"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "enzo maresca",
+    "geo": "NG",
+    "decision": "rejected",
+    "reason": "low-volume: 200 < 500"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "misuzulu zulu",
+    "geo": "KE",
+    "decision": "rejected",
+    "reason": "blacklist C3-tragedy: matched 'death of'"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "transfer window",
+    "geo": "KE",
+    "decision": "rejected",
+    "reason": "low-volume: 200 < 500"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "mikel arteta",
+    "geo": "KE",
+    "decision": "rejected",
+    "reason": "low-volume: 200 < 500"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "lamine camara",
+    "geo": "KE",
+    "decision": "rejected",
+    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "burnley vs sheffield united",
+    "geo": "KE",
+    "decision": "rejected",
+    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "gucci",
+    "geo": "KE",
+    "decision": "rejected",
+    "reason": "low-volume: 200 < 500"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "frança",
+    "geo": "PT",
+    "decision": "rejected",
+    "reason": "low-volume: 100 < 500"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "wizards - spurs",
+    "geo": "PT",
+    "decision": "rejected",
+    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "claudio ramos",
+    "geo": "PT",
+    "decision": "rejected",
+    "reason": "low-volume: 200 < 500"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "madalena aragão",
+    "geo": "PT",
+    "decision": "rejected",
+    "reason": "low-volume: 200 < 500"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "météo demain",
+    "geo": "PT",
+    "decision": "rejected",
+    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "flightradar24",
+    "geo": "CH",
+    "decision": "rejected",
+    "reason": "low-volume: 100 < 500"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "luke littler",
+    "geo": "CH",
+    "decision": "rejected",
+    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "ducks – devils",
+    "geo": "CH",
+    "decision": "rejected",
+    "reason": "low-volume: 200 < 500"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "auf und davon",
+    "geo": "CH",
+    "decision": "rejected",
+    "reason": "low-volume: 100 < 500"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "gin",
+    "geo": "CH",
+    "decision": "rejected",
+    "reason": "low-volume: 200 < 500"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "luzerner kantonsspital",
+    "geo": "CH",
+    "decision": "rejected",
+    "reason": "low-volume: 100 < 500"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "погода завтра",
+    "geo": "CH",
+    "decision": "rejected",
+    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "the twin netflix",
+    "geo": "CH",
+    "decision": "rejected",
+    "reason": "low-volume: 100 < 500"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "phil taylor",
+    "geo": "AT",
+    "decision": "rejected",
+    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "luke littler",
+    "geo": "AT",
+    "decision": "rejected",
+    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "joel mattli",
+    "geo": "AT",
+    "decision": "rejected",
+    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "погода завтра",
+    "geo": "AT",
+    "decision": "rejected",
+    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "barbara wussow",
+    "geo": "AT",
+    "decision": "rejected",
+    "reason": "low-volume: 200 < 500"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "meteo di domani",
+    "geo": "AT",
+    "decision": "rejected",
+    "reason": "low-volume: 100 < 500"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "holnapi időjárás",
+    "geo": "AT",
+    "decision": "rejected",
+    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "wizards – spurs",
+    "geo": "BE",
+    "decision": "rejected",
+    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "mark rutte",
+    "geo": "BE",
+    "decision": "rejected",
+    "reason": "low-volume: 200 < 500"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "kamal kharmach",
+    "geo": "BE",
+    "decision": "rejected",
+    "reason": "low-volume: 100 < 500"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "storm eric",
+    "geo": "BE",
+    "decision": "rejected",
+    "reason": "low-volume: 100 < 500"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "équipe de belgique de football",
+    "geo": "BE",
+    "decision": "rejected",
+    "reason": "low-volume: 200 < 500"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "jennifer connelly",
+    "geo": "DK",
+    "decision": "rejected",
+    "reason": "low-volume: 100 < 500"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "chido obi",
+    "geo": "DK",
+    "decision": "rejected",
+    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "luke littler",
+    "geo": "DK",
+    "decision": "rejected",
+    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "leeds - everton",
+    "geo": "DK",
+    "decision": "rejected",
+    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "prinsesse marie",
+    "geo": "DK",
+    "decision": "rejected",
+    "reason": "low-volume: 200 < 500"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "geir amundsen",
+    "geo": "NO",
+    "decision": "rejected",
+    "reason": "low-volume: 200 < 500"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "golf",
+    "geo": "NO",
+    "decision": "rejected",
+    "reason": "low-volume: 200 < 500"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "mma fighter",
+    "geo": "NO",
+    "decision": "rejected",
+    "reason": "blacklist C3-tragedy: matched 'died'"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "david attenborough",
+    "geo": "NO",
+    "decision": "rejected",
+    "reason": "low-volume: 100 < 500"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "molde",
+    "geo": "NO",
+    "decision": "rejected",
+    "reason": "low-volume: 100 < 500"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "niagara",
+    "geo": "FI",
+    "decision": "rejected",
+    "reason": "low-volume: 100 < 500"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "leeds – everton",
+    "geo": "FI",
+    "decision": "rejected",
+    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "pekka peltomäki",
+    "geo": "FI",
+    "decision": "rejected",
+    "reason": "low-volume: 200 < 500"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "taylor swift",
+    "geo": "FI",
+    "decision": "rejected",
+    "reason": "low-volume: 200 < 500"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "weather tomorrow",
+    "geo": "FI",
+    "decision": "rejected",
+    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "pekka pouta",
+    "geo": "FI",
+    "decision": "rejected",
+    "reason": "low-volume: 200 < 500"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "kainuun sanomat",
+    "geo": "FI",
+    "decision": "rejected",
+    "reason": "low-volume: 200 < 500"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "cameron diaz",
+    "geo": "CZ",
+    "decision": "rejected",
+    "reason": "low-volume: 200 < 500"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "stastny novy rok 2",
+    "geo": "CZ",
+    "decision": "rejected",
+    "reason": "C5-sources: no named news source in feed"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "windy",
+    "geo": "CZ",
+    "decision": "rejected",
+    "reason": "low-volume: 200 < 500"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "luke littler",
+    "geo": "CZ",
+    "decision": "rejected",
+    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "meryl streep",
+    "geo": "CZ",
+    "decision": "rejected",
+    "reason": "low-volume: 100 < 500"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "wetter morgen",
+    "geo": "CZ",
+    "decision": "rejected",
+    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "anne hathaway",
+    "geo": "CZ",
+    "decision": "rejected",
+    "reason": "low-volume: 200 < 500"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "leeds - everton",
+    "geo": "RO",
+    "decision": "rejected",
+    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "jason statham",
+    "geo": "RO",
+    "decision": "rejected",
+    "reason": "low-volume: 200 < 500"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "európa",
+    "geo": "RO",
+    "decision": "rejected",
+    "reason": "low-volume: 200 < 500"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "spider man brand new day",
+    "geo": "RO",
+    "decision": "rejected",
+    "reason": "low-volume: 100 < 500"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "sorina grozav",
+    "geo": "RO",
+    "decision": "rejected",
+    "reason": "low-volume: 200 < 500"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "formula 1",
+    "geo": "RO",
+    "decision": "rejected",
+    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "melania trump",
+    "geo": "RO",
+    "decision": "rejected",
+    "reason": "low-volume: 100 < 500"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "wizards - spurs",
+    "geo": "TR",
+    "decision": "rejected",
+    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "eşref tek izle 1. bölüm izle",
+    "geo": "TR",
+    "decision": "rejected",
+    "reason": "low-volume: 200 < 500"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "ليدز ضد إيفرتون",
+    "geo": "TR",
+    "decision": "rejected",
+    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "2027 kidem tazminat tavan",
+    "geo": "TR",
+    "decision": "rejected",
+    "reason": "C5-sources: no named news source in feed"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "tom holland",
+    "geo": "CL",
+    "decision": "rejected",
+    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "wizards - spurs",
+    "geo": "CL",
+    "decision": "rejected",
+    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "edad de jubilación",
+    "geo": "CL",
+    "decision": "rejected",
+    "reason": "low-volume: 200 < 500"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "cuba estados unidos",
+    "geo": "CL",
+    "decision": "rejected",
+    "reason": "low-volume: 100 < 500"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "nasa",
+    "geo": "CL",
+    "decision": "rejected",
+    "reason": "low-volume: 100 < 500"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "ben brereton díaz",
+    "geo": "CL",
+    "decision": "rejected",
+    "reason": "low-volume: 200 < 500"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "leeds - everton",
+    "geo": "CL",
+    "decision": "rejected",
+    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "cine",
+    "geo": "CL",
+    "decision": "rejected",
+    "reason": "low-volume: 100 < 500"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "wizards - spurs",
+    "geo": "CO",
+    "decision": "rejected",
+    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "liverpool football club",
+    "geo": "CO",
+    "decision": "rejected",
+    "reason": "low-volume: 200 < 500"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "calendario 2027 con festivos",
+    "geo": "CO",
+    "decision": "rejected",
+    "reason": "low-volume: 100 < 500"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "steve stacey",
+    "geo": "CO",
+    "decision": "rejected",
+    "reason": "blacklist C3-tragedy: matched 'dies'"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "john leguizamo",
+    "geo": "CO",
+    "decision": "rejected",
+    "reason": "low-volume: 200 < 500"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "cristiano ronaldo",
+    "geo": "CO",
+    "decision": "rejected",
+    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "burnley - sheffield united",
+    "geo": "CO",
+    "decision": "rejected",
+    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "china",
+    "geo": "CO",
+    "decision": "rejected",
+    "reason": "low-volume: 100 < 500"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "wizards - spurs",
+    "geo": "PE",
+    "decision": "rejected",
+    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "contaminación",
+    "geo": "PE",
+    "decision": "rejected",
+    "reason": "low-volume: 200 < 500"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "leeds vs. fulham",
+    "geo": "PE",
+    "decision": "rejected",
+    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "leeds - everton",
+    "geo": "PE",
+    "decision": "rejected",
+    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "claude anthropic",
+    "geo": "PE",
+    "decision": "rejected",
+    "reason": "dedup: same keyword published within 7 days"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "everton vs. manchester city",
+    "geo": "PE",
+    "decision": "rejected",
+    "reason": "low-volume: 200 < 500"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "bảo hiểm y tế",
+    "geo": "VN",
+    "decision": "rejected",
+    "reason": "low-volume: 200 < 500"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "burnley",
+    "geo": "VN",
+    "decision": "rejected",
+    "reason": "low-volume: 100 < 500"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "hull city – leeds",
+    "geo": "VN",
+    "decision": "rejected",
+    "reason": "low-volume: 100 < 500"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "leed vs",
+    "geo": "VN",
+    "decision": "rejected",
+    "reason": "low-volume: 200 < 500"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "passion",
+    "geo": "VN",
+    "decision": "rejected",
+    "reason": "blacklist C3-tragedy: matched 'death of'"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "elton john",
+    "geo": "HU",
+    "decision": "rejected",
+    "reason": "low-volume: 100 < 500"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "phil taylor",
+    "geo": "HU",
+    "decision": "rejected",
+    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "luke littler",
+    "geo": "HU",
+    "decision": "rejected",
+    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "pedro pascal",
+    "geo": "HU",
+    "decision": "rejected",
+    "reason": "low-volume: 100 < 500"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "joker",
+    "geo": "HU",
+    "decision": "rejected",
+    "reason": "low-volume: 200 < 500"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "puskás akadémia fc",
+    "geo": "HU",
+    "decision": "rejected",
+    "reason": "low-volume: 200 < 500"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "hull city afc",
+    "geo": "HU",
+    "decision": "rejected",
+    "reason": "low-volume: 200 < 500"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "weather tomorrow",
+    "geo": "HU",
+    "decision": "rejected",
+    "reason": "dedup: duplicate across geos, kept highest-traffic copy"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "wizards vs spurs",
+    "geo": "PH",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 3 > max 2"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "vishnu vishal",
+    "geo": "IN",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 4 > max 2"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "thứ hạng của al-nassr gặp al hilal",
+    "geo": "VN",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 5 > max 2"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "al-nassr vs al hilal sfc standings",
+    "geo": "KE",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 6 > max 2"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "cristiano ronaldo",
+    "geo": "PE",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 7 > max 2"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "dare nijaat drama episode 43",
+    "geo": "IN",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 8 > max 2"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "byu vs georgia",
+    "geo": "MX",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 9 > max 2"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "leeds vs everton",
+    "geo": "MY",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 10 > max 2"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "bristol city vs west ham standings",
+    "geo": "KE",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 11 > max 2"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "leeds đấu với everton",
+    "geo": "VN",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 12 > max 2"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "alessandro borghi",
+    "geo": "IT",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 13 > max 2"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "harrison ford",
+    "geo": "ES",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 14 > max 2"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "burnley vs sheffield united",
+    "geo": "ZA",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 15 > max 2"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "neom sc vs al-ahli saudi fc standings",
+    "geo": "MY",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 16 > max 2"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "leeds united – everton",
+    "geo": "BE",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 17 > max 2"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "mma",
+    "geo": "NO",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 18 > max 2"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "poziții al-nassr vs al-hilal",
+    "geo": "RO",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 19 > max 2"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "everton",
+    "geo": "VN",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 20 > max 2"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "iran",
+    "geo": "GB",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 21 > max 2"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "littler cross",
+    "geo": "DE",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 22 > max 2"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "leeds",
+    "geo": "SE",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 23 > max 2"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "kcse results 2026",
+    "geo": "KE",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 24 > max 2"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "burnley - sheffield united",
+    "geo": "CL",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 25 > max 2"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "how many episodes in p valley season 3",
+    "geo": "US",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 26 > max 2"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "alex gallant",
+    "geo": "CA",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 27 > max 2"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "4th test aus vs nz",
+    "geo": "AU",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 28 > max 2"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "primetime",
+    "geo": "ES",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 29 > max 2"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "leeds united",
+    "geo": "ID",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 30 > max 2"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "bristol city vs west ham",
+    "geo": "SG",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 31 > max 2"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "jayden adams",
+    "geo": "ZA",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 32 > max 2"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "ryanair new routes",
+    "geo": "IE",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 33 > max 2"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "al-nassr vs al-hilal",
+    "geo": "PH",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 34 > max 2"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "liam neeson",
+    "geo": "AT",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 35 > max 2"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "thứ hạng của burnley gặp câu lạc bộ bóng đá sheffield united",
+    "geo": "VN",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 36 > max 2"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "al nasr",
+    "geo": "VN",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 37 > max 2"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "pogoda jutro",
+    "geo": "PL",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 38 > max 2"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "počasí zítra",
+    "geo": "CZ",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 39 > max 2"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "holnapi időjárás",
+    "geo": "HU",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 40 > max 2"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "pix",
+    "geo": "BR",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 41 > max 2"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "luke littler",
+    "geo": "NL",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 42 > max 2"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "pension bienestar enero 2027",
+    "geo": "MX",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 43 > max 2"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "subuh hari ini",
+    "geo": "ID",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 44 > max 2"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "météo demain",
+    "geo": "CH",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 45 > max 2"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "wetter morgen",
+    "geo": "AT",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 46 > max 2"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "pátrání po chlapci",
+    "geo": "CZ",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 47 > max 2"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "chuva",
+    "geo": "BR",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 48 > max 2"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "emekli maaşı ne kadar oldu 2027",
+    "geo": "TR",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 49 > max 2"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "leeds - everton",
+    "geo": "CO",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 50 > max 2"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "bono de 200 soles por el fenómeno del niño",
+    "geo": "PE",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 51 > max 2"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "breakfast chain files chapter 11",
+    "geo": "CA",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 52 > max 2"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "toulouse arbre tombé",
+    "geo": "FR",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 53 > max 2"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "ishockey",
+    "geo": "SE",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 54 > max 2"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "leon myszkowski",
+    "geo": "PL",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 55 > max 2"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "cold weather advisory",
+    "geo": "IE",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 56 > max 2"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "happy new year wishes and prayers",
+    "geo": "NG",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 57 > max 2"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "mico da câmara pereira",
+    "geo": "PT",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 58 > max 2"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "weather tomorrow",
+    "geo": "PT",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 59 > max 2"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "leeds mot everton",
+    "geo": "NO",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 60 > max 2"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "yurt dışı telefonlar ne zaman açılır",
+    "geo": "TR",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 61 > max 2"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "tobacco ban",
+    "geo": "US",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 62 > max 2"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "fort lauderdale airport",
+    "geo": "US",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 63 > max 2"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "kristaps porzingis",
+    "geo": "US",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 64 > max 2"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "福岡 県議会 海外 視察",
+    "geo": "JP",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 65 > max 2"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "femminicidio cagliari",
+    "geo": "IT",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 66 > max 2"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "bombardeo aéreo",
+    "geo": "ES",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 67 > max 2"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "victor reinier angela schijf",
+    "geo": "NL",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 68 > max 2"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "atlas",
+    "geo": "MX",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 69 > max 2"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "imposto único de circulação",
+    "geo": "PT",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 70 > max 2"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "littler",
+    "geo": "BE",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 71 > max 2"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "margot hallemans",
+    "geo": "BE",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 72 > max 2"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "dronning margrethe",
+    "geo": "DK",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 73 > max 2"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "cyberangreb",
+    "geo": "DK",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 74 > max 2"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "mma sport",
+    "geo": "NO",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 75 > max 2"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "rahmani",
+    "geo": "TR",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 76 > max 2"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "christian horner",
+    "geo": "GB",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 77 > max 2"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "phil taylor",
+    "geo": "DE",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 78 > max 2"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "stromausfall potsdam",
+    "geo": "DE",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 79 > max 2"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "vingadores",
+    "geo": "BR",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 80 > max 2"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "nathalie baye",
+    "geo": "FR",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 81 > max 2"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "anna fecchio vercelli",
+    "geo": "IT",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 82 > max 2"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "desirè manca",
+    "geo": "IT",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 83 > max 2"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "eurojackpot",
+    "geo": "SE",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 84 > max 2"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "robinson robban",
+    "geo": "SE",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 85 > max 2"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "lublin",
+    "geo": "PL",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 86 > max 2"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "todo noticias",
+    "geo": "AR",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 87 > max 2"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "rodrigo rey",
+    "geo": "AR",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 88 > max 2"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "dj zinhle songs 2026",
+    "geo": "ZA",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 89 > max 2"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "al ahly pulls out super cup",
+    "geo": "ZA",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 90 > max 2"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "simon harris unemployment remarks",
+    "geo": "IE",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 91 > max 2"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "tempestade",
+    "geo": "PT",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 92 > max 2"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "joel mattli",
+    "geo": "CH",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 93 > max 2"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "middenberm",
+    "geo": "BE",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 94 > max 2"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "leeds united mot everton tabeller",
+    "geo": "NO",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 95 > max 2"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "russland",
+    "geo": "NO",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 96 > max 2"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "kookoo",
+    "geo": "FI",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 97 > max 2"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "cristi borcea",
+    "geo": "RO",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 98 > max 2"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "emine erdoğan",
+    "geo": "TR",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 99 > max 2"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "corea del norte",
+    "geo": "CO",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 100 > max 2"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "villamos",
+    "geo": "HU",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 101 > max 2"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "chad morris",
+    "geo": "US",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 102 > max 2"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "aj dybantsa",
+    "geo": "US",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 103 > max 2"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "the rookie",
+    "geo": "CA",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 104 > max 2"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "indian cricket team",
+    "geo": "IN",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 105 > max 2"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "artur jorge",
+    "geo": "BR",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 106 > max 2"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "isabelle huppert",
+    "geo": "FR",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 107 > max 2"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "jennifer lawrence",
+    "geo": "IT",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 108 > max 2"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "sylvester stallone",
+    "geo": "IT",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 109 > max 2"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "noticias granada",
+    "geo": "ES",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 110 > max 2"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "virus gripe",
+    "geo": "ES",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 111 > max 2"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "isabella van denemarken",
+    "geo": "NL",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 112 > max 2"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "protesta",
+    "geo": "MX",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 113 > max 2"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "mamá de tini",
+    "geo": "AR",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 114 > max 2"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "montoro",
+    "geo": "AR",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 115 > max 2"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "martín palermo",
+    "geo": "AR",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 116 > max 2"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "cek bansos kemensos go id 2027",
+    "geo": "ID",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 117 > max 2"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "celine dion",
+    "geo": "SG",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 118 > max 2"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "webuycars",
+    "geo": "ZA",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 119 > max 2"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "gqeberha new year beach celebrations",
+    "geo": "ZA",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 120 > max 2"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "dr foster",
+    "geo": "IE",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 121 > max 2"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "luke littler net worth",
+    "geo": "IE",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 122 > max 2"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "democratic unionist party",
+    "geo": "IE",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 123 > max 2"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "formula 1",
+    "geo": "NZ",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 124 > max 2"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "darwin núñez",
+    "geo": "KE",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 125 > max 2"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "tvi direto",
+    "geo": "PT",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 126 > max 2"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "sport1",
+    "geo": "AT",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 127 > max 2"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "elodie frege",
+    "geo": "BE",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 128 > max 2"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "alisson becker",
+    "geo": "DK",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 129 > max 2"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "militæranalytiker",
+    "geo": "DK",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 130 > max 2"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "pia olsen dyhr",
+    "geo": "DK",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 131 > max 2"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "luke humphries",
+    "geo": "FI",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 132 > max 2"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "bb häätöäänestys",
+    "geo": "FI",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 133 > max 2"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "shopaholicadel",
+    "geo": "CZ",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 134 > max 2"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "nuscale power",
+    "geo": "RO",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 135 > max 2"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "fernando muslera",
+    "geo": "TR",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 136 > max 2"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "2 ocak",
+    "geo": "TR",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 137 > max 2"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "club de deportes limache",
+    "geo": "CL",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 138 > max 2"
+  },
+  {
+    "runAt": "2027-01-01T22:46:05+00:00",
+    "keyword": "inflación",
+    "geo": "PE",
+    "decision": "rejected",
+    "reason": "skipped-capacity: non-infra rank 139 > max 2"
+  },
+  {
+    "runAt": "2027-01-01T22:46:06+00:00",
+    "keyword": "elon musk",
+    "geo": "PE",
+    "decision": "published",
+    "reason": "score 1.0 (rules)",
+    "slug": "2027-01-01-elon-musk"
+  },
+  {
+    "runAt": "2027-01-01T22:46:08+00:00",
+    "keyword": "ciberataque bancos",
+    "geo": "ES",
+    "decision": "published",
+    "reason": "score 1.0 (rules)",
+    "slug": "2027-01-01-ciberataque-bancos"
+  },
+  {
+    "runAt": "2027-01-01T22:46:09+00:00",
+    "keyword": "wizards – spurs",
+    "geo": "FR",
+    "decision": "published",
+    "reason": "score 1.0 (rules)",
+    "slug": "2027-01-01-wizards-spurs"
+  },
+  {
+    "runAt": "2027-01-01T22:46:10+00:00",
+    "keyword": "wild vs penguins",
+    "geo": "US",
+    "decision": "published",
+    "reason": "score 1.0 (rules)",
+    "slug": "2027-01-01-wild-vs-penguins"
   }
 ]
